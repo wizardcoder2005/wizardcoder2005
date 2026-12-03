@@ -26,8 +26,8 @@
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/7696d04/assets/scope-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/7696d04/assets/scope-light.svg">
-    <img src="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/7696d04/assets/scope-dark.svg" alt="Oscilloscope view of Souvick Maity's GitHub commit history">
+    <source media="(prefers-color-scheme: dark)"  srcset="./assets/scope-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/scope-light.svg">
+    <img src="./assets/scope-dark.svg" alt="Oscilloscope view of Souvick Maity's GitHub commit history">
   </picture>
 </p>

@@ -46,6 +46,7 @@ def render_scope(theme: str, profile: dict, contrib: dict, is_sample: bool) -> s
     accent = t["accent_cyan"] if theme == "dark" else t["accent_blue"]
     weeks = contrib.get("weeks", [])[-52:]
     total, peak_week, longest_streak, weekly_totals = _compute_stats(weeks)
+    total = int(contrib["total"]) if "total" in contrib else total
     max_w = max(peak_week, 1)
 
     sx, sy, sw, sh = 24, 46, 984, 134  # Analog scope screen
@@ -75,8 +76,8 @@ def render_scope(theme: str, profile: dict, contrib: dict, is_sample: bool) -> s
         f'<rect width="1180" height="356" rx="20" fill="url(#scope-bg)" stroke="{t["bezel_border"]}" stroke-width="1.4"/>',
         # Header bar
         f'<text x="28" y="32" font-family="{FONT_STACK}" font-size="14" font-weight="700" '
-        f'fill="{t["scope_trace"]}">CH1 COMMITS</text>',
-        f'<text x="172" y="32" font-family="{FONT_STACK}" font-size="12.5" '
+        f'fill="{t["scope_trace"]}">CH1 ACTIVITY</text>',
+        f'<text x="178" y="32" font-family="{FONT_STACK}" font-size="12.5" '
         f'fill="{t["text_muted"]}">TIME 1W/div   TRIG ▲</text>',
         f'<text x="1008" y="32" text-anchor="end" font-family="{FONT_STACK}" font-size="12.5" '
         f'font-weight="700" fill="{t["accent_green"]}">[ RUN ]</text>',
@@ -199,10 +200,11 @@ def render_scope(theme: str, profile: dict, contrib: dict, is_sample: bool) -> s
             count = int(days[r].get("count", 0)) if r < len(days) else 0
             cx = cell_x0 + c * cell_w
             if count > 0:
+                shade = "0.95" if count >= 4 else "0.50"
                 parts.append(
                     f'<rect x="{cx + 1:.1f}" y="{ry + 2:.1f}" width="{max(cell_w - 2.5, 4):.1f}" '
                     f'height="{row_h - 6:.1f}" rx="1.5" fill="{t["scope_logic"]}" '
-                    f'fill-opacity="{min(0.45 + count * 0.12, 1.0):.2f}"/>'
+                    f'fill-opacity="{shade}"/>'
                 )
 
     # Right-side Scope Bezel Knobs & Buttons (evenly distributed across y=46..300)

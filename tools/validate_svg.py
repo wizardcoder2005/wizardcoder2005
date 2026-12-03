@@ -2,12 +2,13 @@
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from svg_common import ASSETS_DIR, ROOT_DIR, load_profile
+from svg_common import ASSETS_DIR, DATA_DIR, ROOT_DIR, load_profile
 
 FONT_SIZE_RE = re.compile(r'font-size\s*=\s*["\']([0-9]+(?:\.[0-9]+)?)["\']')
 
@@ -60,6 +61,31 @@ def validate_svg(path: Path, max_bytes: int) -> list[str]:
         for proto in profile.get("protocols", []):
             if f">{proto.upper()}<" not in content:
                 errors.append(f"Missing protocol tag: {proto.upper()}")
+
+    if path.name in ("scope-dark.svg", "scope-light.svg"):
+        live_path = DATA_DIR / "contrib.json"
+        src_path = live_path if live_path.exists() else (DATA_DIR / "sample-contrib.json")
+        contrib = json.loads(src_path.read_text(encoding="utf-8"))
+        is_sample = bool(contrib.get("is_sample", not live_path.exists()))
+        weeks = contrib.get("weeks", [])[-52:]
+        weekly_totals = [sum(int(d.get("count", 0)) for d in w.get("days", [])) for w in weeks]
+        calc_total = sum(weekly_totals)
+        expected_total = int(contrib.get("total", calc_total))
+        expected_peak = max(weekly_totals) if weekly_totals else 0
+        longest = cur = 0
+        for w in weeks:
+            for d in w.get("days", []):
+                if int(d.get("count", 0)) > 0:
+                    cur += 1
+                    longest = max(longest, cur)
+                else:
+                    cur = 0
+        if f">{expected_total}<" not in content or f">{expected_peak}<" not in content or f">{longest}d<" not in content:
+            errors.append(f"Scope readout mismatch (expected total={expected_total}, peak={expected_peak}, streak={longest}d)")
+        if is_sample and "SAMPLE DATA" not in content:
+            errors.append("Missing SAMPLE DATA stamp for sample data")
+        if not is_sample and "SAMPLE DATA" in content:
+            errors.append("SAMPLE DATA stamp must be removed for real contrib.json")
 
     try:
         root = ET.fromstring(content)
