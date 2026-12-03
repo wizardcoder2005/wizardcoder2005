@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/bf21c5b/dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/bf21c5b/light.svg">
-    <img src="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/bf21c5b/dark.svg" alt="Souvick Maity — Firmware Developer and Embedded Systems Builder working on STM32, ESP32, Raspberry Pi, and Arduino">
+    <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/99a6d9a/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/99a6d9a/light.svg">
+    <img src="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/99a6d9a/dark.svg" alt="Souvick Maity — Firmware Developer and Embedded Systems Builder working on STM32, ESP32, Raspberry Pi, and Arduino">
   </picture>
 </p>
 <p align="center">
