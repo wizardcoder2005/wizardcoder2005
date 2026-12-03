@@ -392,14 +392,22 @@ def _build_system_info(theme: str, t: dict[str, str], profile: dict) -> str:
     # Typed rotating role directly under Name
     parts.append(_build_role_typing(profile["roles_rotating"], vx, role_y, t, theme))
 
-    # Short 2-line description (merged with interrupt-driven data paths)
+    # 4-line description filling the hero left column cleanly
     parts.append(
         f'<text x="{vx}" y="{role_y + 44}" font-family="{FONT_STACK}" font-size="16" '
         f'fill="{t["text_secondary"]}">Deterministic bare-metal drivers, interrupt-driven data paths,</text>'
     )
     parts.append(
         f'<text x="{vx}" y="{role_y + 68}" font-family="{FONT_STACK}" font-size="16" '
-        f'fill="{t["text_muted"]}">and RTOS control architectures where software meets hardware.</text>'
+        f'fill="{t["text_secondary"]}">and RTOS control architectures where software meets hardware.</text>'
+    )
+    parts.append(
+        f'<text x="{vx}" y="{role_y + 92}" font-family="{FONT_STACK}" font-size="16" '
+        f'fill="{t["text_muted"]}">Focused on predictable peripheral interfaces across I2C, SPI, UART,</text>'
+    )
+    parts.append(
+        f'<text x="{vx}" y="{role_y + 116}" font-family="{FONT_STACK}" font-size="16" '
+        f'fill="{t["text_muted"]}">and CAN, from board bring-up to verified firmware execution.</text>'
     )
 
     div_y = 446
