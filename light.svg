@@ -15,16 +15,16 @@
 <circle cx="48" cy="44" r="5" fill="#EF4444" opacity="0.85"/>
 <circle cx="66" cy="44" r="5" fill="#D97706" opacity="0.85"/>
 <circle cx="84" cy="44" r="5" fill="#059669" opacity="0.85"/>
-<text x="108" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#0F172A">souvick@bench:~</text>
+<text x="108" y="48" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="13" font-weight="600" fill="#0F172A">souvick@bench:~</text>
 <circle cx="1012" cy="44" r="3.5" fill="#059669"><animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
 <circle cx="1028" cy="44" r="3.5" fill="#2563EB"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
 <circle cx="1044" cy="44" r="3.5" fill="#D97706"><animate attributeName="opacity" values="1;0.35;1" dur="4.1s" repeatCount="indefinite"/></circle>
-<text x="1136" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#059669">[ ONLINE ]</text>
+<text x="1136" y="48" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" fill="#059669">[ ONLINE ]</text>
 </g>
 <g id="visual-map">
 <rect x="24" y="80" width="432" height="506" rx="16" fill="#FFFFFF" fill-opacity="0.78" stroke="#CBD5E1" stroke-width="1.2" filter="url(#soft-shadow)"/>
-<text x="40" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.5" fill="#475569">VISUAL.MAP</text>
-<text x="440" y="106" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#2563EB">QFP-56 · REV 1.0</text>
+<text x="40" y="106" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#475569">VISUAL.MAP</text>
+<text x="440" y="106" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="10" fill="#2563EB">QFP-56 · REV 1.0</text>
 <g id="pcb-traces" opacity="0.16">
 <path id="trace-0" d="M 204 194 L 204 148 L 176 120 L 64 120" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path id="trace-1" d="M 228 194 L 228 136 L 252 112" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -130,28 +130,28 @@
 <rect x="298" y="314.0" width="12" height="4" rx="1" fill="#475569"/>
 </g>
 <g id="pin-labels">
-<text x="204" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">SWDIO</text>
-<text x="240" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">SWCLK</text>
-<text x="276" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">NRST</text>
-<text x="316" y="230" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">TX</text>
-<text x="316" y="254" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">RX</text>
-<text x="316" y="278" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">SDA</text>
-<text x="316" y="302" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">SCL</text>
-<text x="204" y="348" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">MOSI</text>
-<text x="240" y="348" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">MISO</text>
-<text x="276" y="348" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">SCK</text>
-<text x="164" y="246" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">3V3</text>
-<text x="164" y="286" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">GND</text>
+<text x="204" y="188" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">SWDIO</text>
+<text x="240" y="188" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">SWCLK</text>
+<text x="276" y="188" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">NRST</text>
+<text x="316" y="230" text-anchor="start" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">TX</text>
+<text x="316" y="254" text-anchor="start" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">RX</text>
+<text x="316" y="278" text-anchor="start" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">SDA</text>
+<text x="316" y="302" text-anchor="start" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">SCL</text>
+<text x="204" y="348" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">MOSI</text>
+<text x="240" y="348" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">MISO</text>
+<text x="276" y="348" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">SCK</text>
+<text x="164" y="246" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">3V3</text>
+<text x="164" y="286" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">GND</text>
 </g>
 <g id="mcu-package">
 <rect x="182" y="206" width="116" height="116" rx="8" fill="#F8FAFC" stroke="#2563EB" stroke-width="1.6"/>
 <rect x="192" y="216" width="96" height="96" rx="4" fill="none" stroke="#CBD5E1" stroke-width="1"/>
 <circle cx="200" cy="224" r="3.5" fill="#D97706"/>
-<text x="240" y="268" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2" fill="#0F172A">MCU · CORE</text>
+<text x="240" y="268" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#0F172A">MCU · CORE</text>
 </g>
-<text x="240" y="446" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#2563EB">[PROFILE / EMBEDDED]</text>
-<text x="240" y="470" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#334155" textLength="328" lengthAdjust="spacing">Firmware Developer · System Architecture</text>
-<text x="240" y="496" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#059669">~/bench $ flash --verify</text>
+<text x="240" y="446" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#2563EB">[PROFILE / EMBEDDED]</text>
+<text x="240" y="470" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" fill="#334155" textLength="328" lengthAdjust="spacing">Firmware Developer · System Architecture</text>
+<text x="240" y="496" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" fill="#059669">~/bench $ flash --verify</text>
 <g clip-path="url(#wave-clip)">
 <path d="M 40,550 40,530 52,530 52,550 L 64,550 64,530 76,530 76,550 L 88,550 88,530 100,530 100,550 L 112,550 112,530 124,530 124,550 L 136,550 136,530 148,530 148,550 L 160,550 160,530 172,530 172,550 L 184,550 184,530 196,530 196,550 L 208,550 208,530 220,530 220,550 L 232,550 232,530 244,530 244,550 L 256,550 256,530 268,530 268,550 L 280,550 280,530 292,530 292,550 L 304,550 304,530 316,530 316,550 L 328,550 328,530 340,530 340,550 L 352,550 352,530 364,530 364,550 L 376,550 376,530 388,530 388,550 L 400,550 400,530 412,530 412,550 L 424,550 424,530 436,530 436,550 L 448,550 448,530 460,530 460,550 L 472,550 472,530 484,530 484,550 L 496,550 496,530 508,530 508,550 L 520,550 520,530 532,530 532,550 L 544,550 544,530 556,530 556,550" fill="none" stroke="#059669" stroke-width="1.5" opacity="0.7"><animateTransform attributeName="transform" type="translate" from="0 0" to="-48 0" dur="2.4s" repeatCount="indefinite"/></path>
 </g>
@@ -159,84 +159,64 @@
 </g>
 <g id="system-info">
 <rect x="472" y="80" width="684" height="506" rx="16" fill="#FFFFFF" fill-opacity="0.78" stroke="#CBD5E1" stroke-width="1.2" filter="url(#soft-shadow)"/>
-<text x="492" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.5" fill="#475569">SYSTEM.INFO</text>
-<text x="492" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#059669">souvick@bench:~$ <tspan fill="#0F172A">./profile.sh</tspan></text>
+<text x="492" y="106" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#475569">SYSTEM.INFO</text>
+<text x="492" y="142" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="14" fill="#059669">souvick@bench:~$ <tspan fill="#0F172A">./profile.sh</tspan></text>
 <line x1="492" y1="158" x2="1136" y2="158" stroke="#CBD5E1" stroke-width="1" opacity="0.7"/>
-<text x="588" y="196" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#475569">&gt; NAME</text>
-<text x="608" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#0F172A">Souvick Maity</text>
-<text x="588" y="238" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#475569">&gt; ROLE</text>
+<text x="588" y="196" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" fill="#475569">&gt; NAME</text>
+<text x="608" y="196" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="22" font-weight="700" fill="#0F172A">Souvick Maity</text>
+<text x="588" y="238" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" fill="#475569">&gt; ROLE</text>
 <clipPath id="role-clip-0"><rect x="608" y="222" width="162.0" height="22"><animate attributeName="width" dur="15.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0083;0.0167;0.0250;0.0333;0.0417;0.0500;0.0583;0.0667;0.0750;0.0833;0.0917;0.1000;0.1083;0.1167;0.1250;0.1333;0.1417;0.1500;0.2933;0.3267;1" values="0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;162.0;162.0;0"/></rect></clipPath>
-<text x="608" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600" fill="#2563EB" textLength="162.0" lengthAdjust="spacing" clip-path="url(#role-clip-0)" opacity="1">Firmware Developer<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.0083;0.0167;0.0250;0.0333;0.0417;0.0500;0.0583;0.0667;0.0750;0.0833;0.0917;0.1000;0.1083;0.1167;0.1250;0.1333;0.1417;0.1500;0.2933;0.3267;1" values="0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
+<text x="608" y="238" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="15" font-weight="600" fill="#2563EB" textLength="162.0" lengthAdjust="spacing" clip-path="url(#role-clip-0)" opacity="1">Firmware Developer<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.0083;0.0167;0.0250;0.0333;0.0417;0.0500;0.0583;0.0667;0.0750;0.0833;0.0917;0.1000;0.1083;0.1167;0.1250;0.1333;0.1417;0.1500;0.2933;0.3267;1" values="0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
 <clipPath id="role-clip-1"><rect x="608" y="222" width="144.0" height="22"><animate attributeName="width" dur="15.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.3333;0.3427;0.3521;0.3615;0.3708;0.3802;0.3896;0.3990;0.4083;0.4177;0.4271;0.4365;0.4458;0.4552;0.4646;0.4740;0.4833;0.6267;0.6600;1" values="0;0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;144.0;144.0;0"/></rect></clipPath>
-<text x="608" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600" fill="#2563EB" textLength="144.0" lengthAdjust="spacing" clip-path="url(#role-clip-1)" opacity="0">System Architect<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.3333;0.3427;0.3521;0.3615;0.3708;0.3802;0.3896;0.3990;0.4083;0.4177;0.4271;0.4365;0.4458;0.4552;0.4646;0.4740;0.4833;0.6267;0.6600;1" values="0;0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
+<text x="608" y="238" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="15" font-weight="600" fill="#2563EB" textLength="144.0" lengthAdjust="spacing" clip-path="url(#role-clip-1)" opacity="0">System Architect<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.3333;0.3427;0.3521;0.3615;0.3708;0.3802;0.3896;0.3990;0.4083;0.4177;0.4271;0.4365;0.4458;0.4552;0.4646;0.4740;0.4833;0.6267;0.6600;1" values="0;0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
 <clipPath id="role-clip-2"><rect x="608" y="222" width="216.0" height="22"><animate attributeName="width" dur="15.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.6667;0.6729;0.6792;0.6854;0.6917;0.6979;0.7042;0.7104;0.7167;0.7229;0.7292;0.7354;0.7417;0.7479;0.7542;0.7604;0.7667;0.7729;0.7792;0.7854;0.7917;0.7979;0.8042;0.8104;0.8167;0.9600;0.9933;1" values="0;0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0;189.0;198.0;207.0;216.0;216.0;216.0;0"/></rect></clipPath>
-<text x="608" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600" fill="#2563EB" textLength="216.0" lengthAdjust="spacing" clip-path="url(#role-clip-2)" opacity="0">Embedded Systems Builder<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6667;0.6729;0.6792;0.6854;0.6917;0.6979;0.7042;0.7104;0.7167;0.7229;0.7292;0.7354;0.7417;0.7479;0.7542;0.7604;0.7667;0.7729;0.7792;0.7854;0.7917;0.7979;0.8042;0.8104;0.8167;0.9600;0.9933;1" values="0;0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
+<text x="608" y="238" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="15" font-weight="600" fill="#2563EB" textLength="216.0" lengthAdjust="spacing" clip-path="url(#role-clip-2)" opacity="0">Embedded Systems Builder<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6667;0.6729;0.6792;0.6854;0.6917;0.6979;0.7042;0.7104;0.7167;0.7229;0.7292;0.7354;0.7417;0.7479;0.7542;0.7604;0.7667;0.7729;0.7792;0.7854;0.7917;0.7979;0.8042;0.8104;0.8167;0.9600;0.9933;1" values="0;0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
 <rect x="772.0" y="225" width="8" height="16" rx="1" fill="#059669"><animate attributeName="x" dur="15.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.0083;0.0167;0.0250;0.0333;0.0417;0.0500;0.0583;0.0667;0.0750;0.0833;0.0917;0.1000;0.1083;0.1167;0.1250;0.1333;0.1417;0.1500;0.3200;0.3333;0.3427;0.3521;0.3615;0.3708;0.3802;0.3896;0.3990;0.4083;0.4177;0.4271;0.4365;0.4458;0.4552;0.4646;0.4740;0.4833;0.6533;0.6667;0.6729;0.6792;0.6854;0.6917;0.6979;0.7042;0.7104;0.7167;0.7229;0.7292;0.7354;0.7417;0.7479;0.7542;0.7604;0.7667;0.7729;0.7792;0.7854;0.7917;0.7979;0.8042;0.8104;0.8167;0.9867;1" values="608.0;619.0;628.0;637.0;646.0;655.0;664.0;673.0;682.0;691.0;700.0;709.0;718.0;727.0;736.0;745.0;754.0;763.0;772.0;772.0;608.0;619.0;628.0;637.0;646.0;655.0;664.0;673.0;682.0;691.0;700.0;709.0;718.0;727.0;736.0;745.0;754.0;754.0;608.0;619.0;628.0;637.0;646.0;655.0;664.0;673.0;682.0;691.0;700.0;709.0;718.0;727.0;736.0;745.0;754.0;763.0;772.0;781.0;790.0;799.0;808.0;817.0;826.0;826.0;608.0"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="0.9s" repeatCount="indefinite"/></rect>
-<text x="588" y="278" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#475569">&gt; FOCUS</text>
-<text x="608" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#334155">Firmware × Hardware integration</text>
-<text x="588" y="326" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#475569">&gt; PLATFORMS</text>
+<text x="588" y="278" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" fill="#475569">&gt; FOCUS</text>
+<text x="608" y="278" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="14" fill="#334155">Firmware × Hardware integration</text>
+<text x="588" y="336" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" fill="#475569">&gt; PLATFORMS</text>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="3.4s" begin="0.00s" repeatCount="indefinite"/>
-<rect x="608" y="308" width="79" height="26" rx="13" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
-<circle cx="621" cy="321" r="3" fill="#D97706"/>
-<text x="632" y="325" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">STM32</text>
+<g><title>STM32</title><rect x="608.0" y="312.0" width="38" height="38" rx="9" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/><g transform="translate(615.0,319.0) scale(1.000)"><rect x="5" y="5" width="14" height="14" rx="2" fill="none" stroke="#2563EB" stroke-width="1.8"/><rect x="8.5" y="8.5" width="7" height="7" rx="1" fill="#2563EB" fill-opacity="0.28" stroke="#2563EB" stroke-width="1"/><circle cx="7.5" cy="7.5" r="1.1" fill="#D97706"/><path d="M8 2V5 M12 2V5 M16 2V5 M8 19V22 M12 19V22 M16 19V22 M2 8H5 M2 12H5 M2 16H5 M19 8H22 M19 12H22 M19 16H22" stroke="#0F172A" stroke-width="1.4" stroke-linecap="round"/></g></g>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="4.0s" begin="0.25s" repeatCount="indefinite"/>
-<rect x="697" y="308" width="79" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
-<circle cx="710" cy="321" r="3" fill="#2563EB"/>
-<text x="721" y="325" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">ESP32</text>
+<g><title>ESP32</title><rect x="658.0" y="312.0" width="38" height="38" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/><g transform="translate(665.0,319.0) scale(1.000)"><rect x="4" y="9" width="16" height="12" rx="2" fill="none" stroke="#2563EB" stroke-width="1.6"/><path d="M7.5 6.5 A6.5 6.5 0 0 1 16.5 6.5" fill="none" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/><path d="M9.8 8.2 A3.5 3.5 0 0 1 14.2 8.2" fill="none" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/><rect x="8" y="12.5" width="8" height="5" rx="1" fill="#2563EB" fill-opacity="0.35"/></g></g>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="4.6s" begin="0.50s" repeatCount="indefinite"/>
-<rect x="786" y="308" width="142" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
-<circle cx="799" cy="321" r="3" fill="#2563EB"/>
-<text x="810" y="325" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">Raspberry Pi</text>
+<g><title>Raspberry Pi</title><rect x="708.0" y="312.0" width="38" height="38" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/><g transform="translate(715.0,319.0) scale(1.000)"><path d="M12 6 C9.5 3.5 7 4 6.5 5.5 C8.5 6.5 10.5 6.8 12 6 Z" fill="#059669"/><path d="M12 6 C14.5 3.5 17 4 17.5 5.5 C15.5 6.5 13.5 6.8 12 6 Z" fill="#059669"/><path d="M12 7.2 L17.2 10.2 L16.2 17.5 L12 20.8 L7.8 17.5 L6.8 10.2 Z" fill="#E11D48" fill-opacity="0.25" stroke="#E11D48" stroke-width="1.6" stroke-linejoin="round"/><circle cx="10" cy="12" r="1.3" fill="#E11D48"/><circle cx="14" cy="12" r="1.3" fill="#E11D48"/><circle cx="12" cy="15.6" r="1.3" fill="#E11D48"/></g></g>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="3.4s" begin="0.75s" repeatCount="indefinite"/>
-<rect x="938" y="308" width="97" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
-<circle cx="951" cy="321" r="3" fill="#2563EB"/>
-<text x="962" y="325" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">Arduino</text>
+<g><title>Arduino</title><rect x="758.0" y="312.0" width="38" height="38" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/><g transform="translate(765.0,319.0) scale(1.000)"><path d="M7.5 8.5 C4.5 8.5 3 10.5 3 12 C3 13.5 4.5 15.5 7.5 15.5 C10 15.5 11.2 13.5 12 12 C12.8 10.5 14 8.5 16.5 8.5 C19.5 8.5 21 10.5 21 12 C21 13.5 19.5 15.5 16.5 15.5 C14 15.5 12.8 13.5 12 12 C11.2 10.5 10 8.5 7.5 8.5 Z" fill="none" stroke="#0D9488" stroke-width="2.1"/><path d="M6.2 12 H8.8" stroke="#0F172A" stroke-width="1.5" stroke-linecap="round"/><path d="M15.2 12 H17.8 M16.5 10.7 V13.3" stroke="#0F172A" stroke-width="1.5" stroke-linecap="round"/></g></g>
 </g>
-<text x="588" y="362" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#475569">&gt; LANG</text>
+<text x="588" y="388" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" fill="#475569">&gt; LANG</text>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="3.4s" begin="0.00s" repeatCount="indefinite"/>
-<rect x="608" y="344" width="68" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
-<circle cx="621" cy="357" r="3" fill="#059669"/>
-<text x="632" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">C</text>
+<g><title>C</title><rect x="608.0" y="364.0" width="38" height="38" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/><g transform="translate(615.0,371.0) scale(1.000)"><polygon points="12,2 20.5,7 20.5,17 12,22 3.5,17 3.5,7" fill="#2563EB" fill-opacity="0.2" stroke="#2563EB" stroke-width="1.6"/><path d="M15.6 9.4 A4.6 4.6 0 1 0 15.6 14.6" fill="none" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/></g></g>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="4.0s" begin="0.25s" repeatCount="indefinite"/>
-<rect x="686" y="344" width="68" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
-<circle cx="699" cy="357" r="3" fill="#059669"/>
-<text x="710" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">C++</text>
+<g><title>C++</title><rect x="658.0" y="364.0" width="38" height="38" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/><g transform="translate(665.0,371.0) scale(1.000)"><polygon points="12,2 20.5,7 20.5,17 12,22 3.5,17 3.5,7" fill="#1D4ED8" fill-opacity="0.2" stroke="#1D4ED8" stroke-width="1.6"/><path d="M12.5 9.6 A3.8 3.8 0 1 0 12.5 14.4" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/><path d="M14.2 12 H16.6 M15.4 10.8 V13.2 M17.4 12 H19.8 M18.6 10.8 V13.2" stroke="#2563EB" stroke-width="1.4" stroke-linecap="round"/></g></g>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="4.6s" begin="0.50s" repeatCount="indefinite"/>
-<rect x="764" y="344" width="106" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
-<circle cx="777" cy="357" r="3" fill="#059669"/>
-<text x="788" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">Assembly</text>
+<g><title>Assembly</title><rect x="708.0" y="364.0" width="38" height="38" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/><g transform="translate(715.0,371.0) scale(1.000)"><rect x="3.5" y="5" width="17" height="14" rx="2" fill="none" stroke="#D97706" stroke-width="1.6"/><path d="M7 9.5 H11 M13 9.5 H17 M7 14.5 H9.5 M11.5 14.5 H17" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round"/><circle cx="6" cy="5" r="1" fill="#D97706"/><circle cx="18" cy="19" r="1" fill="#D97706"/></g></g>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="3.4s" begin="0.75s" repeatCount="indefinite"/>
-<rect x="880" y="344" width="88" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
-<circle cx="893" cy="357" r="3" fill="#059669"/>
-<text x="904" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">Python</text>
+<g><title>Python</title><rect x="758.0" y="364.0" width="38" height="38" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/><g transform="translate(765.0,371.0) scale(1.000)"><path d="M12 3 C8.5 3 8.5 4.8 8.5 6.8 V8.8 H12.2 V9.6 H6.8 C4.6 9.6 3.5 11.1 3.5 13.4 C3.5 15.7 4.5 17 6.5 17 H8.2 V14.6 C8.2 12.7 9.6 11.4 11.8 11.4 H15.2 C16.6 11.4 17.5 10.4 17.5 9 V6.8 C17.5 4.8 16 3 12 3 Z" fill="#2563EB"/><circle cx="10.2" cy="5.6" r="0.9" fill="#FFFFFF"/><path d="M12 21 C15.5 21 15.5 19.2 15.5 17.2 V15.2 H11.8 V14.4 H17.2 C19.4 14.4 20.5 12.9 20.5 10.6 C20.5 8.3 19.5 7 17.5 7 H15.8 V9.4 C15.8 11.3 14.4 12.6 12.2 12.6 H8.8 C7.4 12.6 6.5 13.6 6.5 15 V17.2 C6.5 19.2 8 21 12 21 Z" fill="#D97706"/><circle cx="13.8" cy="18.4" r="0.9" fill="#FFFFFF"/></g></g>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="4.0s" begin="1.00s" repeatCount="indefinite"/>
-<rect x="978" y="344" width="88" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
-<circle cx="991" cy="357" r="3" fill="#059669"/>
-<text x="1002" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">MATLAB</text>
+<g><title>MATLAB</title><rect x="808.0" y="364.0" width="38" height="38" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/><g transform="translate(815.0,371.0) scale(1.000)"><path d="M3 15 L8.5 12 L13.5 5.5 L21 15.5 L15.5 18.5 L11.5 15.5 L7.5 17.5 Z" fill="#D97706" fill-opacity="0.35" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.5 12 L13.5 5.5 L15.5 18.5" fill="none" stroke="#0F172A" stroke-width="1.1" opacity="0.75"/></g></g>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="4.6s" begin="1.25s" repeatCount="indefinite"/>
-<rect x="608" y="378" width="97" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
-<circle cx="621" cy="391" r="3" fill="#059669"/>
-<text x="632" y="395" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">Verilog</text>
+<g><title>Verilog</title><rect x="858.0" y="364.0" width="38" height="38" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/><g transform="translate(865.0,371.0) scale(1.000)"><path d="M4 8 H7 M4 16 H7 M17 12 H21" stroke="#0F172A" stroke-width="1.6" stroke-linecap="round"/><path d="M7 6 H12 A6 6 0 0 1 12 18 H7 Z" fill="#6D28D9" fill-opacity="0.28" stroke="#6D28D9" stroke-width="1.6"/><path d="M9 12 H11 V10 H13 V14 H15 V12" fill="none" stroke="#059669" stroke-width="1.3"/></g></g>
 </g>
 <line x1="492" y1="522" x2="1136" y2="522" stroke="#CBD5E1" stroke-width="0.8" opacity="0.6"/>
-<text x="492" y="566" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569">CORE: STM32  ·  ARCH: EMBEDDED / RTOS  ·  STATUS: BUILDING</text>
+<text x="492" y="566" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11" fill="#475569">CORE: STM32  ·  ARCH: EMBEDDED / RTOS  ·  STATUS: BUILDING</text>
 </g>
 </svg>

@@ -11,7 +11,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
 ASSETS_DIR = ROOT_DIR / "assets"
 
-FONT_STACK = "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+FONT_STACK = "Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif"
 
 
 def esc(text: Any) -> str:

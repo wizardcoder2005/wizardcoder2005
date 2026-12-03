@@ -4,15 +4,11 @@
   <img src="./dark.svg" alt="Souvick Maity — Firmware Developer and System Architecture profile banner">
 </picture>
 
----
-
-### About
-
-**Souvick Maity** — Firmware & System Architecture. Building bare-metal and RTOS-driven embedded systems with a focus on clean hardware-software interfaces.
-
-### Focus
-
-Work centers on **Firmware × Hardware integration**: structuring deterministic peripheral drivers, interrupt-driven data paths, and modular system architectures across microcontroller and SBC platforms.
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="./assets/about-focus-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-focus-light.svg">
+  <img src="./assets/about-focus-dark.svg" alt="About and Focus overview for Souvick Maity">
+</picture>
 
 ---
 
@@ -38,8 +34,11 @@ Work centers on **Firmware × Hardware integration**: structuring deterministic 
 
 ### Stack
 
-- **Platforms:** `STM32` (core) · `ESP32` · `Raspberry Pi` · `Arduino`
-- **Languages:** `C` · `C++` · `Assembly` · `Python` · `MATLAB` · `Verilog`
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img src="./assets/stack-dark.svg" alt="Platforms and Languages logos">
+</picture>
 
 ---
 

@@ -12,6 +12,10 @@ from svg_common import ASSETS_DIR, ROOT_DIR
 SVG_TARGETS: list[tuple[Path, int]] = [
     (ROOT_DIR / "dark.svg", 200 * 1024),
     (ROOT_DIR / "light.svg", 200 * 1024),
+    (ASSETS_DIR / "about-focus-dark.svg", 150 * 1024),
+    (ASSETS_DIR / "about-focus-light.svg", 150 * 1024),
+    (ASSETS_DIR / "stack-dark.svg", 150 * 1024),
+    (ASSETS_DIR / "stack-light.svg", 150 * 1024),
     (ASSETS_DIR / "architecture-dark.svg", 150 * 1024),
     (ASSETS_DIR / "architecture-light.svg", 150 * 1024),
     (ASSETS_DIR / "bench-dark.svg", 150 * 1024),

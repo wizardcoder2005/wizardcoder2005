@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+from logos import render_logo_badge
 from svg_common import FONT_STACK, ROOT_DIR, THEMES, esc, load_profile
 
 
@@ -184,6 +185,33 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], headline: str) -> str:
     )
     parts.append("</g>")
     return "\n".join(parts)
+
+
+def _build_logo_row(
+    items: list[str],
+    start_x: int,
+    start_y: int,
+    core_item: str,
+    theme: str,
+    t: dict[str, str],
+) -> tuple[str, int]:
+    """Render logo-only badges (no words) in a clean horizontal row."""
+    size = 38
+    gap = 12
+    x = start_x
+    parts: list[str] = []
+    for idx, item in enumerate(items):
+        is_core = bool(core_item and item.lower() == core_item.lower())
+        float_dur = f"{3.4 + (idx % 3) * 0.6:.1f}s"
+        parts.append("<g>")
+        parts.append(
+            f'<animateTransform attributeName="transform" type="translate" '
+            f'values="0 0; 0 -1.5; 0 0" dur="{float_dur}" begin="{idx * 0.25:.2f}s" repeatCount="indefinite"/>'
+        )
+        parts.append(render_logo_badge(item, x, start_y, size, theme, t, is_core=is_core))
+        parts.append("</g>")
+        x += size + gap
+    return "\n".join(parts), start_y + size
 
 
 def _build_pills(
@@ -387,30 +415,30 @@ def _build_system_info(theme: str, t: dict[str, str], profile: dict) -> str:
             f'fill="{t["text_secondary"]}">{esc(profile["focus"])}</text>'
         )
 
-    # PLATFORMS
+    # PLATFORMS (logos only, no words)
     if profile["platforms"]:
-        y += 44
+        y += 48
         parts.append(
-            f'<text x="{lx}" y="{y + 4}" text-anchor="end" font-family="{FONT_STACK}" font-size="12" '
+            f'<text x="{lx}" y="{y + 10}" text-anchor="end" font-family="{FONT_STACK}" font-size="12" '
             f'font-weight="700" fill="{t["text_muted"]}">&gt; PLATFORMS</text>'
         )
-        pills_svg, bottom_y = _build_pills(
-            profile["platforms"], vx, y - 14, profile["core_platform"], theme, t, accent
+        logos_svg, bottom_y = _build_logo_row(
+            profile["platforms"], vx, y - 14, profile["core_platform"], theme, t
         )
-        parts.append(pills_svg)
-        y = bottom_y + 24
+        parts.append(logos_svg)
+        y = bottom_y + 28
 
-    # LANG
+    # LANG (logos only, no words)
     if profile["languages"]:
         parts.append(
-            f'<text x="{lx}" y="{y + 4}" text-anchor="end" font-family="{FONT_STACK}" font-size="12" '
+            f'<text x="{lx}" y="{y + 10}" text-anchor="end" font-family="{FONT_STACK}" font-size="12" '
             f'font-weight="700" fill="{t["text_muted"]}">&gt; LANG</text>'
         )
-        pills_svg, bottom_y = _build_pills(
-            profile["languages"], vx, y - 14, "", theme, t, t["accent_green"]
+        logos_svg, bottom_y = _build_logo_row(
+            profile["languages"], vx, y - 14, "", theme, t
         )
-        parts.append(pills_svg)
-        y = bottom_y + 24
+        parts.append(logos_svg)
+        y = bottom_y + 28
 
     # TOOLS (omitted if empty)
     if profile["tools"]:
