@@ -380,31 +380,25 @@ def _build_system_info(theme: str, t: dict[str, str], profile: dict) -> str:
     )
     parts.append(f'<line x1="{vx}" y1="146" x2="684" y2="146" stroke="{t["panel_border"]}" stroke-width="1" opacity="0.6"/>')
 
-    # Large stacked Name (editorial ratio)
+    # Single-line editorial serif Name + sleek accent underline (distinct from stacked sans)
+    name_font = "Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif"
     parts.append(
-        f'<text x="{vx}" y="222" font-family="{FONT_STACK}" font-size="64" font-weight="800" '
-        f'letter-spacing="-0.03em" fill="{t["text_primary"]}">{esc(first_name)}</text>'
+        f'<text x="{vx}" y="226" font-family="{name_font}" font-size="52" font-weight="700" '
+        f'letter-spacing="-0.01em" fill="{t["text_primary"]}">{esc(profile["name"])}</text>'
     )
-    if last_name:
-        parts.append(
-            f'<text x="{vx}" y="284" font-family="{FONT_STACK}" font-size="64" font-weight="800" '
-            f'letter-spacing="-0.03em" fill="{t["text_primary"]}">{esc(last_name)}'
-            f'<tspan fill="{accent}">.</tspan></text>'
-        )
-        role_y = 336
-    else:
-        role_y = 278
+    parts.append(f'<rect x="{vx}" y="242" width="64" height="3" rx="1.5" fill="{accent}"/>')
+    role_y = 294
 
     # Typed rotating role directly under Name
     parts.append(_build_role_typing(profile["roles_rotating"], vx, role_y, t, theme))
 
     # Short 2-line description (merged with interrupt-driven data paths)
     parts.append(
-        f'<text x="{vx}" y="{role_y + 40}" font-family="{FONT_STACK}" font-size="16" '
+        f'<text x="{vx}" y="{role_y + 44}" font-family="{FONT_STACK}" font-size="16" '
         f'fill="{t["text_secondary"]}">Deterministic bare-metal drivers, interrupt-driven data paths,</text>'
     )
     parts.append(
-        f'<text x="{vx}" y="{role_y + 64}" font-family="{FONT_STACK}" font-size="16" '
+        f'<text x="{vx}" y="{role_y + 68}" font-family="{FONT_STACK}" font-size="16" '
         f'fill="{t["text_muted"]}">and RTOS control architectures where software meets hardware.</text>'
     )
 
