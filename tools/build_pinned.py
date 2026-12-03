@@ -49,24 +49,32 @@ def render_pinned(theme: str, profile: dict) -> str:
             name = proj["name"]
             desc = proj["desc"] or "Firmware & hardware module"
             url = proj["url"]
+            # Wrap description cleanly into up to 2 lines (max ~32 chars each)
+            words = desc.split()
+            line1, line2 = "", ""
+            for w in words:
+                if len(line1) + len(w) + 1 <= 32:
+                    line1 = f"{line1} {w}".strip()
+                elif len(line2) + len(w) + 1 <= 32:
+                    line2 = f"{line2} {w}".strip()
+            disp_name = name if len(name) <= 23 else name[:21] + "…"
             card_inner = (
                 f'<rect x="{cx}" y="{y}" width="{card_w}" height="{card_h}" rx="12" '
                 f'fill="{t["panel"]}" fill-opacity="{t["panel_opacity"]}" '
                 f'stroke="{accent}" stroke-width="1.2"/>'
                 f'<circle cx="{cx + 20}" cy="{y + 26}" r="4" fill="{t["accent_green"]}"/>'
-                f'<text x="{cx + 32}" y="{y + 30}" font-family="{FONT_STACK}" font-size="14" '
-                f'font-weight="700" fill="{t["text_primary"]}">{esc(name[:24])}</text>'
-                f'<text x="{cx + 18}" y="{y + 62}" font-family="{FONT_STACK}" font-size="12" '
-                f'fill="{t["text_secondary"]}">{esc(desc[:34])}</text>'
+                f'<text x="{cx + 32}" y="{y + 30}" font-family="{FONT_STACK}" font-size="13.5" '
+                f'font-weight="700" fill="{t["text_primary"]}">{esc(disp_name)}</text>'
+                f'<text x="{cx + 18}" y="{y + 56}" font-family="{FONT_STACK}" font-size="11.5" '
+                f'fill="{t["text_secondary"]}">{esc(line1)}</text>'
+                f'<text x="{cx + 18}" y="{y + 74}" font-family="{FONT_STACK}" font-size="11.5" '
+                f'fill="{t["text_secondary"]}">{esc(line2)}</text>'
                 f'<rect x="{cx + 18}" y="{y + 96}" width="76" height="22" rx="11" '
                 f'fill="{t["pill_bg"]}" stroke="{t["accent_amber"]}" stroke-width="0.9"/>'
                 f'<text x="{cx + 56}" y="{y + 111}" text-anchor="middle" font-family="{FONT_STACK}" '
                 f'font-size="10.5" fill="{t["accent_amber"]}">building</text>'
             )
-            if url:
-                parts.append(f'<a href="{esc(url)}" target="_blank">{card_inner}</a>')
-            else:
-                parts.append(card_inner)
+            parts.append(card_inner)
         else:
             parts.append(
                 f'<rect x="{cx}" y="{y}" width="{card_w}" height="{card_h}" rx="12" '

@@ -458,31 +458,27 @@ def _build_system_info(theme: str, t: dict[str, str], profile: dict) -> str:
 
     # BUILDING (omitted if empty)
     if profile["projects"]:
-        proj_names = " · ".join(p["name"] for p in profile["projects"][:4])
+        proj_names = " · ".join(p["name"] for p in profile["projects"][:3])
         parts.append(
             f'<text x="{lx}" y="{y}" text-anchor="end" font-family="{FONT_STACK}" font-size="12" '
             f'font-weight="700" fill="{t["text_muted"]}">&gt; BUILDING</text>'
         )
         parts.append(
-            f'<text x="{vx}" y="{y}" font-family="{FONT_STACK}" font-size="13" '
+            f'<text x="{vx}" y="{y}" font-family="{FONT_STACK}" font-size="12.5" '
             f'fill="{t["text_secondary"]}">{esc(proj_names)}</text>'
         )
         y += 32
 
-    # LINKS (only if present)
+    # LINKS (display compact label only; no remote hrefs in self-contained SVG)
     if profile["links"]:
         link_x = vx
         for label_key, disp in (("github", "GitHub"), ("linkedin", "LinkedIn"), ("email", "Email")):
             if label_key in profile["links"]:
-                href = profile["links"][label_key]
-                if label_key == "email" and not href.startswith("mailto:"):
-                    href = f"mailto:{href}"
                 parts.append(
-                    f'<a href="{esc(href)}" target="_blank">'
-                    f'<rect x="{link_x}" y="534" width="96" height="28" rx="6" '
+                    f'<rect x="{link_x}" y="476" width="96" height="28" rx="6" '
                     f'fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1"/>'
-                    f'<text x="{link_x + 48}" y="552" text-anchor="middle" font-family="{FONT_STACK}" '
-                    f'font-size="12" fill="{t["text_secondary"]}">[ {disp} ]</text></a>'
+                    f'<text x="{link_x + 48}" y="494" text-anchor="middle" font-family="{FONT_STACK}" '
+                    f'font-size="12" fill="{t["text_secondary"]}">[ {disp} ]</text>'
                 )
                 link_x += 108
 

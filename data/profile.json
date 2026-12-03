@@ -31,32 +31,32 @@
   ],
   "projects": [
     {
-      "name": "[EDIT]",
-      "desc": "[EDIT: one short phrase]",
-      "url": "[EDIT]"
+      "name": "esp32-ota-secure-bootloader",
+      "desc": "Secure OTA bootloader for ESP32",
+      "url": "https://github.com/wizardcoder2005/esp32-ota-secure-bootloader"
     },
     {
-      "name": "[EDIT]",
-      "desc": "[EDIT]",
-      "url": "[EDIT]"
+      "name": "Smart-Helmet-System",
+      "desc": "Multi-MCU smart helmet with FreeRTOS & edge DSP",
+      "url": "https://github.com/wizardcoder2005/Smart-Helmet-System"
     },
     {
-      "name": "[EDIT]",
-      "desc": "[EDIT]",
-      "url": "[EDIT]"
+      "name": "sudoku-ocr",
+      "desc": "Optical character recognition & solver for Sudoku",
+      "url": "https://github.com/wizardcoder2005/sudoku-ocr"
     },
     {
-      "name": "[EDIT]",
-      "desc": "[EDIT]",
-      "url": "[EDIT]"
+      "name": "Microgrid-Dashboard",
+      "desc": "Real-time microgrid monitoring & telemetry dashboard",
+      "url": "https://github.com/wizardcoder2005/Microgrid-Dashboard"
     }
   ],
   "links": {
-    "github": "[EDIT]",
+    "github": "https://github.com/wizardcoder2005",
     "linkedin": "[EDIT or delete]",
     "email": "[EDIT or delete]"
   },
-  "github_username": "[EDIT]",
+  "github_username": "wizardcoder2005",
   "show_fpga_board": true,
   "accent_preference": "cyan + phosphor green + amber LEDs"
 }
