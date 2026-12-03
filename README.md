@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="./dark.svg?v=7">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg?v=7">
-  <img src="./dark.svg?v=7" alt="Souvick Maity — Firmware Developer and System Architecture profile banner">
+  <source media="(prefers-color-scheme: dark)"  srcset="./dark.svg?v=8">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg?v=8">
+  <img src="./dark.svg?v=8" alt="Souvick Maity — Firmware Developer and System Architecture profile banner">
 </picture>
 
 <picture>
@@ -32,5 +32,8 @@
 
 <p align="center">
   <a href="https://github.com/wizardcoder2005">GitHub</a>
-  <!-- Add LinkedIn & Email links once supplied in data/profile.json -->
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/souvick-maity-2b0036312">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:msouv.2005@gmail.com">Email</a>
 </p>
