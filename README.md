@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="./dark.svg?v=12">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg?v=12">
-  <img src="./dark.svg?v=12" alt="Souvick Maity — Firmware Developer and System Architecture profile banner">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/main/dark.svg?v=13">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/main/light.svg?v=13">
+  <img src="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/main/dark.svg?v=13" alt="Souvick Maity — Firmware Developer and System Architecture profile banner">
 </picture>
 
 <picture>
