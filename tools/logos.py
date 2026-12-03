@@ -58,23 +58,27 @@ def _get_icon_paths(key: str, theme: str, t: dict[str, str], accent: str) -> str
     fg = t["text_primary"]
 
     if key == "stm32":
-        # Stylized QFP MCU package with pin-1 dot and internal die
+        # Blue circle with white butterfly silhouette (STM32 reference)
         return (
-            f'<rect x="5" y="5" width="14" height="14" rx="2" fill="none" stroke="{accent}" stroke-width="1.8"/>'
-            f'<rect x="8.5" y="8.5" width="7" height="7" rx="1" fill="{accent}" fill-opacity="0.28" stroke="{accent}" stroke-width="1"/>'
-            f'<circle cx="7.5" cy="7.5" r="1.1" fill="{amber}"/>'
-            f'<path d="M8 2V5 M12 2V5 M16 2V5 M8 19V22 M12 19V22 M16 19V22 '
-            f'M2 8H5 M2 12H5 M2 16H5 M19 8H22 M19 12H22 M19 16H22" '
-            f'stroke="{fg}" stroke-width="1.4" stroke-linecap="round"/>'
+            '<circle cx="12" cy="12" r="10.5" fill="#38B6E8"/>'
+            '<path d="M12 8.2 C11.3 6.8 9.2 5.0 6.2 5.4 C4.2 5.7 3.8 7.8 4.8 9.8 '
+            'C5.6 11.4 7.8 12.2 10.2 12.2 C7.8 12.8 6.4 14.4 6.8 16.4 '
+            'C7.2 18.2 9.4 18.4 11.0 16.4 C11.5 15.8 11.8 14.8 12 13.8 '
+            'C12.2 14.8 12.5 15.8 13.0 16.4 C14.6 18.4 16.8 18.2 17.2 16.4 '
+            'C17.6 14.4 16.2 12.8 13.8 12.2 C16.2 12.2 18.4 11.4 19.2 9.8 '
+            'C20.2 7.8 19.8 5.7 17.8 5.4 C14.8 5.0 12.7 6.8 12 8.2 Z" fill="#FFFFFF"/>'
+            '<rect x="11.4" y="8.5" width="1.2" height="6.8" rx="0.6" fill="#38B6E8"/>'
         )
 
     if key == "esp32":
-        # RF module + Wi-Fi arcs
+        # Crimson-red rounded square with white Espressif signal arcs + dot
         return (
-            f'<rect x="4" y="9" width="16" height="12" rx="2" fill="none" stroke="{accent}" stroke-width="1.6"/>'
-            f'<path d="M7.5 6.5 A6.5 6.5 0 0 1 16.5 6.5" fill="none" stroke="{green}" stroke-width="1.6" stroke-linecap="round"/>'
-            f'<path d="M9.8 8.2 A3.5 3.5 0 0 1 14.2 8.2" fill="none" stroke="{green}" stroke-width="1.6" stroke-linecap="round"/>'
-            f'<rect x="8" y="12.5" width="8" height="5" rx="1" fill="{accent}" fill-opacity="0.35"/>'
+            '<rect x="2" y="2" width="20" height="20" rx="4.5" fill="#C62818"/>'
+            '<circle cx="7.8" cy="15.2" r="1.5" fill="#FFFFFF"/>'
+            '<path d="M6.4 11.8 A4.8 4.8 0 0 1 11.2 16.6" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round"/>'
+            '<path d="M6.4 8.2 A8.4 8.4 0 0 1 14.8 16.6" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round"/>'
+            '<path d="M8.6 5.2 A11.2 11.2 0 0 1 17.8 14.4" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>'
+            '<path d="M5.2 6.4 A9.2 9.2 0 0 0 15.8 18.4" fill="none" stroke="#FFFFFF" stroke-width="0.9" stroke-linecap="round" opacity="0.9"/>'
         )
 
     if key == "raspberry pi":
@@ -163,6 +167,26 @@ def _get_icon_paths(key: str, theme: str, t: dict[str, str], accent: str) -> str
             f'<path d="M4 8 H7 M4 16 H7 M17 12 H21" stroke="{fg}" stroke-width="1.6" stroke-linecap="round"/>'
             f'<path d="M7 6 H12 A6 6 0 0 1 12 18 H7 Z" fill="{violet}" fill-opacity="0.28" stroke="{violet}" stroke-width="1.6"/>'
             f'<path d="M9 12 H11 V10 H13 V14 H15 V12" fill="none" stroke="{green}" stroke-width="1.3"/>'
+        )
+
+    if key == "kicad":
+        # Blue square with dark navy border, white geometric Ki, and orange top-right dot
+        return (
+            '<rect x="2.5" y="3.5" width="17.5" height="17.5" rx="2" fill="#2B4C9B" stroke="#192B59" stroke-width="1.6"/>'
+            '<path d="M5.5 6.8 H8.2 V17.6 H5.5 Z M8.2 12.2 L12.8 6.8 H15.8 L10.8 12.2 L16.0 17.6 H12.8 Z" fill="#FFFFFF"/>'
+            '<rect x="15.8" y="10.4" width="2.4" height="7.2" fill="#FFFFFF"/>'
+            '<circle cx="18.2" cy="4.8" r="2.6" fill="#FF6B00"/>'
+        )
+
+    if key == "ltspice":
+        # Light rounded square with crimson-burgundy Linear Technology LT swoosh
+        return (
+            '<rect x="2" y="2" width="20" height="20" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>'
+            '<path d="M3.5 18.2 C6.2 16.2 7.2 12.2 8.2 9.4 C9.0 7.2 10.2 6.0 11.4 6.0 '
+            'C10.2 8.8 9.2 12.4 8.6 15.8 L13.2 15.8 L12.4 18.2 Z" fill="#9E0B22"/>'
+            '<path d="M11.8 6.0 L20.5 6.0 L18.4 8.4 L16.2 8.4 '
+            'C15.6 11.6 14.8 15.4 12.8 18.2 L10.4 18.2 '
+            'C12.2 15.4 13.0 11.6 13.4 8.4 L11.0 8.4 Z" fill="#9E0B22"/>'
         )
 
     if key == "fpga":

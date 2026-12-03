@@ -417,13 +417,17 @@ def _build_system_info(theme: str, t: dict[str, str], profile: dict) -> str:
 
     # PLATFORMS (logos only, no words)
     if profile["platforms"]:
+        platform_logos = list(profile["platforms"])
+        for extra in ("KiCad", "LTspice"):
+            if extra.lower() not in [p.lower() for p in platform_logos]:
+                platform_logos.append(extra)
         y += 48
         parts.append(
             f'<text x="{lx}" y="{y + 10}" text-anchor="end" font-family="{FONT_STACK}" font-size="12" '
             f'font-weight="700" fill="{t["text_muted"]}">&gt; PLATFORMS</text>'
         )
         logos_svg, bottom_y = _build_logo_row(
-            profile["platforms"], vx, y - 14, profile["core_platform"], theme, t
+            platform_logos, vx, y - 14, profile["core_platform"], theme, t
         )
         parts.append(logos_svg)
         y = bottom_y + 28
