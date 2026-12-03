@@ -1,15 +1,52 @@
-# 💫 About Me:
-👋 Hi, I'm Souvick Maity, a Hardware & Embedded Systems Engineer based in Kolkata, India. I am passionate about bridging the gap between low-level firmware and physical electronics to build robust, real-world systems.<br><br>🎓 Academic Background: Electronics & Communication Engineering undergraduate (B.Tech at RCCIIT) with hands-on, practical experience in hardware architecture and embedded software.<br>⚙️ Firmware Development: Proficient in writing efficient C, C++, and Embedded C code for microcontrollers including the ESP32, STM32, and Raspberry Pi, utilizing frameworks like ESP-IDF.<br>⚡ PCB Design & Power Electronics: Experienced in designing custom, high-efficiency PCBs using KiCad and Autodesk EAGLE. My work includes industrial-grade synchronous buck converters and solar-powered bare-IC sensor boards.<br>🚗 Control Systems: Skilled in mathematical modeling, simulation, and closed-loop control design using MATLAB and Simulink, demonstrated through projects like an automated vehicle cruise control system with PID tuning and anti-windup.<br>🛰️ IoT & Sensor Integration: Implementing real-time telemetry, edge processing, and wireless communication (LoRa, I2C, SPI, UART) for complex applications like an IoT Smart Helmet and an ESP32-C3 environmental weather station.<br>🎯 Current Objective: Actively seeking entry-level roles, design internships, and application engineering positions in embedded firmware, hardware design, and power electronics where I can contribute to complex hardware solutions.
-
-
-# 💻 Tech Stack:
-![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Gitpod](https://img.shields.io/badge/gitpod-f06611.svg?style=for-the-badge&logo=gitpod&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![CircleCI](https://img.shields.io/badge/circleci-%23161616.svg?style=for-the-badge&logo=circleci&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Analogue](https://img.shields.io/badge/Analogue-1A1A1A?style=for-the-badge&logo=Analogue&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Framework7](https://img.shields.io/badge/framework7-%23EE350F.svg?style=for-the-badge&logo=framework7&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=wizardcoder2005&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=wizardcoder2005&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=wizardcoder2005&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" alt="Souvick Maity — Firmware Developer and System Architecture profile banner">
+</picture>
 
 ---
-[![](https://komarev.com/ghpvc/?username=wizardcoder2005&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About
+
+**Souvick Maity** — Firmware & System Architecture. Building bare-metal and RTOS-driven embedded systems with a focus on clean hardware-software interfaces.
+
+### Focus
+
+Work centers on **Firmware × Hardware integration**: structuring deterministic peripheral drivers, interrupt-driven data paths, and modular system architectures across microcontroller and SBC platforms.
+
+---
+
+### Reference System Architecture
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="./assets/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg">
+  <img src="./assets/architecture-dark.svg" alt="Reference embedded system architecture flow from sensors through MCU core and RTOS tasks to actuators">
+</picture>
+
+---
+
+### Workbench
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="./assets/bench-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bench-light.svg">
+  <img src="./assets/bench-dark.svg" alt="Top-down generic silhouettes of STM32, ESP32, Arduino, Raspberry Pi, and FPGA boards">
+</picture>
+
+---
+
+### Stack
+
+- **Platforms:** `STM32` (core) · `ESP32` · `Raspberry Pi` · `Arduino`
+- **Languages:** `C` · `C++` · `Assembly` · `Python` · `MATLAB` · `Verilog`
+
+---
+
+### Activity Scope
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="./assets/scope-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/scope-light.svg">
+  <img src="./assets/scope-dark.svg" alt="Oscilloscope view of Souvick Maity's GitHub commit history">
+</picture>

@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-label="Souvick Maity — Firmware Developer · System Architecture. Platforms: STM32, ESP32, Raspberry Pi, Arduino.">
+<title>Souvick Maity — Firmware Developer · System Architecture</title>
+<defs>
+<linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="50%" stop-color="#F8FAFC"/><stop offset="100%" stop-color="#EEF6FF"/></linearGradient>
+<pattern id="bg-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#DBEAFE" stroke-width="0.8" stroke-opacity="0.75"/></pattern>
+<clipPath id="wave-clip"><rect x="40" y="520" width="400" height="44" rx="4"/></clipPath>
+<filter id="soft-shadow" x="-5%" y="-5%" width="110%" height="110%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+</defs>
+<rect width="1180" height="610" rx="24" fill="url(#bg-grad)"/>
+<rect width="1180" height="610" rx="24" fill="url(#bg-grid)"/>
+<rect x="1" y="1" width="1178" height="608" rx="23" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+<g id="header-bar">
+<rect x="24" y="24" width="1132" height="40" rx="12" fill="#FFFFFF" fill-opacity="0.78" stroke="#CBD5E1" stroke-width="1"/>
+<circle cx="48" cy="44" r="5" fill="#EF4444" opacity="0.85"/>
+<circle cx="66" cy="44" r="5" fill="#D97706" opacity="0.85"/>
+<circle cx="84" cy="44" r="5" fill="#059669" opacity="0.85"/>
+<text x="108" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#0F172A">souvick@bench:~</text>
+<circle cx="1012" cy="44" r="3.5" fill="#059669"><animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="1028" cy="44" r="3.5" fill="#2563EB"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
+<circle cx="1044" cy="44" r="3.5" fill="#D97706"><animate attributeName="opacity" values="1;0.35;1" dur="4.1s" repeatCount="indefinite"/></circle>
+<text x="1136" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#059669">[ ONLINE ]</text>
+</g>
+<g id="visual-map">
+<rect x="24" y="80" width="432" height="506" rx="16" fill="#FFFFFF" fill-opacity="0.78" stroke="#CBD5E1" stroke-width="1.2" filter="url(#soft-shadow)"/>
+<text x="40" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.5" fill="#475569">VISUAL.MAP</text>
+<text x="440" y="106" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#2563EB">QFP-56 · REV 1.0</text>
+<g id="pcb-traces" opacity="0.16">
+<path id="trace-0" d="M 204 194 L 204 148 L 176 120 L 64 120" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="trace-1" d="M 228 194 L 228 136 L 252 112" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="trace-2" d="M 268 194 L 268 152 L 308 112 L 416 112" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="trace-3" d="M 310 228 L 348 228 L 380 196 L 432 196" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="trace-4" d="M 310 268 L 364 268 L 396 300 L 432 300" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="trace-5" d="M 310 300 L 340 300 L 368 328 L 424 328" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="trace-6" d="M 276 334 L 276 368 L 308 400 L 416 400" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="trace-7" d="M 220 334 L 220 376 L 188 408 L 72 408" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="trace-8" d="M 170 292 L 124 292 L 96 320 L 48 320" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="trace-9" d="M 170 244 L 116 244 L 88 216 L 48 216" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64" cy="120" r="4.2" fill="none" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="64" cy="120" r="1.4" fill="#2563EB"/>
+<circle cx="252" cy="112" r="4.2" fill="none" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="252" cy="112" r="1.4" fill="#2563EB"/>
+<circle cx="416" cy="112" r="4.2" fill="none" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="416" cy="112" r="1.4" fill="#2563EB"/>
+<circle cx="432" cy="196" r="4.2" fill="none" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="432" cy="196" r="1.4" fill="#2563EB"/>
+<circle cx="432" cy="300" r="4.2" fill="none" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="432" cy="300" r="1.4" fill="#2563EB"/>
+<circle cx="424" cy="328" r="4.2" fill="none" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="424" cy="328" r="1.4" fill="#2563EB"/>
+<circle cx="416" cy="400" r="4.2" fill="none" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="416" cy="400" r="1.4" fill="#2563EB"/>
+<circle cx="72" cy="408" r="4.2" fill="none" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="72" cy="408" r="1.4" fill="#2563EB"/>
+<circle cx="48" cy="320" r="4.2" fill="none" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="48" cy="320" r="1.4" fill="#2563EB"/>
+<circle cx="48" cy="216" r="4.2" fill="none" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="48" cy="216" r="1.4" fill="#2563EB"/>
+<circle cx="116" cy="244" r="4.2" fill="none" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="116" cy="244" r="1.4" fill="#2563EB"/>
+<circle cx="348" cy="228" r="4.2" fill="none" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="348" cy="228" r="1.4" fill="#2563EB"/>
+</g>
+<g id="signal-pulses">
+<circle r="2.6" fill="#06B6D4" opacity="0.9"><animateMotion dur="3.1s" begin="0.2s" repeatCount="indefinite" path="M 204 194 L 204 148 L 176 120 L 64 120"/></circle>
+<circle r="2.6" fill="#059669" opacity="0.9"><animateMotion dur="3.7s" begin="1.1s" repeatCount="indefinite" path="M 268 194 L 268 152 L 308 112 L 416 112"/></circle>
+<circle r="2.6" fill="#2563EB" opacity="0.9"><animateMotion dur="2.8s" begin="0.6s" repeatCount="indefinite" path="M 310 228 L 348 228 L 380 196 L 432 196"/></circle>
+<circle r="2.6" fill="#D97706" opacity="0.9"><animateMotion dur="4.2s" begin="1.8s" repeatCount="indefinite" path="M 310 268 L 364 268 L 396 300 L 432 300"/></circle>
+<circle r="2.6" fill="#059669" opacity="0.9"><animateMotion dur="3.5s" begin="0.9s" repeatCount="indefinite" path="M 276 334 L 276 368 L 308 400 L 416 400"/></circle>
+<circle r="2.6" fill="#06B6D4" opacity="0.9"><animateMotion dur="2.9s" begin="2.1s" repeatCount="indefinite" path="M 220 334 L 220 376 L 188 408 L 72 408"/></circle>
+<circle r="2.6" fill="#D97706" opacity="0.9"><animateMotion dur="3.9s" begin="0.4s" repeatCount="indefinite" path="M 170 292 L 124 292 L 96 320 L 48 320"/></circle>
+<circle r="2.6" fill="#2563EB" opacity="0.9"><animateMotion dur="3.3s" begin="1.5s" repeatCount="indefinite" path="M 170 244 L 116 244 L 88 216 L 48 216"/></circle>
+</g>
+<g id="mcu-pins">
+<rect x="186.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="186.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="210.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="210.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="194.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="194.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="218.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="218.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="202.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="202.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="226.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="226.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="210.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="210.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="234.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="234.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="218.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="218.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="242.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="242.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="226.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="226.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="250.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="250.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="234.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="234.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="258.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="258.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="242.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="242.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="266.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="266.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="250.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="250.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="274.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="274.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="258.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="258.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="282.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="282.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="266.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="266.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="290.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="290.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="274.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="274.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="298.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="298.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="282.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="282.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="306.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="306.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="290.0" y="194" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="290.0" y="322" width="4" height="12" rx="1" fill="#475569"/>
+<rect x="170" y="314.0" width="12" height="4" rx="1" fill="#475569"/>
+<rect x="298" y="314.0" width="12" height="4" rx="1" fill="#475569"/>
+</g>
+<g id="pin-labels">
+<text x="204" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">SWDIO</text>
+<text x="240" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">SWCLK</text>
+<text x="276" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">NRST</text>
+<text x="316" y="230" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">TX</text>
+<text x="316" y="254" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">RX</text>
+<text x="316" y="278" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">SDA</text>
+<text x="316" y="302" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">SCL</text>
+<text x="204" y="348" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">MOSI</text>
+<text x="240" y="348" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">MISO</text>
+<text x="276" y="348" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">SCK</text>
+<text x="164" y="246" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">3V3</text>
+<text x="164" y="286" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#475569">GND</text>
+</g>
+<g id="mcu-package">
+<rect x="182" y="206" width="116" height="116" rx="8" fill="#F8FAFC" stroke="#2563EB" stroke-width="1.6"/>
+<rect x="192" y="216" width="96" height="96" rx="4" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+<circle cx="200" cy="224" r="3.5" fill="#D97706"/>
+<text x="240" y="268" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2" fill="#0F172A">MCU · CORE</text>
+</g>
+<text x="240" y="446" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#2563EB">[PROFILE / EMBEDDED]</text>
+<text x="240" y="470" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#334155" textLength="328" lengthAdjust="spacing">Firmware Developer · System Architecture</text>
+<text x="240" y="496" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#059669">~/bench $ flash --verify</text>
+<g clip-path="url(#wave-clip)">
+<path d="M 40,550 40,530 52,530 52,550 L 64,550 64,530 76,530 76,550 L 88,550 88,530 100,530 100,550 L 112,550 112,530 124,530 124,550 L 136,550 136,530 148,530 148,550 L 160,550 160,530 172,530 172,550 L 184,550 184,530 196,530 196,550 L 208,550 208,530 220,530 220,550 L 232,550 232,530 244,530 244,550 L 256,550 256,530 268,530 268,550 L 280,550 280,530 292,530 292,550 L 304,550 304,530 316,530 316,550 L 328,550 328,530 340,530 340,550 L 352,550 352,530 364,530 364,550 L 376,550 376,530 388,530 388,550 L 400,550 400,530 412,530 412,550 L 424,550 424,530 436,530 436,550 L 448,550 448,530 460,530 460,550 L 472,550 472,530 484,530 484,550 L 496,550 496,530 508,530 508,550 L 520,550 520,530 532,530 532,550 L 544,550 544,530 556,530 556,550" fill="none" stroke="#059669" stroke-width="1.5" opacity="0.7"><animateTransform attributeName="transform" type="translate" from="0 0" to="-48 0" dur="2.4s" repeatCount="indefinite"/></path>
+</g>
+<line x1="40" y1="540" x2="440" y2="540" stroke="#CBD5E1" stroke-width="0.8" opacity="0.5"/>
+</g>
+<g id="system-info">
+<rect x="472" y="80" width="684" height="506" rx="16" fill="#FFFFFF" fill-opacity="0.78" stroke="#CBD5E1" stroke-width="1.2" filter="url(#soft-shadow)"/>
+<text x="492" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.5" fill="#475569">SYSTEM.INFO</text>
+<text x="492" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#059669">souvick@bench:~$ <tspan fill="#0F172A">./profile.sh</tspan></text>
+<line x1="492" y1="158" x2="1136" y2="158" stroke="#CBD5E1" stroke-width="1" opacity="0.7"/>
+<text x="588" y="196" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#475569">&gt; NAME</text>
+<text x="608" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#0F172A">Souvick Maity</text>
+<text x="588" y="238" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#475569">&gt; ROLE</text>
+<clipPath id="role-clip-0"><rect x="608" y="222" width="162.0" height="22"><animate attributeName="width" dur="15.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0083;0.0167;0.0250;0.0333;0.0417;0.0500;0.0583;0.0667;0.0750;0.0833;0.0917;0.1000;0.1083;0.1167;0.1250;0.1333;0.1417;0.1500;0.2933;0.3267;1" values="0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;162.0;162.0;0"/></rect></clipPath>
+<text x="608" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600" fill="#2563EB" textLength="162.0" lengthAdjust="spacing" clip-path="url(#role-clip-0)" opacity="1">Firmware Developer<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.0083;0.0167;0.0250;0.0333;0.0417;0.0500;0.0583;0.0667;0.0750;0.0833;0.0917;0.1000;0.1083;0.1167;0.1250;0.1333;0.1417;0.1500;0.2933;0.3267;1" values="0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
+<clipPath id="role-clip-1"><rect x="608" y="222" width="144.0" height="22"><animate attributeName="width" dur="15.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.3333;0.3427;0.3521;0.3615;0.3708;0.3802;0.3896;0.3990;0.4083;0.4177;0.4271;0.4365;0.4458;0.4552;0.4646;0.4740;0.4833;0.6267;0.6600;1" values="0;0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;144.0;144.0;0"/></rect></clipPath>
+<text x="608" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600" fill="#2563EB" textLength="144.0" lengthAdjust="spacing" clip-path="url(#role-clip-1)" opacity="0">System Architect<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.3333;0.3427;0.3521;0.3615;0.3708;0.3802;0.3896;0.3990;0.4083;0.4177;0.4271;0.4365;0.4458;0.4552;0.4646;0.4740;0.4833;0.6267;0.6600;1" values="0;0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
+<clipPath id="role-clip-2"><rect x="608" y="222" width="216.0" height="22"><animate attributeName="width" dur="15.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.6667;0.6729;0.6792;0.6854;0.6917;0.6979;0.7042;0.7104;0.7167;0.7229;0.7292;0.7354;0.7417;0.7479;0.7542;0.7604;0.7667;0.7729;0.7792;0.7854;0.7917;0.7979;0.8042;0.8104;0.8167;0.9600;0.9933;1" values="0;0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0;189.0;198.0;207.0;216.0;216.0;216.0;0"/></rect></clipPath>
+<text x="608" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600" fill="#2563EB" textLength="216.0" lengthAdjust="spacing" clip-path="url(#role-clip-2)" opacity="0">Embedded Systems Builder<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6667;0.6729;0.6792;0.6854;0.6917;0.6979;0.7042;0.7104;0.7167;0.7229;0.7292;0.7354;0.7417;0.7479;0.7542;0.7604;0.7667;0.7729;0.7792;0.7854;0.7917;0.7979;0.8042;0.8104;0.8167;0.9600;0.9933;1" values="0;0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
+<rect x="772.0" y="225" width="8" height="16" rx="1" fill="#059669"><animate attributeName="x" dur="15.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.0083;0.0167;0.0250;0.0333;0.0417;0.0500;0.0583;0.0667;0.0750;0.0833;0.0917;0.1000;0.1083;0.1167;0.1250;0.1333;0.1417;0.1500;0.3200;0.3333;0.3427;0.3521;0.3615;0.3708;0.3802;0.3896;0.3990;0.4083;0.4177;0.4271;0.4365;0.4458;0.4552;0.4646;0.4740;0.4833;0.6533;0.6667;0.6729;0.6792;0.6854;0.6917;0.6979;0.7042;0.7104;0.7167;0.7229;0.7292;0.7354;0.7417;0.7479;0.7542;0.7604;0.7667;0.7729;0.7792;0.7854;0.7917;0.7979;0.8042;0.8104;0.8167;0.9867;1" values="608.0;619.0;628.0;637.0;646.0;655.0;664.0;673.0;682.0;691.0;700.0;709.0;718.0;727.0;736.0;745.0;754.0;763.0;772.0;772.0;608.0;619.0;628.0;637.0;646.0;655.0;664.0;673.0;682.0;691.0;700.0;709.0;718.0;727.0;736.0;745.0;754.0;754.0;608.0;619.0;628.0;637.0;646.0;655.0;664.0;673.0;682.0;691.0;700.0;709.0;718.0;727.0;736.0;745.0;754.0;763.0;772.0;781.0;790.0;799.0;808.0;817.0;826.0;826.0;608.0"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="0.9s" repeatCount="indefinite"/></rect>
+<text x="588" y="278" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#475569">&gt; FOCUS</text>
+<text x="608" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#334155">Firmware × Hardware integration</text>
+<text x="588" y="326" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#475569">&gt; PLATFORMS</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="3.4s" begin="0.00s" repeatCount="indefinite"/>
+<rect x="608" y="308" width="79" height="26" rx="13" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<circle cx="621" cy="321" r="3" fill="#D97706"/>
+<text x="632" y="325" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">STM32</text>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="4.0s" begin="0.25s" repeatCount="indefinite"/>
+<rect x="697" y="308" width="79" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<circle cx="710" cy="321" r="3" fill="#2563EB"/>
+<text x="721" y="325" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">ESP32</text>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="4.6s" begin="0.50s" repeatCount="indefinite"/>
+<rect x="786" y="308" width="142" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<circle cx="799" cy="321" r="3" fill="#2563EB"/>
+<text x="810" y="325" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">Raspberry Pi</text>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="3.4s" begin="0.75s" repeatCount="indefinite"/>
+<rect x="938" y="308" width="97" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<circle cx="951" cy="321" r="3" fill="#2563EB"/>
+<text x="962" y="325" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">Arduino</text>
+</g>
+<text x="588" y="362" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#475569">&gt; LANG</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="3.4s" begin="0.00s" repeatCount="indefinite"/>
+<rect x="608" y="344" width="68" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<circle cx="621" cy="357" r="3" fill="#059669"/>
+<text x="632" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">C</text>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="4.0s" begin="0.25s" repeatCount="indefinite"/>
+<rect x="686" y="344" width="68" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<circle cx="699" cy="357" r="3" fill="#059669"/>
+<text x="710" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">C++</text>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="4.6s" begin="0.50s" repeatCount="indefinite"/>
+<rect x="764" y="344" width="106" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<circle cx="777" cy="357" r="3" fill="#059669"/>
+<text x="788" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">Assembly</text>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="3.4s" begin="0.75s" repeatCount="indefinite"/>
+<rect x="880" y="344" width="88" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<circle cx="893" cy="357" r="3" fill="#059669"/>
+<text x="904" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">Python</text>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="4.0s" begin="1.00s" repeatCount="indefinite"/>
+<rect x="978" y="344" width="88" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<circle cx="991" cy="357" r="3" fill="#059669"/>
+<text x="1002" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">MATLAB</text>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="4.6s" begin="1.25s" repeatCount="indefinite"/>
+<rect x="608" y="378" width="97" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<circle cx="621" cy="391" r="3" fill="#059669"/>
+<text x="632" y="395" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#0F172A">Verilog</text>
+</g>
+<line x1="492" y1="522" x2="1136" y2="522" stroke="#CBD5E1" stroke-width="0.8" opacity="0.6"/>
+<text x="492" y="566" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569">CORE: STM32  ·  ARCH: EMBEDDED / RTOS  ·  STATUS: BUILDING</text>
+</g>
+</svg>

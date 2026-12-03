@@ -1,0 +1,62 @@
+{
+  "name": "Souvick Maity",
+  "host": "souvick@bench",
+  "headline": "Firmware Developer · System Architecture",
+  "roles_rotating": [
+    "Firmware Developer",
+    "System Architect",
+    "Embedded Systems Builder"
+  ],
+  "focus": "Firmware × Hardware integration",
+  "platforms": [
+    "STM32",
+    "ESP32",
+    "Raspberry Pi",
+    "Arduino"
+  ],
+  "core_platform": "STM32",
+  "languages": [
+    "C",
+    "C++",
+    "Assembly",
+    "Python",
+    "MATLAB",
+    "Verilog"
+  ],
+  "tools": [
+    "[EDIT: e.g. KiCad, STM32CubeIDE, ESP-IDF, PlatformIO, Vivado, LTspice, OpenOCD, Git]"
+  ],
+  "equipment": [
+    "[EDIT: e.g. Oscilloscope, Logic analyzer, Multimeter, SWD probe, Soldering station]"
+  ],
+  "projects": [
+    {
+      "name": "[EDIT]",
+      "desc": "[EDIT: one short phrase]",
+      "url": "[EDIT]"
+    },
+    {
+      "name": "[EDIT]",
+      "desc": "[EDIT]",
+      "url": "[EDIT]"
+    },
+    {
+      "name": "[EDIT]",
+      "desc": "[EDIT]",
+      "url": "[EDIT]"
+    },
+    {
+      "name": "[EDIT]",
+      "desc": "[EDIT]",
+      "url": "[EDIT]"
+    }
+  ],
+  "links": {
+    "github": "[EDIT]",
+    "linkedin": "[EDIT or delete]",
+    "email": "[EDIT or delete]"
+  },
+  "github_username": "[EDIT]",
+  "show_fpga_board": true,
+  "accent_preference": "cyan + phosphor green + amber LEDs"
+}

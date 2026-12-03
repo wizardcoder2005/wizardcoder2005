@@ -1,0 +1,44 @@
+name: Refresh Oscilloscope Commit Map
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-scope:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch GitHub contributions
+        env:
+          # Note: A personal access token (PROFILE_TOKEN) with `read:user` scope
+          # is required to include private contribution activity; otherwise the
+          # default github.token only sees public activity.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: python tools/fetch_contributions.py
+
+      - name: Build oscilloscope SVGs
+        run: python tools/build_scope.py
+
+      - name: Commit updated scope assets if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/contrib.json assets/scope-dark.svg assets/scope-light.svg
+          if git diff --cached --quiet; then
+            echo "No scope changes to commit."
+          else
+            git commit -m "chore: refresh oscilloscope commit map"
+            git push
+          fi
