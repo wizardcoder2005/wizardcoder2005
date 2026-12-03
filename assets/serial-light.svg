@@ -1,76 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="248" viewBox="0 0 1180 248" role="img" aria-label="Souvick Maity — IoT LCD Serial Monitor GitHub stats: 67 contributions, 2d current streak, 2d longest streak, 0 stars, 4 repos.">
-<title>Souvick Maity — IoT LCD Serial Monitor</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="240" viewBox="0 0 1180 240" role="img" aria-label="Souvick Maity — Serial Monitor GitHub stats: 67 contributions, 2d current streak, 2d longest streak, 0 stars, 4 repos.">
+<title>Souvick Maity — Serial Monitor GitHub Stats</title>
 <defs>
-<linearGradient id="pcb-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#EEF6FF"/></linearGradient>
-<pattern id="lcd-matrix" width="14" height="18" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="11" height="15" rx="1" fill="none" stroke="#064E3B" stroke-opacity="0.06" stroke-width="0.6"/></pattern>
+<linearGradient id="ser-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#EEF6FF"/></linearGradient>
 </defs>
-<rect width="1180" height="248" rx="18" fill="url(#pcb-bg)" stroke="#CBD5E1" stroke-width="1.4"/>
-<circle cx="26" cy="26" r="8" fill="none" stroke="#D97706" stroke-width="2"/>
-<circle cx="26" cy="26" r="4.2" fill="#FFFFFF"/>
-<circle cx="1154" cy="26" r="8" fill="none" stroke="#D97706" stroke-width="2"/>
-<circle cx="1154" cy="26" r="4.2" fill="#FFFFFF"/>
-<circle cx="26" cy="222" r="8" fill="none" stroke="#D97706" stroke-width="2"/>
-<circle cx="26" cy="222" r="4.2" fill="#FFFFFF"/>
-<circle cx="1154" cy="222" r="8" fill="none" stroke="#D97706" stroke-width="2"/>
-<circle cx="1154" cy="222" r="4.2" fill="#FFFFFF"/>
-<circle cx="148" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="148" cy="19" r="1.8" fill="#475569"/>
-<circle cx="172" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="172" cy="19" r="1.8" fill="#475569"/>
-<circle cx="196" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="196" cy="19" r="1.8" fill="#475569"/>
-<circle cx="220" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="220" cy="19" r="1.8" fill="#475569"/>
-<circle cx="244" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="244" cy="19" r="1.8" fill="#475569"/>
-<circle cx="268" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="268" cy="19" r="1.8" fill="#475569"/>
-<circle cx="292" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="292" cy="19" r="1.8" fill="#475569"/>
-<circle cx="316" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="316" cy="19" r="1.8" fill="#475569"/>
-<circle cx="340" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="340" cy="19" r="1.8" fill="#475569"/>
-<circle cx="364" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="364" cy="19" r="1.8" fill="#475569"/>
-<circle cx="388" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="388" cy="19" r="1.8" fill="#475569"/>
-<circle cx="412" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="412" cy="19" r="1.8" fill="#475569"/>
-<circle cx="436" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="436" cy="19" r="1.8" fill="#475569"/>
-<circle cx="460" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="460" cy="19" r="1.8" fill="#475569"/>
-<circle cx="484" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="484" cy="19" r="1.8" fill="#475569"/>
-<circle cx="508" cy="19" r="4.5" fill="none" stroke="#D97706" stroke-width="1.6"/>
-<circle cx="508" cy="19" r="1.8" fill="#475569"/>
-<text x="1084" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#475569">I2C · ADDR 0x27 · 115200</text>
-<circle cx="1104" cy="20" r="3.5" fill="#059669"><animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/></circle>
-<rect x="52" y="36" width="1076" height="178" rx="10" fill="#E2E8F0" stroke="#E2E8F0" stroke-width="1.4"/>
-<rect x="70" y="50" width="1040" height="150" rx="6" fill="#E6F7F2" stroke="#99F6E4" stroke-width="1.2"/>
-<rect x="70" y="50" width="1040" height="150" rx="6" fill="url(#lcd-matrix)"/>
-<text x="92" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#0E7490">&gt; LCD_SERIAL_MON :: WIZARDCODER2005</text>
-<text x="1088" y="74" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#064E3B">[ RX LIVE ]</text>
-<line x1="92" y1="84" x2="1088" y2="84" stroke="#064E3B" stroke-opacity="0.25" stroke-width="1"/>
-<text x="92" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" fill="#047857">STARS   <tspan font-weight="700" fill="#064E3B">0</tspan></text>
-<text x="316" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" fill="#047857">COMMITS <tspan font-weight="700" fill="#064E3B">67</tspan></text>
-<text x="92" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" fill="#047857">PRS     <tspan font-weight="700" fill="#064E3B">0</tspan></text>
-<text x="316" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" fill="#047857">ISSUES  <tspan font-weight="700" fill="#064E3B">0</tspan></text>
-<text x="92" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" fill="#047857">REPOS   <tspan font-weight="700" fill="#064E3B">4</tspan></text>
-<text x="316" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" fill="#047857">SYNC    <tspan font-weight="700" fill="#064E3B">REAL-TIME</tspan></text>
-<line x1="560" y1="96" x2="560" y2="188" stroke="#064E3B" stroke-opacity="0.28" stroke-width="1"/>
-<text x="650" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#047857">TOTAL</text>
-<text x="650" y="158" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="34" font-weight="700" fill="#064E3B">67</text>
-<text x="650" y="182" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#047857">52W CONTRIB</text>
-<line x1="738" y1="100" x2="738" y2="184" stroke="#064E3B" stroke-opacity="0.2" stroke-width="1"/>
-<text x="826" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#047857">CURRENT</text>
-<text x="826" y="158" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="34" font-weight="700" fill="#0E7490">2d</text>
-<text x="826" y="182" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#047857">STREAK</text>
-<line x1="914" y1="100" x2="914" y2="184" stroke="#064E3B" stroke-opacity="0.2" stroke-width="1"/>
-<text x="1002" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#047857">LONGEST</text>
-<text x="1002" y="158" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="34" font-weight="700" fill="#064E3B">2d</text>
-<text x="1002" y="182" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#047857">RECORD</text>
-<text x="590" y="234" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#475569">IOT CHARACTER LCD MODULE · PCF8574 I2C · LIVE GITHUB TELEMETRY</text>
+<rect width="1180" height="240" rx="20" fill="url(#ser-bg)" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="32" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.2" fill="#0F172A">SERIAL.MONITOR</text>
+<text x="184" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#475569">115200 baud  ·  /dev/ttyUSB0</text>
+<circle cx="1076" cy="29" r="3.5" fill="#059669"><animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/></circle>
+<text x="1148" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#059669">RX LIVE</text>
+<line x1="28" y1="48" x2="1152" y2="48" stroke="#E2E8F0" stroke-width="1" opacity="0.75"/>
+<line x1="560" y1="62" x2="560" y2="218" stroke="#E2E8F0" stroke-width="1" opacity="0.75"/>
+<text x="32" y="76" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#2563EB">STATS.RX</text>
+<text x="32" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#475569">&gt; STARS_EARNED</text>
+<text x="524" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#0F172A">0</text>
+<text x="32" y="131" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#475569">&gt; COMMITS_52W</text>
+<text x="524" y="131" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#0F172A">67</text>
+<text x="32" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#475569">&gt; PULL_REQUESTS</text>
+<text x="524" y="158" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#0F172A">0</text>
+<text x="32" y="185" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#475569">&gt; ISSUES_OPENED</text>
+<text x="524" y="185" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#0F172A">0</text>
+<text x="32" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#475569">&gt; REPOS_OWNED</text>
+<text x="524" y="212" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#0F172A">4</text>
+<text x="592" y="76" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#2563EB">STREAK.TELEMETRY</text>
+<text x="682" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1" fill="#475569">TOTAL CONTRIB</text>
+<text x="682" y="164" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#0F172A">67</text>
+<text x="682" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#475569">52W WINDOW</text>
+<line x1="776" y1="98" x2="776" y2="206" stroke="#E2E8F0" stroke-width="1" opacity="0.6"/>
+<text x="870" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1" fill="#475569">CURRENT STREAK</text>
+<text x="870" y="164" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#2563EB">2d</text>
+<text x="870" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#475569">ACTIVE RUN</text>
+<line x1="964" y1="98" x2="964" y2="206" stroke="#E2E8F0" stroke-width="1" opacity="0.6"/>
+<text x="1058" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1" fill="#475569">LONGEST STREAK</text>
+<text x="1058" y="164" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#059669">2d</text>
+<text x="1058" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#475569">PEAK RECORD</text>
 </svg>
