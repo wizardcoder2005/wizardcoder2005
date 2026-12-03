@@ -44,7 +44,7 @@ def render_stack(theme: str, profile: dict) -> str:
 
     parts: list[str] = [
         '<?xml version="1.0" encoding="UTF-8"?>',
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="120" viewBox="0 0 1180 120" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="132" viewBox="0 0 1180 132" '
         f'role="img" aria-label="{esc(aria)}">',
         f"<title>{esc(profile['name'])} — Stack Logos</title>",
         "<defs>",
@@ -53,15 +53,15 @@ def render_stack(theme: str, profile: dict) -> str:
         f'<stop offset="100%" stop-color="{t["bg2"]}"/>'
         f"</linearGradient>",
         "</defs>",
-        '<rect width="1180" height="120" rx="20" fill="url(#stk-bg)"/>',
-        f'<rect x="1" y="1" width="1178" height="118" rx="19" fill="none" stroke="{t["panel_border"]}" stroke-width="1"/>',
-        f'<line x1="590" y1="20" x2="590" y2="100" stroke="{t["panel_border"]}" stroke-width="1"/>',
-        f'<text x="32" y="34" font-family="{FONT_STACK}" font-size="11" font-weight="600" '
+        '<rect width="1180" height="132" rx="20" fill="url(#stk-bg)"/>',
+        f'<rect x="1" y="1" width="1178" height="130" rx="19" fill="none" stroke="{t["panel_border"]}" stroke-width="1.4"/>',
+        f'<line x1="590" y1="22" x2="590" y2="110" stroke="{t["panel_border"]}" stroke-width="1.2"/>',
+        f'<text x="32" y="38" font-family="{FONT_STACK}" font-size="13" font-weight="600" '
         f'letter-spacing="1.6" fill="{t["text_muted"]}">PLATFORMS &amp; TOOLS</text>',
-        _distribute_row(platform_logos, 32, 558, 48, 52, core, theme, t),
-        f'<text x="622" y="34" font-family="{FONT_STACK}" font-size="11" font-weight="600" '
+        _distribute_row(platform_logos, 32, 558, 54, 54, core, theme, t),
+        f'<text x="622" y="38" font-family="{FONT_STACK}" font-size="13" font-weight="600" '
         f'letter-spacing="1.6" fill="{t["text_muted"]}">LANGUAGES</text>',
-        _distribute_row(languages, 622, 1148, 48, 52, "", theme, t),
+        _distribute_row(languages, 622, 1148, 54, 54, "", theme, t),
         "</svg>",
     ]
     return "\n".join(parts)

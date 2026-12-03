@@ -58,7 +58,7 @@ def render_scope(theme: str, profile: dict, contrib: dict, is_sample: bool) -> s
 
     parts: list[str] = [
         '<?xml version="1.0" encoding="UTF-8"?>',
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="336" viewBox="0 0 1180 336" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="356" viewBox="0 0 1180 356" '
         f'role="img" aria-label="{esc(aria)}">',
         f"<title>{esc(profile['name'])} — Oscilloscope Commit Map</title>",
         "<defs>",
@@ -72,13 +72,13 @@ def render_scope(theme: str, profile: dict, contrib: dict, is_sample: bool) -> s
         f"</filter>",
         "</defs>",
         # Outer bezel (black gradient + visible border)
-        f'<rect width="1180" height="336" rx="20" fill="url(#scope-bg)" stroke="{t["bezel_border"]}" stroke-width="1.4"/>',
+        f'<rect width="1180" height="356" rx="20" fill="url(#scope-bg)" stroke="{t["bezel_border"]}" stroke-width="1.4"/>',
         # Header bar
-        f'<text x="28" y="30" font-family="{FONT_STACK}" font-size="12" font-weight="700" '
+        f'<text x="28" y="32" font-family="{FONT_STACK}" font-size="14" font-weight="700" '
         f'fill="{t["scope_trace"]}">CH1 COMMITS</text>',
-        f'<text x="156" y="30" font-family="{FONT_STACK}" font-size="11" '
+        f'<text x="172" y="32" font-family="{FONT_STACK}" font-size="12.5" '
         f'fill="{t["text_muted"]}">TIME 1W/div   TRIG ▲</text>',
-        f'<text x="1008" y="30" text-anchor="end" font-family="{FONT_STACK}" font-size="11" '
+        f'<text x="1008" y="32" text-anchor="end" font-family="{FONT_STACK}" font-size="12.5" '
         f'font-weight="700" fill="{t["accent_green"]}">[ RUN ]</text>',
         # Analog screen
         f'<rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" rx="8" fill="{t["scope_screen"]}" '
@@ -123,7 +123,7 @@ def render_scope(theme: str, profile: dict, contrib: dict, is_sample: bool) -> s
         f'stroke-width="1" opacity="0.32"/>'
     )
     parts.append(
-        f'<text x="{sx + 10}" y="{sy + 14}" font-family="{FONT_STACK}" font-size="11" '
+        f'<text x="{sx + 10}" y="{sy + 16}" font-family="{FONT_STACK}" font-size="12" '
         f'fill="{t["scope_ref"]}" opacity="0.8">REF CLK</text>'
     )
 
@@ -170,7 +170,7 @@ def render_scope(theme: str, profile: dict, contrib: dict, is_sample: bool) -> s
             f'<rect x="{sx + sw - 134}" y="{sy + 10}" width="122" height="22" rx="4" '
             f'fill="{t["bg1"]}" stroke="{t["accent_amber"]}" stroke-width="1.2"/>'
             f'<text x="{sx + sw - 73}" y="{sy + 25}" text-anchor="middle" font-family="{FONT_STACK}" '
-            f'font-size="11" font-weight="700" fill="{t["accent_amber"]}">SAMPLE DATA</text>'
+            f'font-size="12" font-weight="700" fill="{t["accent_amber"]}">SAMPLE DATA</text>'
             f"</g>"
         )
 
@@ -186,7 +186,7 @@ def render_scope(theme: str, profile: dict, contrib: dict, is_sample: bool) -> s
     for r in range(7):
         ry = ly + 10 + r * row_h
         parts.append(
-            f'<text x="{lx + 10}" y="{ry + 11:.1f}" font-family="{FONT_STACK}" font-size="11" '
+            f'<text x="{lx + 10}" y="{ry + 11:.1f}" font-family="{FONT_STACK}" font-size="12" '
             f'fill="{t["text_muted"]}">{day_names[r]}</text>'
         )
         # Baseline
@@ -216,26 +216,26 @@ def render_scope(theme: str, profile: dict, contrib: dict, is_sample: bool) -> s
         parts.append(f'<line x1="{kx}" y1="{ky}" x2="{kx + 8}" y2="{ky - 10}" stroke="{accent}" stroke-width="2" stroke-linecap="round"/>')
         parts.append(
             f'<text x="{kx}" y="{ky + 29}" text-anchor="middle" font-family="{FONT_STACK}" '
-            f'font-size="11" fill="{t["text_muted"]}">{lbl}</text>'
+            f'font-size="12" fill="{t["text_muted"]}">{lbl}</text>'
         )
     parts.append(
         f'<rect x="1040" y="262" width="46" height="22" rx="4" fill="{t["pill_bg"]}" stroke="{t["accent_green"]}" stroke-width="1"/>'
-        f'<text x="1063" y="277" text-anchor="middle" font-family="{FONT_STACK}" font-size="11" fill="{t["accent_green"]}">AUTO</text>'
+        f'<text x="1063" y="277" text-anchor="middle" font-family="{FONT_STACK}" font-size="12" fill="{t["accent_green"]}">AUTO</text>'
     )
     parts.append(
         f'<rect x="1094" y="262" width="46" height="22" rx="4" fill="{t["pill_bg"]}" stroke="{t["panel_border"]}" stroke-width="1"/>'
-        f'<text x="1117" y="277" text-anchor="middle" font-family="{FONT_STACK}" font-size="11" fill="{t["text_secondary"]}">HOLD</text>'
+        f'<text x="1117" y="277" text-anchor="middle" font-family="{FONT_STACK}" font-size="12" fill="{t["text_secondary"]}">HOLD</text>'
     )
 
-    # Footer readout (14px under logic grid)
+    # Footer readout
     parts.append(
-        f'<text x="28" y="320" font-family="{FONT_STACK}" font-size="12" font-weight="600" fill="{t["text_primary"]}">'
+        f'<text x="28" y="332" font-family="{FONT_STACK}" font-size="14" font-weight="600" fill="{t["text_primary"]}">'
         f'TOTAL: <tspan fill="{t["scope_trace"]}">{total}</tspan>   ·   '
         f'PEAK WEEK: <tspan fill="{accent}">{peak_week}</tspan>   ·   '
         f'LONGEST STREAK: <tspan fill="{t["accent_amber"]}">{longest_streak}d</tspan></text>'
     )
     parts.append(
-        f'<text x="1152" y="320" text-anchor="end" font-family="{FONT_STACK}" font-size="11" '
+        f'<text x="1152" y="332" text-anchor="end" font-family="{FONT_STACK}" font-size="12.5" '
         f'fill="{t["text_muted"]}">LOGIC CH0–CH6 (SUN–SAT) · 52W</text>'
     )
     parts.append("</svg>")

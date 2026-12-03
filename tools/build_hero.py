@@ -54,8 +54,8 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], profile: dict) -> str:
         + "/>"
     )
     parts.append(
-        f'<text x="{px0 + 24}" y="{py0 + 26}" font-family="{FONT_STACK}" font-size="11" '
-        f'font-weight="600" letter-spacing="1.4" fill="{t["text_muted"]}">VISUAL.MAP</text>'
+        f'<text x="{px0 + 24}" y="{py0 + 28}" font-family="{FONT_STACK}" font-size="13" '
+        f'font-weight="600" letter-spacing="1.5" fill="{t["text_muted"]}">VISUAL.MAP</text>'
     )
 
     # Faint PCB copper traces starting at the frame edge and running outward to end vias (>=4px from tags)
@@ -136,8 +136,8 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], profile: dict) -> str:
     )
     parts.append(f'<circle cx="{x0 + 18}" cy="{y0 + 18}" r="3.5" fill="{t["accent_amber"]}"/>')
     parts.append(
-        f'<text x="{cx}" y="{cy + 4}" text-anchor="middle" font-family="{MONO_STACK}" '
-        f'font-size="13" font-weight="600" letter-spacing="1.2" fill="{t["text_primary"]}">MCU · CORE</text>'
+        f'<text x="{cx}" y="{cy + 5}" text-anchor="middle" font-family="{MONO_STACK}" '
+        f'font-size="14.5" font-weight="600" letter-spacing="1.2" fill="{t["text_primary"]}">MCU · CORE</text>'
     )
     parts.append("</g>")
 
@@ -150,8 +150,8 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], profile: dict) -> str:
     for idx, proto_name in enumerate(active_protocols):
         _, side, frac, pin_lbls = PROTOCOL_SLOTS[idx]
         lbl_str = " ".join(pin_lbls)
-        tag_w = max(54, len(proto_name) * 8 + 24)
-        tag_h = 20
+        tag_w = max(62, len(proto_name) * 9 + 28)
+        tag_h = 24
 
         # Bracket & pin labels geometry
         if side == "top":
@@ -163,7 +163,7 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], profile: dict) -> str:
             stem_d = f"M {tx:.1f} {by} L {tx:.1f} {ty + tag_h / 2}"
             pin_txt = (
                 f'<text x="{tx:.1f}" y="{by - 6}" text-anchor="middle" font-family="{MONO_STACK}" '
-                f'font-size="11" font-weight="400" fill="{t["text_muted"]}">{esc(lbl_str)}</text>'
+                f'font-size="12" font-weight="400" fill="{t["text_muted"]}">{esc(lbl_str)}</text>'
             )
         elif side == "bottom":
             tx = fx0 + fw * frac
@@ -173,8 +173,8 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], profile: dict) -> str:
             bracket_d = f"M {bx0:.1f} {by - 5} L {bx0:.1f} {by} L {bx1:.1f} {by} L {bx1:.1f} {by - 5}"
             stem_d = f"M {tx:.1f} {by} L {tx:.1f} {ty - tag_h / 2}"
             pin_txt = (
-                f'<text x="{tx:.1f}" y="{by + 14}" text-anchor="middle" font-family="{MONO_STACK}" '
-                f'font-size="11" font-weight="400" fill="{t["text_muted"]}">{esc(lbl_str)}</text>'
+                f'<text x="{tx:.1f}" y="{by + 15}" text-anchor="middle" font-family="{MONO_STACK}" '
+                f'font-size="12" font-weight="400" fill="{t["text_muted"]}">{esc(lbl_str)}</text>'
             )
         elif side == "right":
             tx = fx1
@@ -185,9 +185,9 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], profile: dict) -> str:
             stem_d = f"M {bx} {ty:.1f} L {tx - tag_w / 2:.1f} {ty:.1f}"
             pin_txt = (
                 f'<text x="{bx + 6}" y="{ty - 6:.1f}" text-anchor="start" font-family="{MONO_STACK}" '
-                f'font-size="11" font-weight="400" fill="{t["text_muted"]}">{esc(pin_lbls[0])}</text>'
-                f'<text x="{bx + 6}" y="{ty + 13:.1f}" text-anchor="start" font-family="{MONO_STACK}" '
-                f'font-size="11" font-weight="400" fill="{t["text_muted"]}">{esc(pin_lbls[1])}</text>'
+                f'font-size="12" font-weight="400" fill="{t["text_muted"]}">{esc(pin_lbls[0])}</text>'
+                f'<text x="{bx + 6}" y="{ty + 14:.1f}" text-anchor="start" font-family="{MONO_STACK}" '
+                f'font-size="12" font-weight="400" fill="{t["text_muted"]}">{esc(pin_lbls[1])}</text>'
             )
         else:  # left
             tx = fx0
@@ -198,9 +198,9 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], profile: dict) -> str:
             stem_d = f"M {bx} {ty:.1f} L {tx + tag_w / 2:.1f} {ty:.1f}"
             pin_txt = (
                 f'<text x="{bx - 6}" y="{ty - 6:.1f}" text-anchor="end" font-family="{MONO_STACK}" '
-                f'font-size="11" font-weight="400" fill="{t["text_muted"]}">{esc(pin_lbls[0])}</text>'
-                f'<text x="{bx - 6}" y="{ty + 13:.1f}" text-anchor="end" font-family="{MONO_STACK}" '
-                f'font-size="11" font-weight="400" fill="{t["text_muted"]}">{esc(pin_lbls[1])}</text>'
+                f'font-size="12" font-weight="400" fill="{t["text_muted"]}">{esc(pin_lbls[0])}</text>'
+                f'<text x="{bx - 6}" y="{ty + 14:.1f}" text-anchor="end" font-family="{MONO_STACK}" '
+                f'font-size="12" font-weight="400" fill="{t["text_muted"]}">{esc(pin_lbls[1])}</text>'
             )
 
         # Bracket + stem + pin labels
@@ -212,7 +212,7 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], profile: dict) -> str:
         rx = tx - tag_w / 2
         ry = ty - tag_h / 2
         parts.append(
-            f'<rect x="{rx:.1f}" y="{ry:.1f}" width="{tag_w}" height="{tag_h}" rx="10" '
+            f'<rect x="{rx:.1f}" y="{ry:.1f}" width="{tag_w}" height="{tag_h}" rx="12" '
             f'fill="{tag_fill}" stroke="{hairline}" stroke-width="1"/>'
         )
         # 4px accent dot (r=2) cycling clockwise
@@ -229,21 +229,21 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], profile: dict) -> str:
             kt = f"0;{t0:.3f};{t_mid:.3f};{t1:.3f};1"
             vals = "0.25;0.25;1;0.25;0.25"
         parts.append(
-            f'<circle cx="{rx + 10:.1f}" cy="{ty:.1f}" r="2" fill="{accent}" opacity="0.25">'
+            f'<circle cx="{rx + 10:.1f}" cy="{ty:.1f}" r="2.2" fill="{accent}" opacity="0.25">'
             f'<animate attributeName="opacity" dur="{cycle_dur:.1f}s" repeatCount="indefinite" '
             f'keyTimes="{kt}" values="{vals}"/>'
             f"</circle>"
         )
         parts.append(
-            f'<text x="{rx + 18:.1f}" y="{ty + 4:.1f}" font-family="{MONO_STACK}" font-size="11" '
-            f'font-weight="600" letter-spacing="0.1em" fill="{t["text_primary"]}">{esc(proto_name.upper())}</text>'
+            f'<text x="{rx + 19:.1f}" y="{ty + 4.5:.1f}" font-family="{MONO_STACK}" font-size="12.5" '
+            f'font-weight="600" letter-spacing="0.08em" fill="{t["text_primary"]}">{esc(proto_name.upper())}</text>'
         )
     parts.append("</g>")
 
     # Caption 24px under frame (fy1=368 -> y=396)
     parts.append(
         f'<text x="{cx}" y="396" text-anchor="middle" font-family="{FONT_STACK}" '
-        f'font-size="14" font-weight="500" fill="{t["text_secondary"]}">{esc(profile["headline"])}</text>'
+        f'font-size="16" font-weight="500" fill="{t["text_secondary"]}">{esc(profile["headline"])}</text>'
     )
 
     # Square-wave strip 16px under caption (y=416..452), bottom padding 20px -> panel bottom 500
@@ -276,7 +276,7 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], profile: dict) -> str:
 def _build_role_typing(roles: list[str], vx: int, vy: int, t: dict[str, str], theme: str) -> str:
     if not roles:
         return ""
-    char_w = 10.8
+    char_w = 13.2
     slot_sec = 5.0
     total_dur = slot_sec * len(roles)
     accent = t["accent_cyan"] if theme == "dark" else t["accent_blue"]
@@ -329,7 +329,7 @@ def _build_role_typing(roles: list[str], vx: int, vy: int, t: dict[str, str], th
             f"</rect></clipPath>"
         )
         parts.append(
-            f'<text x="{vx}" y="{vy}" font-family="{MONO_STACK}" font-size="18" font-weight="500" '
+            f'<text x="{vx}" y="{vy}" font-family="{MONO_STACK}" font-size="22" font-weight="500" '
             f'fill="{accent}" textLength="{full_w:.1f}" lengthAdjust="spacing" '
             f'clip-path="url(#{clip_id})" opacity="{"1" if idx == 0 else "0"}">'
             f"{esc(role)}"
@@ -359,7 +359,7 @@ def _build_role_typing(roles: list[str], vx: int, vy: int, t: dict[str, str], th
         cursor_x.append(f"{vx:.1f}")
 
     parts.append(
-        f'<rect x="{vx + len(roles[0]) * char_w + 3:.1f}" y="{vy - 16}" width="9" height="19" rx="1" fill="{t["accent_green"]}">'
+        f'<rect x="{vx + len(roles[0]) * char_w + 3:.1f}" y="{vy - 19}" width="10" height="23" rx="1" fill="{t["accent_green"]}">'
         f'<animate attributeName="x" dur="{total_dur:.1f}s" repeatCount="indefinite" '
         f'calcMode="discrete" keyTimes="{";".join(cursor_kt)}" values="{";".join(cursor_x)}"/>'
         f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="0.9s" repeatCount="indefinite"/>'
@@ -385,27 +385,27 @@ def _build_system_info(theme: str, t: dict[str, str], profile: dict) -> str:
         + "/>"
     )
     parts.append(
-        f'<text x="{vx}" y="102" font-family="{FONT_STACK}" font-size="11" '
-        f'font-weight="600" letter-spacing="1.4" fill="{t["text_muted"]}">SYSTEM.INFO</text>'
+        f'<text x="{vx}" y="104" font-family="{FONT_STACK}" font-size="13" '
+        f'font-weight="600" letter-spacing="1.5" fill="{t["text_muted"]}">SYSTEM.INFO</text>'
     )
     parts.append(
-        f'<text x="{vx}" y="134" font-family="{MONO_STACK}" font-size="14" fill="{t["accent_green"]}">'
+        f'<text x="{vx}" y="136" font-family="{MONO_STACK}" font-size="15.5" fill="{t["accent_green"]}">'
         f'{esc(profile["host"])}:~$ <tspan fill="{t["text_primary"]}">./profile.sh</tspan></text>'
     )
-    parts.append(f'<line x1="{vx}" y1="150" x2="684" y2="150" stroke="{t["panel_border"]}" stroke-width="1" opacity="0.6"/>')
+    parts.append(f'<line x1="{vx}" y1="152" x2="684" y2="152" stroke="{t["panel_border"]}" stroke-width="1" opacity="0.6"/>')
 
     # Large stacked Name (editorial ratio)
     parts.append(
-        f'<text x="{vx}" y="226" font-family="{FONT_STACK}" font-size="58" font-weight="800" '
+        f'<text x="{vx}" y="222" font-family="{FONT_STACK}" font-size="64" font-weight="800" '
         f'letter-spacing="-0.03em" fill="{t["text_primary"]}">{esc(first_name)}</text>'
     )
     if last_name:
         parts.append(
-            f'<text x="{vx}" y="286" font-family="{FONT_STACK}" font-size="58" font-weight="800" '
+            f'<text x="{vx}" y="284" font-family="{FONT_STACK}" font-size="64" font-weight="800" '
             f'letter-spacing="-0.03em" fill="{t["text_primary"]}">{esc(last_name)}'
             f'<tspan fill="{accent}">.</tspan></text>'
         )
-        role_y = 338
+        role_y = 336
     else:
         role_y = 278
 
@@ -414,18 +414,18 @@ def _build_system_info(theme: str, t: dict[str, str], profile: dict) -> str:
 
     # Short 2-line description filling the blank space cleanly
     parts.append(
-        f'<text x="{vx}" y="{role_y + 38}" font-family="{FONT_STACK}" font-size="14" '
+        f'<text x="{vx}" y="{role_y + 40}" font-family="{FONT_STACK}" font-size="16" '
         f'fill="{t["text_secondary"]}">Deterministic firmware, bare-metal drivers, and RTOS-based</text>'
     )
     parts.append(
-        f'<text x="{vx}" y="{role_y + 60}" font-family="{FONT_STACK}" font-size="14" '
+        f'<text x="{vx}" y="{role_y + 64}" font-family="{FONT_STACK}" font-size="16" '
         f'fill="{t["text_muted"]}">control architectures where software meets hardware.</text>'
     )
 
     div_y = 446
     parts.append(f'<line x1="{vx}" y1="{div_y}" x2="684" y2="{div_y}" stroke="{t["panel_border"]}" stroke-width="0.8" opacity="0.6"/>')
     parts.append(
-        f'<text x="{vx}" y="{div_y + 26}" font-family="{MONO_STACK}" font-size="11.5" fill="{t["text_muted"]}">'
+        f'<text x="{vx}" y="{div_y + 26}" font-family="{MONO_STACK}" font-size="13" fill="{t["text_muted"]}">'
         f'CORE: {esc(profile["core_platform"])}  ·  ARCH: EMBEDDED / RTOS  ·  STATUS: BUILDING</text>'
     )
     parts.append("</g>")
@@ -467,10 +467,10 @@ def render_hero(theme: str, profile: dict) -> str:
         f'<circle cx="46" cy="40" r="4" fill="{t["text_muted"]}" opacity="0.45"/>',
         f'<circle cx="60" cy="40" r="4" fill="{t["text_muted"]}" opacity="0.45"/>',
         f'<circle cx="74" cy="40" r="4" fill="{t["text_muted"]}" opacity="0.45"/>',
-        f'<text x="96" y="44" font-family="{FONT_STACK}" font-size="12.5" font-weight="500" '
+        f'<text x="96" y="45" font-family="{FONT_STACK}" font-size="14" font-weight="500" '
         f'fill="{t["text_secondary"]}">{esc(profile["host"])}:~</text>',
-        f'<circle cx="1076" cy="40" r="3" fill="{t["accent_green"]}"/>',
-        f'<text x="1136" y="44" text-anchor="end" font-family="{FONT_STACK}" font-size="11" '
+        f'<circle cx="1064" cy="40" r="3.5" fill="{t["accent_green"]}"/>',
+        f'<text x="1136" y="45" text-anchor="end" font-family="{FONT_STACK}" font-size="13" '
         f'font-weight="500" letter-spacing="1.2" fill="{t["text_muted"]}">ONLINE</text>',
         "</g>",
     ]
