@@ -15,16 +15,16 @@
 <circle cx="48" cy="44" r="5" fill="#EF4444" opacity="0.85"/>
 <circle cx="66" cy="44" r="5" fill="#F59E0B" opacity="0.85"/>
 <circle cx="84" cy="44" r="5" fill="#10B981" opacity="0.85"/>
-<text x="108" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">souvick@bench:~</text>
+<text x="108" y="48" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="13" font-weight="600" fill="#F8FAFC">souvick@bench:~</text>
 <circle cx="1012" cy="44" r="3.5" fill="#10B981"><animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
 <circle cx="1028" cy="44" r="3.5" fill="#22D3EE"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
 <circle cx="1044" cy="44" r="3.5" fill="#F59E0B"><animate attributeName="opacity" values="1;0.35;1" dur="4.1s" repeatCount="indefinite"/></circle>
-<text x="1136" y="48" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#10B981">[ ONLINE ]</text>
+<text x="1136" y="48" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" fill="#10B981">[ ONLINE ]</text>
 </g>
 <g id="visual-map">
 <rect x="24" y="80" width="432" height="506" rx="16" fill="#0F172A" fill-opacity="0.32" stroke="#1E293B" stroke-width="1.2"/>
-<text x="40" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#94A3B8">VISUAL.MAP</text>
-<text x="440" y="106" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#22D3EE">QFP-56 · REV 1.0</text>
+<text x="40" y="106" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#94A3B8">VISUAL.MAP</text>
+<text x="440" y="106" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="10" fill="#22D3EE">QFP-56 · REV 1.0</text>
 <g id="pcb-traces" opacity="0.16">
 <path id="trace-0" d="M 204 194 L 204 148 L 176 120 L 64 120" fill="none" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path id="trace-1" d="M 228 194 L 228 136 L 252 112" fill="none" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -130,28 +130,28 @@
 <rect x="298" y="314.0" width="12" height="4" rx="1" fill="#94A3B8"/>
 </g>
 <g id="pin-labels">
-<text x="204" y="188" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#94A3B8">SWDIO</text>
-<text x="240" y="188" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#94A3B8">SWCLK</text>
-<text x="276" y="188" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#94A3B8">NRST</text>
-<text x="316" y="230" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#94A3B8">TX</text>
-<text x="316" y="254" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#94A3B8">RX</text>
-<text x="316" y="278" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#94A3B8">SDA</text>
-<text x="316" y="302" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#94A3B8">SCL</text>
-<text x="204" y="348" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#94A3B8">MOSI</text>
-<text x="240" y="348" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#94A3B8">MISO</text>
-<text x="276" y="348" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#94A3B8">SCK</text>
-<text x="164" y="246" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#94A3B8">3V3</text>
-<text x="164" y="286" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#94A3B8">GND</text>
+<text x="204" y="188" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#94A3B8">SWDIO</text>
+<text x="240" y="188" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#94A3B8">SWCLK</text>
+<text x="276" y="188" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#94A3B8">NRST</text>
+<text x="316" y="230" text-anchor="start" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#94A3B8">TX</text>
+<text x="316" y="254" text-anchor="start" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#94A3B8">RX</text>
+<text x="316" y="278" text-anchor="start" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#94A3B8">SDA</text>
+<text x="316" y="302" text-anchor="start" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#94A3B8">SCL</text>
+<text x="204" y="348" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#94A3B8">MOSI</text>
+<text x="240" y="348" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#94A3B8">MISO</text>
+<text x="276" y="348" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#94A3B8">SCK</text>
+<text x="164" y="246" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#94A3B8">3V3</text>
+<text x="164" y="286" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#94A3B8">GND</text>
 </g>
 <g id="mcu-package">
 <rect x="182" y="206" width="116" height="116" rx="8" fill="#0B1220" stroke="#22D3EE" stroke-width="1.6"/>
 <rect x="192" y="216" width="96" height="96" rx="4" fill="none" stroke="#1E293B" stroke-width="1"/>
 <circle cx="200" cy="224" r="3.5" fill="#F59E0B"/>
-<text x="240" y="268" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#F8FAFC">MCU · CORE</text>
+<text x="240" y="268" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#F8FAFC">MCU · CORE</text>
 </g>
-<text x="240" y="446" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#22D3EE">[PROFILE / EMBEDDED]</text>
-<text x="240" y="470" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#CBD5E1" textLength="328" lengthAdjust="spacing">Firmware Developer · System Architecture</text>
-<text x="240" y="496" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#10B981">~/bench $ flash --verify</text>
+<text x="240" y="446" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#22D3EE">[PROFILE / EMBEDDED]</text>
+<text x="240" y="470" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" fill="#CBD5E1" textLength="328" lengthAdjust="spacing">Firmware Developer · System Architecture</text>
+<text x="240" y="496" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" fill="#10B981">~/bench $ flash --verify</text>
 <g clip-path="url(#wave-clip)">
 <path d="M 40,550 40,530 52,530 52,550 L 64,550 64,530 76,530 76,550 L 88,550 88,530 100,530 100,550 L 112,550 112,530 124,530 124,550 L 136,550 136,530 148,530 148,550 L 160,550 160,530 172,530 172,550 L 184,550 184,530 196,530 196,550 L 208,550 208,530 220,530 220,550 L 232,550 232,530 244,530 244,550 L 256,550 256,530 268,530 268,550 L 280,550 280,530 292,530 292,550 L 304,550 304,530 316,530 316,550 L 328,550 328,530 340,530 340,550 L 352,550 352,530 364,530 364,550 L 376,550 376,530 388,530 388,550 L 400,550 400,530 412,530 412,550 L 424,550 424,530 436,530 436,550 L 448,550 448,530 460,530 460,550 L 472,550 472,530 484,530 484,550 L 496,550 496,530 508,530 508,550 L 520,550 520,530 532,530 532,550 L 544,550 544,530 556,530 556,550" fill="none" stroke="#10B981" stroke-width="1.5" opacity="0.7"><animateTransform attributeName="transform" type="translate" from="0 0" to="-48 0" dur="2.4s" repeatCount="indefinite"/></path>
 </g>
@@ -159,22 +159,22 @@
 </g>
 <g id="system-info">
 <rect x="472" y="80" width="684" height="506" rx="16" fill="#0F172A" fill-opacity="0.32" stroke="#1E293B" stroke-width="1.2"/>
-<text x="492" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#94A3B8">SYSTEM.INFO</text>
-<text x="492" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#10B981">souvick@bench:~$ <tspan fill="#F8FAFC">./profile.sh</tspan></text>
+<text x="492" y="106" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#94A3B8">SYSTEM.INFO</text>
+<text x="492" y="142" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="14" fill="#10B981">souvick@bench:~$ <tspan fill="#F8FAFC">./profile.sh</tspan></text>
 <line x1="492" y1="158" x2="1136" y2="158" stroke="#1E293B" stroke-width="1" opacity="0.7"/>
-<text x="588" y="196" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#94A3B8">&gt; NAME</text>
-<text x="608" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Souvick Maity</text>
-<text x="588" y="238" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#94A3B8">&gt; ROLE</text>
+<text x="588" y="196" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" fill="#94A3B8">&gt; NAME</text>
+<text x="608" y="196" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="22" font-weight="700" fill="#F8FAFC">Souvick Maity</text>
+<text x="588" y="238" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" fill="#94A3B8">&gt; ROLE</text>
 <clipPath id="role-clip-0"><rect x="608" y="222" width="162.0" height="22"><animate attributeName="width" dur="15.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0083;0.0167;0.0250;0.0333;0.0417;0.0500;0.0583;0.0667;0.0750;0.0833;0.0917;0.1000;0.1083;0.1167;0.1250;0.1333;0.1417;0.1500;0.2933;0.3267;1" values="0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;162.0;162.0;0"/></rect></clipPath>
-<text x="608" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#22D3EE" textLength="162.0" lengthAdjust="spacing" clip-path="url(#role-clip-0)" opacity="1">Firmware Developer<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.0083;0.0167;0.0250;0.0333;0.0417;0.0500;0.0583;0.0667;0.0750;0.0833;0.0917;0.1000;0.1083;0.1167;0.1250;0.1333;0.1417;0.1500;0.2933;0.3267;1" values="0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
+<text x="608" y="238" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="15" font-weight="600" fill="#22D3EE" textLength="162.0" lengthAdjust="spacing" clip-path="url(#role-clip-0)" opacity="1">Firmware Developer<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.0083;0.0167;0.0250;0.0333;0.0417;0.0500;0.0583;0.0667;0.0750;0.0833;0.0917;0.1000;0.1083;0.1167;0.1250;0.1333;0.1417;0.1500;0.2933;0.3267;1" values="0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
 <clipPath id="role-clip-1"><rect x="608" y="222" width="144.0" height="22"><animate attributeName="width" dur="15.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.3333;0.3427;0.3521;0.3615;0.3708;0.3802;0.3896;0.3990;0.4083;0.4177;0.4271;0.4365;0.4458;0.4552;0.4646;0.4740;0.4833;0.6267;0.6600;1" values="0;0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;144.0;144.0;0"/></rect></clipPath>
-<text x="608" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#22D3EE" textLength="144.0" lengthAdjust="spacing" clip-path="url(#role-clip-1)" opacity="0">System Architect<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.3333;0.3427;0.3521;0.3615;0.3708;0.3802;0.3896;0.3990;0.4083;0.4177;0.4271;0.4365;0.4458;0.4552;0.4646;0.4740;0.4833;0.6267;0.6600;1" values="0;0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
+<text x="608" y="238" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="15" font-weight="600" fill="#22D3EE" textLength="144.0" lengthAdjust="spacing" clip-path="url(#role-clip-1)" opacity="0">System Architect<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.3333;0.3427;0.3521;0.3615;0.3708;0.3802;0.3896;0.3990;0.4083;0.4177;0.4271;0.4365;0.4458;0.4552;0.4646;0.4740;0.4833;0.6267;0.6600;1" values="0;0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
 <clipPath id="role-clip-2"><rect x="608" y="222" width="216.0" height="22"><animate attributeName="width" dur="15.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.6667;0.6729;0.6792;0.6854;0.6917;0.6979;0.7042;0.7104;0.7167;0.7229;0.7292;0.7354;0.7417;0.7479;0.7542;0.7604;0.7667;0.7729;0.7792;0.7854;0.7917;0.7979;0.8042;0.8104;0.8167;0.9600;0.9933;1" values="0;0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0;189.0;198.0;207.0;216.0;216.0;216.0;0"/></rect></clipPath>
-<text x="608" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#22D3EE" textLength="216.0" lengthAdjust="spacing" clip-path="url(#role-clip-2)" opacity="0">Embedded Systems Builder<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6667;0.6729;0.6792;0.6854;0.6917;0.6979;0.7042;0.7104;0.7167;0.7229;0.7292;0.7354;0.7417;0.7479;0.7542;0.7604;0.7667;0.7729;0.7792;0.7854;0.7917;0.7979;0.8042;0.8104;0.8167;0.9600;0.9933;1" values="0;0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
+<text x="608" y="238" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="15" font-weight="600" fill="#22D3EE" textLength="216.0" lengthAdjust="spacing" clip-path="url(#role-clip-2)" opacity="0">Embedded Systems Builder<animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6667;0.6729;0.6792;0.6854;0.6917;0.6979;0.7042;0.7104;0.7167;0.7229;0.7292;0.7354;0.7417;0.7479;0.7542;0.7604;0.7667;0.7729;0.7792;0.7854;0.7917;0.7979;0.8042;0.8104;0.8167;0.9600;0.9933;1" values="0;0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;0;0"/></text>
 <rect x="772.0" y="225" width="8" height="16" rx="1" fill="#10B981"><animate attributeName="x" dur="15.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.0083;0.0167;0.0250;0.0333;0.0417;0.0500;0.0583;0.0667;0.0750;0.0833;0.0917;0.1000;0.1083;0.1167;0.1250;0.1333;0.1417;0.1500;0.3200;0.3333;0.3427;0.3521;0.3615;0.3708;0.3802;0.3896;0.3990;0.4083;0.4177;0.4271;0.4365;0.4458;0.4552;0.4646;0.4740;0.4833;0.6533;0.6667;0.6729;0.6792;0.6854;0.6917;0.6979;0.7042;0.7104;0.7167;0.7229;0.7292;0.7354;0.7417;0.7479;0.7542;0.7604;0.7667;0.7729;0.7792;0.7854;0.7917;0.7979;0.8042;0.8104;0.8167;0.9867;1" values="608.0;619.0;628.0;637.0;646.0;655.0;664.0;673.0;682.0;691.0;700.0;709.0;718.0;727.0;736.0;745.0;754.0;763.0;772.0;772.0;608.0;619.0;628.0;637.0;646.0;655.0;664.0;673.0;682.0;691.0;700.0;709.0;718.0;727.0;736.0;745.0;754.0;754.0;608.0;619.0;628.0;637.0;646.0;655.0;664.0;673.0;682.0;691.0;700.0;709.0;718.0;727.0;736.0;745.0;754.0;763.0;772.0;781.0;790.0;799.0;808.0;817.0;826.0;826.0;608.0"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="0.9s" repeatCount="indefinite"/></rect>
-<text x="588" y="278" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#94A3B8">&gt; FOCUS</text>
-<text x="608" y="278" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#CBD5E1">Firmware × Hardware integration</text>
-<text x="588" y="336" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#94A3B8">&gt; PLATFORMS</text>
+<text x="588" y="278" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" fill="#94A3B8">&gt; FOCUS</text>
+<text x="608" y="278" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="14" fill="#CBD5E1">Firmware × Hardware integration</text>
+<text x="588" y="336" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" fill="#94A3B8">&gt; PLATFORMS</text>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="3.4s" begin="0.00s" repeatCount="indefinite"/>
 <g><title>STM32</title><rect x="608.0" y="312.0" width="38" height="38" rx="9" fill="#083344" stroke="#22D3EE" stroke-width="1.5"/><g transform="translate(615.0,319.0) scale(1.000)"><circle cx="12" cy="12" r="10.5" fill="#38B6E8"/><path d="M12 8.2 C11.3 6.8 9.2 5.0 6.2 5.4 C4.2 5.7 3.8 7.8 4.8 9.8 C5.6 11.4 7.8 12.2 10.2 12.2 C7.8 12.8 6.4 14.4 6.8 16.4 C7.2 18.2 9.4 18.4 11.0 16.4 C11.5 15.8 11.8 14.8 12 13.8 C12.2 14.8 12.5 15.8 13.0 16.4 C14.6 18.4 16.8 18.2 17.2 16.4 C17.6 14.4 16.2 12.8 13.8 12.2 C16.2 12.2 18.4 11.4 19.2 9.8 C20.2 7.8 19.8 5.7 17.8 5.4 C14.8 5.0 12.7 6.8 12 8.2 Z" fill="#FFFFFF"/><rect x="11.4" y="8.5" width="1.2" height="6.8" rx="0.6" fill="#38B6E8"/></g></g>
@@ -199,7 +199,7 @@
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="4.6s" begin="1.25s" repeatCount="indefinite"/>
 <g><title>LTspice</title><rect x="858.0" y="312.0" width="38" height="38" rx="9" fill="#0F172A" stroke="#334155" stroke-width="1.0"/><g transform="translate(865.0,319.0) scale(1.000)"><rect x="2" y="2" width="20" height="20" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/><path d="M3.5 18.2 C6.2 16.2 7.2 12.2 8.2 9.4 C9.0 7.2 10.2 6.0 11.4 6.0 C10.2 8.8 9.2 12.4 8.6 15.8 L13.2 15.8 L12.4 18.2 Z" fill="#9E0B22"/><path d="M11.8 6.0 L20.5 6.0 L18.4 8.4 L16.2 8.4 C15.6 11.6 14.8 15.4 12.8 18.2 L10.4 18.2 C12.2 15.4 13.0 11.6 13.4 8.4 L11.0 8.4 Z" fill="#9E0B22"/></g></g>
 </g>
-<text x="588" y="388" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#94A3B8">&gt; LANG</text>
+<text x="588" y="388" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" fill="#94A3B8">&gt; LANG</text>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="3.4s" begin="0.00s" repeatCount="indefinite"/>
 <g><title>C</title><rect x="608.0" y="364.0" width="38" height="38" rx="9" fill="#0F172A" stroke="#334155" stroke-width="1.0"/><g transform="translate(615.0,371.0) scale(1.000)"><polygon points="12,2 20.5,7 20.5,17 12,22 3.5,17 3.5,7" fill="#38BDF8" fill-opacity="0.2" stroke="#38BDF8" stroke-width="1.6"/><path d="M15.6 9.4 A4.6 4.6 0 1 0 15.6 14.6" fill="none" stroke="#F8FAFC" stroke-width="2.4" stroke-linecap="round"/></g></g>
@@ -225,7 +225,7 @@
 <g><title>Verilog</title><rect x="858.0" y="364.0" width="38" height="38" rx="9" fill="#0F172A" stroke="#334155" stroke-width="1.0"/><g transform="translate(865.0,371.0) scale(1.000)"><path d="M4 8 H7 M4 16 H7 M17 12 H21" stroke="#F8FAFC" stroke-width="1.6" stroke-linecap="round"/><path d="M7 6 H12 A6 6 0 0 1 12 18 H7 Z" fill="#7C3AED" fill-opacity="0.28" stroke="#7C3AED" stroke-width="1.6"/><path d="M9 12 H11 V10 H13 V14 H15 V12" fill="none" stroke="#10B981" stroke-width="1.3"/></g></g>
 </g>
 <line x1="492" y1="522" x2="1136" y2="522" stroke="#1E293B" stroke-width="0.8" opacity="0.6"/>
-<text x="492" y="566" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">CORE: STM32  ·  ARCH: EMBEDDED / RTOS  ·  STATUS: BUILDING</text>
+<text x="492" y="566" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11" fill="#94A3B8">CORE: STM32  ·  ARCH: EMBEDDED / RTOS  ·  STATUS: BUILDING</text>
 </g>
 <rect width="1180" height="610" rx="24" fill="url(#scanlines)" pointer-events="none"/>
 </svg>

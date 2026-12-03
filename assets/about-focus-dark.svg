@@ -10,18 +10,18 @@
 <rect x="1" y="1" width="1178" height="178" rx="19" fill="none" stroke="#1E293B" stroke-width="1.4"/>
 <g>
 <rect x="24" y="20" width="554" height="140" rx="14" fill="#0F172A" fill-opacity="0.32" stroke="#1E293B" stroke-width="1.2"/>
-<text x="52" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F59E0B">01</text>
-<text x="52" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.4" fill="#F8FAFC">ABOUT</text>
+<text x="52" y="54" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="16" font-weight="700" fill="#F59E0B">01</text>
+<text x="52" y="82" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="15" font-weight="700" letter-spacing="1.4" fill="#F8FAFC">ABOUT</text>
 <line x1="52" y1="94" x2="144" y2="94" stroke="#22D3EE" stroke-width="1.2" opacity="0.6"/>
-<text x="52" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Souvick Maity · Firmware Developer</text>
-<text x="52" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">System Architecture · Embedded Systems</text>
+<text x="52" y="118" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="13.5" fill="#CBD5E1">Souvick Maity · Firmware Developer</text>
+<text x="52" y="140" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12.5" fill="#94A3B8">System Architecture · Embedded Systems</text>
 </g>
 <g>
 <rect x="602" y="20" width="554" height="140" rx="14" fill="#0F172A" fill-opacity="0.32" stroke="#1E293B" stroke-width="1.2"/>
-<text x="630" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F59E0B">02</text>
-<text x="630" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.4" fill="#F8FAFC">FOCUS</text>
+<text x="630" y="54" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="16" font-weight="700" fill="#F59E0B">02</text>
+<text x="630" y="82" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="15" font-weight="700" letter-spacing="1.4" fill="#F8FAFC">FOCUS</text>
 <line x1="630" y1="94" x2="722" y2="94" stroke="#22D3EE" stroke-width="1.2" opacity="0.6"/>
-<text x="630" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Firmware × Hardware integration</text>
-<text x="630" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Deterministic Drivers · Hardware Interfaces</text>
+<text x="630" y="118" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="13.5" fill="#CBD5E1">Firmware × Hardware integration</text>
+<text x="630" y="140" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12.5" fill="#94A3B8">Deterministic Drivers · Hardware Interfaces</text>
 </g>
 </svg>

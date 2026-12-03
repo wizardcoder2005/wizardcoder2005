@@ -16,6 +16,8 @@ SVG_TARGETS: list[tuple[Path, int]] = [
     (ASSETS_DIR / "about-focus-light.svg", 150 * 1024),
     (ASSETS_DIR / "stack-dark.svg", 150 * 1024),
     (ASSETS_DIR / "stack-light.svg", 150 * 1024),
+    (ASSETS_DIR / "pinned-dark.svg", 150 * 1024),
+    (ASSETS_DIR / "pinned-light.svg", 150 * 1024),
     (ASSETS_DIR / "architecture-dark.svg", 150 * 1024),
     (ASSETS_DIR / "architecture-light.svg", 150 * 1024),
     (ASSETS_DIR / "bench-dark.svg", 150 * 1024),

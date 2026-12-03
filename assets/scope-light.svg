@@ -6,9 +6,9 @@
 <filter id="trace-glow" x="-10%" y="-20%" width="120%" height="140%"><feGaussianBlur stdDeviation="2.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <rect width="1180" height="380" rx="20" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.6"/>
-<text x="32" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F766E">CH1 COMMITS</text>
-<text x="164" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">TIME 1W/div   TRIG ▲</text>
-<text x="1004" y="34" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#059669">[ RUN ]</text>
+<text x="32" y="34" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" fill="#0F766E">CH1 COMMITS</text>
+<text x="164" y="34" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11" fill="#475569">TIME 1W/div   TRIG ▲</text>
+<text x="1004" y="34" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11" font-weight="700" fill="#059669">[ RUN ]</text>
 <rect x="28" y="52" width="980" height="144" rx="8" fill="#F0FDF9" stroke="#CBD5E1" stroke-width="1.2"/>
 <g id="graticule">
 <line x1="126.0" y1="52" x2="126.0" y2="196" stroke="#CCFBF1" stroke-width="0.9"/>
@@ -31,13 +31,13 @@
 <line x1="518.0" y1="52" x2="518.0" y2="196" stroke="#CCFBF1" stroke-width="1.2" stroke-dasharray="2 4"/>
 </g>
 <path d="M 40,82 40,70 58,70 58,82 L 77,82 77,70 95,70 95,82 L 114,82 114,70 132,70 132,82 L 151,82 151,70 169,70 169,82 L 188,82 188,70 206,70 206,82 L 225,82 225,70 243,70 243,82 L 262,82 262,70 280,70 280,82 L 299,82 299,70 317,70 317,82 L 336,82 336,70 354,70 354,82 L 373,82 373,70 391,70 391,82 L 410,82 410,70 428,70 428,82 L 447,82 447,70 465,70 465,82 L 484,82 484,70 502,70 502,82 L 521,82 521,70 539,70 539,82 L 558,82 558,70 576,70 576,82 L 595,82 595,70 613,70 613,82 L 632,82 632,70 650,70 650,82 L 669,82 669,70 687,70 687,82 L 706,82 706,70 724,70 724,82 L 743,82 743,70 761,70 761,82 L 780,82 780,70 798,70 798,82 L 817,82 817,70 835,70 835,82 L 854,82 854,70 872,70 872,82 L 891,82 891,70 909,70 909,82 L 928,82 928,70 946,70 946,82 L 965,82 965,70 983,70 983,82" fill="none" stroke="#2563EB" stroke-width="1" opacity="0.32"/>
-<text x="38" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#2563EB" opacity="0.8">REF CLK</text>
+<text x="38" y="66" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#2563EB" opacity="0.8">REF CLK</text>
 <path d="M 40.0,156.6 L 58.7,128.9 L 77.5,152.3 L 96.2,180.0 L 115.0,135.3 L 133.7,118.3 L 152.5,165.1 L 171.2,122.6 L 190.0,109.8 L 208.7,156.6 L 227.5,154.5 L 246.2,128.9 L 264.9,124.7 L 283.7,139.6 L 302.4,180.0 L 321.2,160.9 L 339.9,120.4 L 358.7,90.6 L 377.4,146.0 L 396.2,146.0 L 414.9,163.0 L 433.6,148.1 L 452.4,120.4 L 471.1,109.8 L 489.9,160.9 L 508.6,180.0 L 527.4,143.8 L 546.1,137.4 L 564.9,94.9 L 583.6,135.3 L 602.4,146.0 L 621.1,150.2 L 639.8,165.1 L 658.6,156.6 L 677.3,116.2 L 696.1,80.0 L 714.8,137.4 L 733.6,137.4 L 752.3,154.5 L 771.1,146.0 L 789.8,109.8 L 808.5,143.8 L 827.3,167.2 L 846.0,180.0 L 864.8,135.3 L 883.5,139.6 L 902.3,99.1 L 921.0,135.3 L 939.8,156.6 L 958.5,116.2 L 977.3,139.6 L 996.0,137.4" fill="none" stroke="#0F766E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
 <polygon points="696.1,58 691.1,67 701.1,67" fill="#D97706"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></polygon>
 <line x1="28" y1="52" x2="28" y2="196" stroke="#0F766E" stroke-width="1.2" opacity="0.35"><animate attributeName="x1" from="28" to="1008" dur="7.5s" repeatCount="indefinite"/><animate attributeName="x2" from="28" to="1008" dur="7.5s" repeatCount="indefinite"/></line>
-<g opacity="0.88"><rect x="874" y="62" width="122" height="22" rx="4" fill="#F8FAFC" stroke="#D97706" stroke-width="1.2"/><text x="935" y="77" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D97706">SAMPLE DATA</text></g>
+<g opacity="0.88"><rect x="874" y="62" width="122" height="22" rx="4" fill="#F8FAFC" stroke="#D97706" stroke-width="1.2"/><text x="935" y="77" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="10.5" font-weight="700" fill="#D97706">SAMPLE DATA</text></g>
 <rect x="28" y="208" width="980" height="126" rx="8" fill="#F0FDF9" stroke="#CBD5E1" stroke-width="1.2"/>
-<text x="38" y="229.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">SUN</text>
+<text x="38" y="229.0" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">SUN</text>
 <line x1="76" y1="230.7" x2="996" y2="230.7" stroke="#E2E8F0" stroke-width="1"/>
 <rect x="94.7" y="220.0" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.81"/>
 <rect x="112.4" y="220.0" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.69"/>
@@ -69,7 +69,7 @@
 <rect x="908.5" y="220.0" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.81"/>
 <rect x="943.9" y="220.0" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="1.00"/>
 <rect x="961.6" y="220.0" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.69"/>
-<text x="38" y="244.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">MON</text>
+<text x="38" y="244.7" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">MON</text>
 <line x1="76" y1="246.4" x2="996" y2="246.4" stroke="#E2E8F0" stroke-width="1"/>
 <rect x="77.0" y="235.7" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.81"/>
 <rect x="94.7" y="235.7" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.93"/>
@@ -117,7 +117,7 @@
 <rect x="943.9" y="235.7" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.93"/>
 <rect x="961.6" y="235.7" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.81"/>
 <rect x="979.3" y="235.7" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="1.00"/>
-<text x="38" y="260.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">TUE</text>
+<text x="38" y="260.4" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">TUE</text>
 <line x1="76" y1="262.1" x2="996" y2="262.1" stroke="#E2E8F0" stroke-width="1"/>
 <rect x="77.0" y="251.4" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.69"/>
 <rect x="94.7" y="251.4" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.81"/>
@@ -167,7 +167,7 @@
 <rect x="943.9" y="251.4" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.81"/>
 <rect x="961.6" y="251.4" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.69"/>
 <rect x="979.3" y="251.4" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.93"/>
-<text x="38" y="276.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">WED</text>
+<text x="38" y="276.1" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">WED</text>
 <line x1="76" y1="277.9" x2="996" y2="277.9" stroke="#E2E8F0" stroke-width="1"/>
 <rect x="77.0" y="267.1" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.81"/>
 <rect x="94.7" y="267.1" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.81"/>
@@ -217,7 +217,7 @@
 <rect x="943.9" y="267.1" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="1.00"/>
 <rect x="961.6" y="267.1" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.93"/>
 <rect x="979.3" y="267.1" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.93"/>
-<text x="38" y="291.9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">THU</text>
+<text x="38" y="291.9" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">THU</text>
 <line x1="76" y1="293.6" x2="996" y2="293.6" stroke="#E2E8F0" stroke-width="1"/>
 <rect x="77.0" y="282.9" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.69"/>
 <rect x="94.7" y="282.9" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.93"/>
@@ -267,7 +267,7 @@
 <rect x="943.9" y="282.9" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.93"/>
 <rect x="961.6" y="282.9" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.81"/>
 <rect x="979.3" y="282.9" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.93"/>
-<text x="38" y="307.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">FRI</text>
+<text x="38" y="307.6" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">FRI</text>
 <line x1="76" y1="309.3" x2="996" y2="309.3" stroke="#E2E8F0" stroke-width="1"/>
 <rect x="77.0" y="298.6" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.57"/>
 <rect x="94.7" y="298.6" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.81"/>
@@ -316,7 +316,7 @@
 <rect x="943.9" y="298.6" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="1.00"/>
 <rect x="961.6" y="298.6" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.69"/>
 <rect x="979.3" y="298.6" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.81"/>
-<text x="38" y="323.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">SAT</text>
+<text x="38" y="323.3" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">SAT</text>
 <line x1="76" y1="325.0" x2="996" y2="325.0" stroke="#E2E8F0" stroke-width="1"/>
 <rect x="94.7" y="314.3" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.93"/>
 <rect x="112.4" y="314.3" width="15.2" height="9.7" rx="1.5" fill="#2563EB" fill-opacity="0.57"/>
@@ -351,15 +351,15 @@
 <rect x="1024" y="52" width="132" height="282" rx="10" fill="#FFFFFF" fill-opacity="0.78" stroke="#CBD5E1" stroke-width="1.1"/>
 <circle cx="1094" cy="96" r="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
 <line x1="1094" y1="96" x2="1103" y2="85" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
-<text x="1094" y="128" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">VOLTS/DIV</text>
+<text x="1094" y="128" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">VOLTS/DIV</text>
 <circle cx="1094" cy="166" r="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
 <line x1="1094" y1="166" x2="1103" y2="155" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
-<text x="1094" y="198" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">TIME/DIV</text>
+<text x="1094" y="198" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">TIME/DIV</text>
 <circle cx="1094" cy="236" r="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
 <line x1="1094" y1="236" x2="1103" y2="225" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
-<text x="1094" y="268" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">TRIG LVL</text>
-<rect x="1044" y="294" width="44" height="22" rx="4" fill="#F8FAFC" stroke="#059669" stroke-width="1"/><text x="1066" y="309" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#059669">AUTO</text>
-<rect x="1096" y="294" width="44" height="22" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/><text x="1118" y="309" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#334155">HOLD</text>
-<text x="32" y="360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">TOTAL: <tspan fill="#0F766E">987</tspan>   ·   PEAK WEEK: <tspan fill="#2563EB">47</tspan>   ·   LONGEST STREAK: <tspan fill="#D97706">14d</tspan></text>
-<text x="1148" y="360" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">LOGIC CH0–CH6 (SUN–SAT) · 52W</text>
+<text x="1094" y="268" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#475569">TRIG LVL</text>
+<rect x="1044" y="294" width="44" height="22" rx="4" fill="#F8FAFC" stroke="#059669" stroke-width="1"/><text x="1066" y="309" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#059669">AUTO</text>
+<rect x="1096" y="294" width="44" height="22" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/><text x="1118" y="309" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="9" fill="#334155">HOLD</text>
+<text x="32" y="360" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="600" fill="#0F172A">TOTAL: <tspan fill="#0F766E">987</tspan>   ·   PEAK WEEK: <tspan fill="#2563EB">47</tspan>   ·   LONGEST STREAK: <tspan fill="#D97706">14d</tspan></text>
+<text x="1148" y="360" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="10.5" fill="#475569">LOGIC CH0–CH6 (SUN–SAT) · 52W</text>
 </svg>

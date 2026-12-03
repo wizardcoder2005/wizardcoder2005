@@ -8,8 +8,8 @@
 <rect width="1180" height="240" rx="20" fill="url(#bench-bg)"/>
 <rect width="1180" height="240" rx="20" fill="url(#bench-grid)"/>
 <rect x="1" y="1" width="1178" height="238" rx="19" fill="none" stroke="#1E293B" stroke-width="1.4"/>
-<text x="32" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6" fill="#F8FAFC">WORKBENCH.BOARDS</text>
-<text x="1148" y="34" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#94A3B8">GENERIC TOP-DOWN SILHOUETTES</text>
+<text x="32" y="34" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="12" font-weight="700" letter-spacing="1.6" fill="#F8FAFC">WORKBENCH.BOARDS</text>
+<text x="1148" y="34" text-anchor="end" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="10" fill="#94A3B8">GENERIC TOP-DOWN SILHOUETTES</text>
 <path d="M 224 124 L 268 124 M 404 124 L 448 124 M 628 124 L 672 124 M 884 124 L 932 124" fill="none" stroke="#22D3EE" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.55"/>
 <circle r="2.8" fill="#10B981" opacity="0.9"><animateMotion dur="4.2s" repeatCount="indefinite" path="M 130 124 L 1040 124"/></circle>
 <g id="board-stm32">
@@ -74,7 +74,7 @@
 <rect x="180.0" y="122.0" width="4" height="4" rx="0.8" fill="#F59E0B"/>
 <rect x="180.0" y="132.0" width="4" height="4" rx="0.8" fill="#F59E0B"/>
 <circle cx="204.0" cy="84.0" r="3.2" fill="#10B981"><animate attributeName="opacity" values="1;0.2;1" dur="2.2s" repeatCount="indefinite"/></circle>
-<text x="132" y="214" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#22D3EE">STM32</text>
+<text x="132" y="214" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11.5" font-weight="700" fill="#22D3EE">STM32</text>
 </g>
 <g id="board-esp32">
 <rect x="268" y="64" width="136" height="118" rx="7" fill="#0B192C" stroke="#334155" stroke-width="1.2"/>
@@ -109,7 +109,7 @@
 <rect x="378" y="96" width="12" height="12" rx="2" fill="#1E293B" stroke="#94A3B8"/>
 <rect x="378" y="138" width="12" height="12" rx="2" fill="#1E293B" stroke="#94A3B8"/>
 <circle cx="386.0" cy="123.0" r="3.2" fill="#22D3EE"><animate attributeName="opacity" values="1;0.2;1" dur="2.9s" repeatCount="indefinite"/></circle>
-<text x="336" y="214" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F8FAFC">ESP32</text>
+<text x="336" y="214" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11.5" font-weight="600" fill="#F8FAFC">ESP32</text>
 </g>
 <g id="board-arduino">
 <rect x="448" y="62" width="180" height="122" rx="6" fill="#0F2922" stroke="#334155" stroke-width="1.2"/>
@@ -143,7 +143,7 @@
 <rect x="510" y="112" width="84" height="24" rx="2" fill="#0B1220" stroke="#94A3B8" stroke-width="1"/>
 <g transform="translate(540.0,112.0) scale(1.000)"><path d="M7.5 8.5 C4.5 8.5 3 10.5 3 12 C3 13.5 4.5 15.5 7.5 15.5 C10 15.5 11.2 13.5 12 12 C12.8 10.5 14 8.5 16.5 8.5 C19.5 8.5 21 10.5 21 12 C21 13.5 19.5 15.5 16.5 15.5 C14 15.5 12.8 13.5 12 12 C11.2 10.5 10 8.5 7.5 8.5 Z" fill="none" stroke="#14B8A6" stroke-width="2.1"/><path d="M6.2 12 H8.8" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/><path d="M15.2 12 H17.8 M16.5 10.7 V13.3" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/></g>
 <circle cx="608.0" cy="124.0" r="3.2" fill="#F59E0B"><animate attributeName="opacity" values="1;0.2;1" dur="3.5s" repeatCount="indefinite"/></circle>
-<text x="538" y="214" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F8FAFC">ARDUINO</text>
+<text x="538" y="214" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11.5" font-weight="600" fill="#F8FAFC">ARDUINO</text>
 </g>
 <g id="board-rpi">
 <rect x="672" y="58" width="212" height="130" rx="8" fill="#0F2922" stroke="#334155" stroke-width="1.2"/>
@@ -193,7 +193,7 @@
 <rect x="852" y="108" width="36" height="32" rx="2" fill="#94A3B8" opacity="0.85"/>
 <rect x="852" y="148" width="36" height="30" rx="2" fill="#94A3B8" opacity="0.85"/>
 <circle cx="694.0" cy="168.0" r="3.2" fill="#10B981"><animate attributeName="opacity" values="1;0.2;1" dur="1.7s" repeatCount="indefinite"/></circle>
-<text x="778" y="214" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F8FAFC">RASPBERRY PI</text>
+<text x="778" y="214" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11.5" font-weight="600" fill="#F8FAFC">RASPBERRY PI</text>
 </g>
 <g id="board-fpga">
 <rect x="932" y="58" width="208" height="130" rx="8" fill="#0B192C" stroke="#334155" stroke-width="1.2"/>
@@ -249,6 +249,6 @@
 <circle cx="1097.0" cy="164.0" r="3.2" fill="#22D3EE"><animate attributeName="opacity" values="1;0.2;1" dur="2.5s" repeatCount="indefinite"/></circle>
 <circle cx="1108.0" cy="164.0" r="3.2" fill="#10B981"><animate attributeName="opacity" values="1;0.2;1" dur="3.1s" repeatCount="indefinite"/></circle>
 <circle cx="1119.0" cy="164.0" r="3.2" fill="#22D3EE"><animate attributeName="opacity" values="1;0.2;1" dur="2.1s" repeatCount="indefinite"/></circle>
-<text x="1036" y="214" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F8FAFC">FPGA</text>
+<text x="1036" y="214" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Cambria, serif" font-size="11.5" font-weight="600" fill="#F8FAFC">FPGA</text>
 </g>
 </svg>
