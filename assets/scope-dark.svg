@@ -348,7 +348,7 @@
 <rect x="908.5" y="314.3" width="15.2" height="9.7" rx="1.5" fill="#22D3EE" fill-opacity="0.69"/>
 <rect x="943.9" y="314.3" width="15.2" height="9.7" rx="1.5" fill="#22D3EE" fill-opacity="0.93"/>
 <rect x="961.6" y="314.3" width="15.2" height="9.7" rx="1.5" fill="#22D3EE" fill-opacity="0.81"/>
-<rect x="1024" y="52" width="132" height="282" rx="10" fill="#0F172A" fill-opacity="0.32" stroke="#1E293B" stroke-width="1.1"/>
+<rect x="1024" y="52" width="132" height="282" rx="10" fill="#0F172A" fill-opacity="0.22" stroke="#1E293B" stroke-width="1.1"/>
 <circle cx="1094" cy="96" r="18" fill="#0B1220" stroke="#1E293B" stroke-width="1.4"/>
 <line x1="1094" y1="96" x2="1103" y2="85" stroke="#22D3EE" stroke-width="2" stroke-linecap="round"/>
 <text x="1094" y="128" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9" fill="#94A3B8">VOLTS/DIV</text>

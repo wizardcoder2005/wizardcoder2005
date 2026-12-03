@@ -28,12 +28,8 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], headline: str) -> str:
         + "/>"
     )
     parts.append(
-        f'<text x="{40 + dx}" y="106" font-family="{FONT_STACK}" font-size="11" '
-        f'font-weight="600" letter-spacing="1.5" fill="{t["text_muted"]}">VISUAL.MAP</text>'
-    )
-    parts.append(
-        f'<text x="{440 + dx}" y="106" text-anchor="end" font-family="{FONT_STACK}" font-size="10" '
-        f'fill="{t["accent_cyan"] if theme == "dark" else t["accent_blue"]}">QFP-56 · REV 1.0</text>'
+        f'<text x="{40 + dx}" y="106" font-family="{FONT_STACK}" font-size="10.5" '
+        f'font-weight="500" letter-spacing="1.6" fill="{t["text_muted"]}">VISUAL.MAP</text>'
     )
 
     # Faint PCB copper traces fanning out from pins (45/90 deg)
@@ -140,16 +136,8 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], headline: str) -> str:
     parts.append("</g>")
 
     parts.append(
-        f'<text x="{cx}" y="446" text-anchor="middle" font-family="{FONT_STACK}" '
-        f'font-size="11" font-weight="600" letter-spacing="1.4" fill="{accent_edge}">[PROFILE / EMBEDDED]</text>'
-    )
-    parts.append(
-        f'<text x="{cx}" y="470" text-anchor="middle" font-family="{FONT_STACK}" '
-        f'font-size="12" fill="{t["text_secondary"]}">{esc(headline)}</text>'
-    )
-    parts.append(
-        f'<text x="{cx}" y="496" text-anchor="middle" font-family="{FONT_STACK}" '
-        f'font-size="12" fill="{t["accent_green"]}">~/bench $ flash --verify</text>'
+        f'<text x="{cx}" y="468" text-anchor="middle" font-family="{FONT_STACK}" '
+        f'font-size="12" font-weight="400" fill="{t["text_muted"]}">{esc(headline)}</text>'
     )
 
     wave_y = 540
@@ -395,19 +383,15 @@ def render_hero(theme: str, profile: dict) -> str:
         '<g id="header-bar">',
         f'<rect x="24" y="24" width="1132" height="40" rx="12" fill="{t["panel"]}" '
         f'fill-opacity="{t["panel_opacity"]}" stroke="{t["panel_border"]}" stroke-width="1"/>',
-        f'<circle cx="48" cy="44" r="5" fill="#EF4444" opacity="0.85"/>',
-        f'<circle cx="66" cy="44" r="5" fill="{t["accent_amber"]}" opacity="0.85"/>',
-        f'<circle cx="84" cy="44" r="5" fill="{t["accent_green"]}" opacity="0.85"/>',
-        f'<text x="108" y="48" font-family="{FONT_STACK}" font-size="13" font-weight="600" '
-        f'fill="{t["text_primary"]}">{esc(profile["host"])}:~</text>',
-        f'<circle cx="1012" cy="44" r="3.5" fill="{t["accent_green"]}">'
-        f'<animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/></circle>',
-        f'<circle cx="1028" cy="44" r="3.5" fill="{accent}">'
-        f'<animate attributeName="opacity" values="0.3;1;0.3" dur="3.4s" repeatCount="indefinite"/></circle>',
-        f'<circle cx="1044" cy="44" r="3.5" fill="{t["accent_amber"]}">'
-        f'<animate attributeName="opacity" values="1;0.35;1" dur="4.1s" repeatCount="indefinite"/></circle>',
-        f'<text x="1136" y="48" text-anchor="end" font-family="{FONT_STACK}" font-size="12" '
-        f'font-weight="600" fill="{t["accent_green"]}">[ ONLINE ]</text>',
+        f'<circle cx="46" cy="44" r="4" fill="{t["text_muted"]}" opacity="0.45"/>',
+        f'<circle cx="60" cy="44" r="4" fill="{t["text_muted"]}" opacity="0.45"/>',
+        f'<circle cx="74" cy="44" r="4" fill="{t["text_muted"]}" opacity="0.45"/>',
+        f'<text x="96" y="48" font-family="{FONT_STACK}" font-size="12.5" font-weight="500" '
+        f'fill="{t["text_secondary"]}">{esc(profile["host"])}:~</text>',
+        f'<circle cx="1076" cy="44" r="3" fill="{t["accent_green"]}">'
+        f'<animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/></circle>',
+        f'<text x="1136" y="48" text-anchor="end" font-family="{FONT_STACK}" font-size="11" '
+        f'font-weight="500" letter-spacing="1.2" fill="{t["text_muted"]}">ONLINE</text>',
         "</g>",
     ]
 
@@ -419,13 +403,11 @@ def render_hero(theme: str, profile: dict) -> str:
         "\n".join(defs),
         '<rect width="1180" height="610" rx="24" fill="url(#bg-grad)"/>',
         '<rect width="1180" height="610" rx="24" fill="url(#bg-grid)"/>',
-        f'<rect x="1" y="1" width="1178" height="608" rx="23" fill="none" stroke="{t["panel_border"]}" stroke-width="1.5"/>',
+        f'<rect x="1" y="1" width="1178" height="608" rx="23" fill="none" stroke="{t["panel_border"]}" stroke-width="1"/>',
         "\n".join(header),
         _build_system_info(theme, t, profile),
         _build_pcb_and_mcu(theme, t, profile["headline"]),
     ]
-    if theme == "dark":
-        body_parts.append('<rect width="1180" height="610" rx="24" fill="url(#scanlines)" pointer-events="none"/>')
     body_parts.append("</svg>")
     return "\n".join(body_parts)
 

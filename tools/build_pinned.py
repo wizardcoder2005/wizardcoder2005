@@ -61,18 +61,17 @@ def render_pinned(theme: str, profile: dict) -> str:
             card_inner = (
                 f'<rect x="{cx}" y="{y}" width="{card_w}" height="{card_h}" rx="12" '
                 f'fill="{t["panel"]}" fill-opacity="{t["panel_opacity"]}" '
-                f'stroke="{accent}" stroke-width="1.2"/>'
-                f'<circle cx="{cx + 20}" cy="{y + 26}" r="4" fill="{t["accent_green"]}"/>'
+                f'stroke="{t["panel_border"]}" stroke-width="1"/>'
+                f'<circle cx="{cx + 20}" cy="{y + 26}" r="3.5" fill="{t["accent_green"]}"/>'
                 f'<text x="{cx + 32}" y="{y + 30}" font-family="{FONT_STACK}" font-size="13.5" '
-                f'font-weight="700" fill="{t["text_primary"]}">{esc(disp_name)}</text>'
+                f'font-weight="600" fill="{t["text_primary"]}">{esc(disp_name)}</text>'
                 f'<text x="{cx + 18}" y="{y + 56}" font-family="{FONT_STACK}" font-size="11.5" '
-                f'fill="{t["text_secondary"]}">{esc(line1)}</text>'
+                f'fill="{t["text_muted"]}">{esc(line1)}</text>'
                 f'<text x="{cx + 18}" y="{y + 74}" font-family="{FONT_STACK}" font-size="11.5" '
-                f'fill="{t["text_secondary"]}">{esc(line2)}</text>'
-                f'<rect x="{cx + 18}" y="{y + 96}" width="76" height="22" rx="11" '
-                f'fill="{t["pill_bg"]}" stroke="{t["accent_amber"]}" stroke-width="0.9"/>'
-                f'<text x="{cx + 56}" y="{y + 111}" text-anchor="middle" font-family="{FONT_STACK}" '
-                f'font-size="10.5" fill="{t["accent_amber"]}">building</text>'
+                f'fill="{t["text_muted"]}">{esc(line2)}</text>'
+                f'<circle cx="{cx + 22}" cy="{y + 108}" r="2.5" fill="{t["accent_amber"]}"/>'
+                f'<text x="{cx + 32}" y="{y + 111}" font-family="{FONT_STACK}" '
+                f'font-size="10.5" fill="{t["text_muted"]}">building</text>'
             )
             parts.append(card_inner)
         else:

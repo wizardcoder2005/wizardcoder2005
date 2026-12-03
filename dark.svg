@@ -3,26 +3,24 @@
 <title>Souvick Maity — Firmware Developer · System Architecture</title>
 <defs>
 <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#030712"/><stop offset="50%" stop-color="#07111F"/><stop offset="100%" stop-color="#0B1220"/></linearGradient>
-<pattern id="bg-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.45"/></pattern>
+<pattern id="bg-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.18"/></pattern>
 <clipPath id="wave-clip"><rect x="740" y="520" width="400" height="44" rx="4"/></clipPath>
 <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.03"/></pattern>
 </defs>
 <rect width="1180" height="610" rx="24" fill="url(#bg-grad)"/>
 <rect width="1180" height="610" rx="24" fill="url(#bg-grid)"/>
-<rect x="1" y="1" width="1178" height="608" rx="23" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+<rect x="1" y="1" width="1178" height="608" rx="23" fill="none" stroke="#1E293B" stroke-width="1"/>
 <g id="header-bar">
-<rect x="24" y="24" width="1132" height="40" rx="12" fill="#0F172A" fill-opacity="0.32" stroke="#1E293B" stroke-width="1"/>
-<circle cx="48" cy="44" r="5" fill="#EF4444" opacity="0.85"/>
-<circle cx="66" cy="44" r="5" fill="#F59E0B" opacity="0.85"/>
-<circle cx="84" cy="44" r="5" fill="#10B981" opacity="0.85"/>
-<text x="108" y="48" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">souvick@bench:~</text>
-<circle cx="1012" cy="44" r="3.5" fill="#10B981"><animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
-<circle cx="1028" cy="44" r="3.5" fill="#22D3EE"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
-<circle cx="1044" cy="44" r="3.5" fill="#F59E0B"><animate attributeName="opacity" values="1;0.35;1" dur="4.1s" repeatCount="indefinite"/></circle>
-<text x="1136" y="48" text-anchor="end" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#10B981">[ ONLINE ]</text>
+<rect x="24" y="24" width="1132" height="40" rx="12" fill="#0F172A" fill-opacity="0.22" stroke="#1E293B" stroke-width="1"/>
+<circle cx="46" cy="44" r="4" fill="#94A3B8" opacity="0.45"/>
+<circle cx="60" cy="44" r="4" fill="#94A3B8" opacity="0.45"/>
+<circle cx="74" cy="44" r="4" fill="#94A3B8" opacity="0.45"/>
+<text x="96" y="48" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">souvick@bench:~</text>
+<circle cx="1076" cy="44" r="3" fill="#10B981"><animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+<text x="1136" y="48" text-anchor="end" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" letter-spacing="1.2" fill="#94A3B8">ONLINE</text>
 </g>
 <g id="system-info">
-<rect x="24" y="80" width="684" height="506" rx="16" fill="#0F172A" fill-opacity="0.32" stroke="#1E293B" stroke-width="1.2"/>
+<rect x="24" y="80" width="684" height="506" rx="16" fill="#0F172A" fill-opacity="0.22" stroke="#1E293B" stroke-width="1.2"/>
 <text x="44" y="106" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#94A3B8">SYSTEM.INFO</text>
 <text x="44" y="142" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" fill="#10B981">souvick@bench:~$ <tspan fill="#F8FAFC">./profile.sh</tspan></text>
 <line x1="44" y1="158" x2="688" y2="158" stroke="#1E293B" stroke-width="1" opacity="0.7"/>
@@ -47,9 +45,8 @@
 <text x="44" y="566" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#94A3B8">CORE: STM32  ·  ARCH: EMBEDDED / RTOS  ·  STATUS: BUILDING</text>
 </g>
 <g id="visual-map">
-<rect x="724" y="80" width="432" height="506" rx="16" fill="#0F172A" fill-opacity="0.32" stroke="#1E293B" stroke-width="1.2"/>
-<text x="740" y="106" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#94A3B8">VISUAL.MAP</text>
-<text x="1140" y="106" text-anchor="end" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" fill="#22D3EE">QFP-56 · REV 1.0</text>
+<rect x="724" y="80" width="432" height="506" rx="16" fill="#0F172A" fill-opacity="0.22" stroke="#1E293B" stroke-width="1.2"/>
+<text x="740" y="106" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="500" letter-spacing="1.6" fill="#94A3B8">VISUAL.MAP</text>
 <g id="pcb-traces" opacity="0.16">
 <path id="trace-0" d="M 904 194 L 904 148 L 876 120 L 764 120" fill="none" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path id="trace-1" d="M 928 194 L 928 136 L 952 112" fill="none" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -174,13 +171,10 @@
 <circle cx="900" cy="224" r="3.5" fill="#F59E0B"/>
 <text x="940" y="268" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#F8FAFC">MCU · CORE</text>
 </g>
-<text x="940" y="446" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#22D3EE">[PROFILE / EMBEDDED]</text>
-<text x="940" y="470" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#CBD5E1">Firmware Developer · System Architecture</text>
-<text x="940" y="496" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#10B981">~/bench $ flash --verify</text>
+<text x="940" y="468" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#94A3B8">Firmware Developer · System Architecture</text>
 <g clip-path="url(#wave-clip)">
 <path d="M 740,550 740,530 752,530 752,550 L 764,550 764,530 776,530 776,550 L 788,550 788,530 800,530 800,550 L 812,550 812,530 824,530 824,550 L 836,550 836,530 848,530 848,550 L 860,550 860,530 872,530 872,550 L 884,550 884,530 896,530 896,550 L 908,550 908,530 920,530 920,550 L 932,550 932,530 944,530 944,550 L 956,550 956,530 968,530 968,550 L 980,550 980,530 992,530 992,550 L 1004,550 1004,530 1016,530 1016,550 L 1028,550 1028,530 1040,530 1040,550 L 1052,550 1052,530 1064,530 1064,550 L 1076,550 1076,530 1088,530 1088,550 L 1100,550 1100,530 1112,530 1112,550 L 1124,550 1124,530 1136,530 1136,550 L 1148,550 1148,530 1160,530 1160,550 L 1172,550 1172,530 1184,530 1184,550 L 1196,550 1196,530 1208,530 1208,550 L 1220,550 1220,530 1232,530 1232,550 L 1244,550 1244,530 1256,530 1256,550" fill="none" stroke="#10B981" stroke-width="1.5" opacity="0.7"><animateTransform attributeName="transform" type="translate" from="0 0" to="-48 0" dur="2.4s" repeatCount="indefinite"/></path>
 </g>
 <line x1="740" y1="540" x2="1140" y2="540" stroke="#1E293B" stroke-width="0.8" opacity="0.5"/>
 </g>
-<rect width="1180" height="610" rx="24" fill="url(#scanlines)" pointer-events="none"/>
 </svg>
