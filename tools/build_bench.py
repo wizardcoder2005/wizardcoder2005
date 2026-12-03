@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from logos import render_icon_only
 from svg_common import ASSETS_DIR, FONT_STACK, THEMES, esc, load_profile
 
 
@@ -86,6 +87,7 @@ def render_bench(theme: str, profile: dict) -> str:
         f'<rect x="108" y="98" width="48" height="48" rx="4" fill="{t["chip_body"]}" '
         f'stroke="{accent}" stroke-width="1.2"/>'
     )
+    parts.append(render_icon_only("stm32", 118, 108, 28, theme, t))
     parts.append(_pin_row(112, 92, 5, 9, 0, t["chip_pin"]))
     parts.append(_pin_row(112, 148, 5, 9, 0, t["chip_pin"]))
     parts.append(_pin_row(102, 102, 5, 0, 9, t["chip_pin"]))
@@ -114,6 +116,7 @@ def render_bench(theme: str, profile: dict) -> str:
         f'<rect x="292" y="94" width="52" height="58" rx="3" fill="{t["chip_body"]}" '
         f'stroke="{t["chip_pin"]}" stroke-width="1"/>'
     )
+    parts.append(render_icon_only("esp32", 304, 109, 28, theme, t))
     parts.append(
         f'<path d="M 352 104 L 368 104 L 368 112 L 356 112 L 356 120 L 368 120 L 368 128 L 356 128 L 356 136 L 368 136" '
         f'fill="none" stroke="{t["accent_amber"]}" stroke-width="1.4"/>'
@@ -146,6 +149,7 @@ def render_bench(theme: str, profile: dict) -> str:
         f'<rect x="510" y="112" width="84" height="24" rx="2" fill="{t["chip_body"]}" '
         f'stroke="{t["chip_pin"]}" stroke-width="1"/>'
     )
+    parts.append(render_icon_only("arduino", 540, 112, 24, theme, t))
     parts.append(_led(608, 124, t["accent_amber"], "3.5s"))
     parts.append(
         f'<text x="538" y="214" text-anchor="middle" font-family="{FONT_STACK}" '
@@ -167,6 +171,7 @@ def render_bench(theme: str, profile: dict) -> str:
         f'<rect x="732" y="106" width="44" height="44" rx="3" fill="{t["chip_body"]}" '
         f'stroke="{accent}" stroke-width="1.1"/>'
     )
+    parts.append(render_icon_only("raspberry pi", 740, 114, 28, theme, t))
     # USB / Ethernet blocks on right edge
     parts.append(f'<rect x="852" y="68" width="36" height="32" rx="2" fill="{t["chip_pin"]}" opacity="0.85"/>')
     parts.append(f'<rect x="852" y="108" width="36" height="32" rx="2" fill="{t["chip_pin"]}" opacity="0.85"/>')
@@ -199,6 +204,7 @@ def render_bench(theme: str, profile: dict) -> str:
             f'<rect x="1014" y="104" width="40" height="40" rx="2" fill="none" '
             f'stroke="{t["chip_bevel"]}" stroke-width="1"/>'
         )
+        parts.append(render_icon_only("fpga", 1020, 110, 28, theme, t))
         # JTAG header
         parts.append(_pin_row(1118, 84, 5, 0, 10, pin_col))
         # Row of LEDs

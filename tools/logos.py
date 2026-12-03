@@ -35,6 +35,22 @@ def render_logo_badge(
     )
 
 
+def render_icon_only(
+    name: str,
+    x: float,
+    y: float,
+    size: int,
+    theme: str,
+    t: dict[str, str],
+) -> str:
+    """Render just the vector logo (no outer badge rect), scaled to size x size."""
+    key = name.strip().lower()
+    accent = t["accent_cyan"] if theme == "dark" else t["accent_blue"]
+    scale = size / 24.0
+    icon = _get_icon_paths(key, theme, t, accent)
+    return f'<g transform="translate({x:.1f},{y:.1f}) scale({scale:.3f})">{icon}</g>'
+
+
 def _get_icon_paths(key: str, theme: str, t: dict[str, str], accent: str) -> str:
     green = t["accent_green"]
     amber = t["accent_amber"]
@@ -147,6 +163,16 @@ def _get_icon_paths(key: str, theme: str, t: dict[str, str], accent: str) -> str
             f'<path d="M4 8 H7 M4 16 H7 M17 12 H21" stroke="{fg}" stroke-width="1.6" stroke-linecap="round"/>'
             f'<path d="M7 6 H12 A6 6 0 0 1 12 18 H7 Z" fill="{violet}" fill-opacity="0.28" stroke="{violet}" stroke-width="1.6"/>'
             f'<path d="M9 12 H11 V10 H13 V14 H15 V12" fill="none" stroke="{green}" stroke-width="1.3"/>'
+        )
+
+    if key == "fpga":
+        # FPGA configurable logic block (CLB) 2x2 fabric matrix
+        return (
+            f'<rect x="4" y="4" width="6.5" height="6.5" rx="1.2" fill="{violet}" fill-opacity="0.35" stroke="{violet}" stroke-width="1.4"/>'
+            f'<rect x="13.5" y="4" width="6.5" height="6.5" rx="1.2" fill="{accent}" fill-opacity="0.25" stroke="{accent}" stroke-width="1.4"/>'
+            f'<rect x="4" y="13.5" width="6.5" height="6.5" rx="1.2" fill="{accent}" fill-opacity="0.25" stroke="{accent}" stroke-width="1.4"/>'
+            f'<rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.2" fill="{green}" fill-opacity="0.3" stroke="{green}" stroke-width="1.4"/>'
+            f'<path d="M10.5 7.2 H13.5 M10.5 16.8 H13.5 M7.2 10.5 V13.5 M16.8 10.5 V13.5" stroke="{fg}" stroke-width="1.2"/>'
         )
 
     # Generic fallback vector chip
