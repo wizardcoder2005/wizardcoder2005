@@ -1,4 +1,4 @@
-"""Build 1180x112 about-focus-dark.svg and about-focus-light.svg."""
+"""Build 1180x136 about-focus-dark.svg and about-focus-light.svg."""
 
 from __future__ import annotations
 
@@ -6,19 +6,33 @@ from svg_common import ASSETS_DIR, FONT_STACK, THEMES, esc, load_profile
 
 
 def render_about_focus(theme: str, profile: dict) -> str:
-    """Render tight 1180x112 2-column About & Focus strip (20px top/bottom padding)."""
+    """Render 1180x136 2-column About & Focus strip with 3 concise lines each."""
     t = THEMES[theme]
     idx_col = t["accent_cyan"] if theme == "dark" else t["accent_blue"]
     aria = f"{profile['name']} — About and Focus overview."
 
     boxes = [
-        ("01", "ABOUT", f"{profile['name']} · Firmware Developer", "System Architecture · Embedded Systems", 44),
-        ("02", "FOCUS", profile["focus"] or "Firmware × Hardware integration", "Deterministic Drivers · Hardware Interfaces", 620),
+        (
+            "01",
+            "ABOUT",
+            f"{profile['name']} · Firmware Developer",
+            "System Architecture · Embedded Systems",
+            "Bare-Metal · RTOS · Hardware-Software Integration",
+            44,
+        ),
+        (
+            "02",
+            "FOCUS",
+            profile["focus"] or "Firmware × Hardware integration",
+            "Deterministic Drivers · Interrupt-Driven Data Paths",
+            "Peripheral Buses · Modular Control Loops",
+            620,
+        ),
     ]
 
     parts: list[str] = [
         '<?xml version="1.0" encoding="UTF-8"?>',
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="112" viewBox="0 0 1180 112" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="136" viewBox="0 0 1180 136" '
         f'role="img" aria-label="{esc(aria)}">',
         f"<title>{esc(profile['name'])} — About &amp; Focus</title>",
         "<defs>",
@@ -27,24 +41,28 @@ def render_about_focus(theme: str, profile: dict) -> str:
         f'<stop offset="100%" stop-color="{t["bg2"]}"/>'
         f"</linearGradient>",
         "</defs>",
-        '<rect width="1180" height="112" rx="20" fill="url(#af-bg)"/>',
-        f'<rect x="1" y="1" width="1178" height="110" rx="19" fill="none" stroke="{t["panel_border"]}" stroke-width="1"/>',
-        f'<line x1="590" y1="20" x2="590" y2="92" stroke="{t["panel_border"]}" stroke-width="1"/>',
+        '<rect width="1180" height="136" rx="20" fill="url(#af-bg)"/>',
+        f'<rect x="1" y="1" width="1178" height="134" rx="19" fill="none" stroke="{t["panel_border"]}" stroke-width="1.4"/>',
+        f'<line x1="590" y1="22" x2="590" y2="114" stroke="{t["panel_border"]}" stroke-width="1.2"/>',
     ]
 
-    for num, heading, line1, line2, bx in boxes:
+    for num, heading, line1, line2, line3, bx in boxes:
         parts.append("<g>")
         parts.append(
-            f'<text x="{bx}" y="32" font-family="{FONT_STACK}" font-size="11" '
+            f'<text x="{bx}" y="34" font-family="{FONT_STACK}" font-size="11" '
             f'font-weight="600" letter-spacing="1.6" fill="{idx_col}">{num} · {heading}</text>'
         )
         parts.append(
-            f'<text x="{bx}" y="60" font-family="{FONT_STACK}" font-size="14.5" font-weight="500" '
+            f'<text x="{bx}" y="62" font-family="{FONT_STACK}" font-size="14.5" font-weight="500" '
             f'fill="{t["text_primary"]}">{esc(line1)}</text>'
         )
         parts.append(
-            f'<text x="{bx}" y="84" font-family="{FONT_STACK}" font-size="13" font-weight="400" '
-            f'fill="{t["text_muted"]}">{esc(line2)}</text>'
+            f'<text x="{bx}" y="86" font-family="{FONT_STACK}" font-size="13" font-weight="400" '
+            f'fill="{t["text_secondary"]}">{esc(line2)}</text>'
+        )
+        parts.append(
+            f'<text x="{bx}" y="110" font-family="{FONT_STACK}" font-size="13" font-weight="400" '
+            f'fill="{t["text_muted"]}">{esc(line3)}</text>'
         )
         parts.append("</g>")
 

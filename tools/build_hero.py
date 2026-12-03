@@ -412,6 +412,16 @@ def _build_system_info(theme: str, t: dict[str, str], profile: dict) -> str:
     # Typed rotating role directly under Name
     parts.append(_build_role_typing(profile["roles_rotating"], vx, role_y, t, theme))
 
+    # Short 2-line description filling the blank space cleanly
+    parts.append(
+        f'<text x="{vx}" y="{role_y + 38}" font-family="{FONT_STACK}" font-size="14" '
+        f'fill="{t["text_secondary"]}">Deterministic firmware, bare-metal drivers, and RTOS-based</text>'
+    )
+    parts.append(
+        f'<text x="{vx}" y="{role_y + 60}" font-family="{FONT_STACK}" font-size="14" '
+        f'fill="{t["text_muted"]}">control architectures where software meets hardware.</text>'
+    )
+
     div_y = 446
     parts.append(f'<line x1="{vx}" y1="{div_y}" x2="684" y2="{div_y}" stroke="{t["panel_border"]}" stroke-width="0.8" opacity="0.6"/>')
     parts.append(
@@ -473,7 +483,7 @@ def render_hero(theme: str, profile: dict) -> str:
         "\n".join(defs),
         '<rect width="1180" height="520" rx="24" fill="url(#bg-grad)"/>',
         '<rect width="1180" height="520" rx="24" fill="url(#bg-grid)"/>',
-        f'<rect x="1" y="1" width="1178" height="518" rx="23" fill="none" stroke="{t["panel_border"]}" stroke-width="1"/>',
+        f'<rect x="1" y="1" width="1178" height="518" rx="23" fill="none" stroke="{t["panel_border"]}" stroke-width="1.4"/>',
         "\n".join(header),
         _build_system_info(theme, t, profile),
         _build_pcb_and_mcu(theme, t, profile),

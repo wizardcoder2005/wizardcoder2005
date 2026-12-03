@@ -71,8 +71,8 @@ def render_scope(theme: str, profile: dict, contrib: dict, is_sample: bool) -> s
         f'<feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>'
         f"</filter>",
         "</defs>",
-        # Outer bezel
-        f'<rect width="1180" height="336" rx="20" fill="{t["bezel"]}" stroke="{t["bezel_border"]}" stroke-width="1.4"/>',
+        # Outer bezel (black gradient + visible border)
+        f'<rect width="1180" height="336" rx="20" fill="url(#scope-bg)" stroke="{t["bezel_border"]}" stroke-width="1.4"/>',
         # Header bar
         f'<text x="28" y="30" font-family="{FONT_STACK}" font-size="12" font-weight="700" '
         f'fill="{t["scope_trace"]}">CH1 COMMITS</text>',

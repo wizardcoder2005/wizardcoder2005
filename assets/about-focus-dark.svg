@@ -1,20 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="112" viewBox="0 0 1180 112" role="img" aria-label="Souvick Maity — About and Focus overview.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="136" viewBox="0 0 1180 136" role="img" aria-label="Souvick Maity — About and Focus overview.">
 <title>Souvick Maity — About &amp; Focus</title>
 <defs>
-<linearGradient id="af-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#030712"/><stop offset="100%" stop-color="#0B1220"/></linearGradient>
+<linearGradient id="af-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#000000"/><stop offset="100%" stop-color="#0B0F17"/></linearGradient>
 </defs>
-<rect width="1180" height="112" rx="20" fill="url(#af-bg)"/>
-<rect x="1" y="1" width="1178" height="110" rx="19" fill="none" stroke="#1E293B" stroke-width="1"/>
-<line x1="590" y1="20" x2="590" y2="92" stroke="#1E293B" stroke-width="1"/>
+<rect width="1180" height="136" rx="20" fill="url(#af-bg)"/>
+<rect x="1" y="1" width="1178" height="134" rx="19" fill="none" stroke="#334155" stroke-width="1.4"/>
+<line x1="590" y1="22" x2="590" y2="114" stroke="#334155" stroke-width="1.2"/>
 <g>
-<text x="44" y="32" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="1.6" fill="#22D3EE">01 · ABOUT</text>
-<text x="44" y="60" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="500" fill="#F8FAFC">Souvick Maity · Firmware Developer</text>
-<text x="44" y="84" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#94A3B8">System Architecture · Embedded Systems</text>
+<text x="44" y="34" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="1.6" fill="#22D3EE">01 · ABOUT</text>
+<text x="44" y="62" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="500" fill="#F8FAFC">Souvick Maity · Firmware Developer</text>
+<text x="44" y="86" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#CBD5E1">System Architecture · Embedded Systems</text>
+<text x="44" y="110" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#94A3B8">Bare-Metal · RTOS · Hardware-Software Integration</text>
 </g>
 <g>
-<text x="620" y="32" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="1.6" fill="#22D3EE">02 · FOCUS</text>
-<text x="620" y="60" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="500" fill="#F8FAFC">Firmware × Hardware integration</text>
-<text x="620" y="84" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#94A3B8">Deterministic Drivers · Hardware Interfaces</text>
+<text x="620" y="34" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="1.6" fill="#22D3EE">02 · FOCUS</text>
+<text x="620" y="62" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="500" fill="#F8FAFC">Firmware × Hardware integration</text>
+<text x="620" y="86" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#CBD5E1">Deterministic Drivers · Interrupt-Driven Data Paths</text>
+<text x="620" y="110" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#94A3B8">Peripheral Buses · Modular Control Loops</text>
 </g>
 </svg>
