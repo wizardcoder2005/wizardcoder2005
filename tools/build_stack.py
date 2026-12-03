@@ -34,39 +34,40 @@ def render_stack(theme: str, profile: dict) -> str:
         f'<rect x="1" y="1" width="1178" height="148" rx="19" fill="none" stroke="{t["panel_border"]}" stroke-width="1.4"/>',
     ]
 
-    # Left box: PLATFORMS (logos only)
+    # Left box: PLATFORMS & BOARDS (logos only)
     platform_logos = list(platforms)
-    for extra in ("KiCad", "LTspice"):
+    extras = ["FPGA", "KiCad", "LTspice"] if profile.get("show_fpga_board", True) else ["KiCad", "LTspice"]
+    for extra in extras:
         if extra.lower() not in [p.lower() for p in platform_logos]:
             platform_logos.append(extra)
 
     parts.append(
-        f'<rect x="24" y="18" width="480" height="114" rx="14" '
+        f'<rect x="24" y="18" width="540" height="114" rx="14" '
         f'fill="{t["panel"]}" fill-opacity="{t["panel_opacity"]}" stroke="{t["panel_border"]}" stroke-width="1.2"/>'
     )
     parts.append(
-        f'<text x="44" y="44" font-family="{FONT_STACK}" font-size="12" font-weight="700" '
-        f'letter-spacing="1.4" fill="{t["text_muted"]}">PLATFORMS</text>'
+        f'<text x="44" y="44" font-family="{FONT_STACK}" font-size="11" font-weight="600" '
+        f'letter-spacing="1.4" fill="{t["text_muted"]}">PLATFORMS &amp; TOOLS</text>'
     )
     px = 44
     for item in platform_logos:
         is_core = bool(core and item.lower() == core.lower())
         parts.append(render_logo_badge(item, px, 60, 50, theme, t, is_core=is_core))
-        px += 64
+        px += 68
 
     # Right box: LANGUAGES (logos only)
     parts.append(
-        f'<rect x="524" y="18" width="632" height="114" rx="14" '
+        f'<rect x="584" y="18" width="572" height="114" rx="14" '
         f'fill="{t["panel"]}" fill-opacity="{t["panel_opacity"]}" stroke="{t["panel_border"]}" stroke-width="1.2"/>'
     )
     parts.append(
-        f'<text x="548" y="44" font-family="{FONT_STACK}" font-size="12" font-weight="700" '
+        f'<text x="604" y="44" font-family="{FONT_STACK}" font-size="11" font-weight="600" '
         f'letter-spacing="1.4" fill="{t["text_muted"]}">LANGUAGES</text>'
     )
-    lx = 548
+    lx = 604
     for item in languages:
         parts.append(render_logo_badge(item, lx, 60, 50, theme, t, is_core=False))
-        lx += 66
+        lx += 72
 
     parts.append("</svg>")
     return "\n".join(parts)
