@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="240" viewBox="0 0 1180 240" role="img" aria-label="Souvick Maity — Serial Monitor GitHub stats: 67 contributions, 2d current streak, 2d longest streak, 0 stars, 4 repos.">
+<title>Souvick Maity — Serial Monitor GitHub Stats</title>
+<defs>
+<linearGradient id="ser-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#EEF6FF"/></linearGradient>
+</defs>
+<rect width="1180" height="240" rx="20" fill="url(#ser-bg)" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="32" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.2" fill="#0F172A">SERIAL.MONITOR</text>
+<text x="184" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#475569">115200 baud  ·  /dev/ttyUSB0</text>
+<circle cx="1076" cy="29" r="3.5" fill="#059669"><animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/></circle>
+<text x="1148" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#059669">RX LIVE</text>
+<line x1="28" y1="48" x2="1152" y2="48" stroke="#E2E8F0" stroke-width="1" opacity="0.75"/>
+<line x1="560" y1="62" x2="560" y2="218" stroke="#E2E8F0" stroke-width="1" opacity="0.75"/>
+<text x="32" y="76" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#2563EB">STATS.RX</text>
+<text x="32" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#475569">&gt; STARS_EARNED</text>
+<text x="524" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#0F172A">0</text>
+<text x="32" y="131" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#475569">&gt; COMMITS_52W</text>
+<text x="524" y="131" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#0F172A">67</text>
+<text x="32" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#475569">&gt; PULL_REQUESTS</text>
+<text x="524" y="158" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#0F172A">0</text>
+<text x="32" y="185" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#475569">&gt; ISSUES_OPENED</text>
+<text x="524" y="185" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#0F172A">0</text>
+<text x="32" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#475569">&gt; REPOS_OWNED</text>
+<text x="524" y="212" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#0F172A">4</text>
+<text x="592" y="76" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#2563EB">STREAK.TELEMETRY</text>
+<text x="682" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1" fill="#475569">TOTAL CONTRIB</text>
+<text x="682" y="164" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#0F172A">67</text>
+<text x="682" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#475569">52W WINDOW</text>
+<line x1="776" y1="98" x2="776" y2="206" stroke="#E2E8F0" stroke-width="1" opacity="0.6"/>
+<text x="870" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1" fill="#475569">CURRENT STREAK</text>
+<text x="870" y="164" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#2563EB">2d</text>
+<text x="870" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#475569">ACTIVE RUN</text>
+<line x1="964" y1="98" x2="964" y2="206" stroke="#E2E8F0" stroke-width="1" opacity="0.6"/>
+<text x="1058" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1" fill="#475569">LONGEST STREAK</text>
+<text x="1058" y="164" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#059669">2d</text>
+<text x="1058" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#475569">PEAK RECORD</text>
+</svg>

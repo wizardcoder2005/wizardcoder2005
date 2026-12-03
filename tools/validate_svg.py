@@ -19,8 +19,8 @@ SVG_TARGETS: list[tuple[Path, int]] = [
     (ASSETS_DIR / "projects-light.svg", 150 * 1024),
     (ASSETS_DIR / "stack-dark.svg", 150 * 1024),
     (ASSETS_DIR / "stack-light.svg", 150 * 1024),
-    (ASSETS_DIR / "scope-dark.svg", 150 * 1024),
-    (ASSETS_DIR / "scope-light.svg", 150 * 1024),
+    (ASSETS_DIR / "serial-dark.svg", 150 * 1024),
+    (ASSETS_DIR / "serial-light.svg", 150 * 1024),
 ]
 
 FORBIDDEN_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
@@ -62,30 +62,17 @@ def validate_svg(path: Path, max_bytes: int) -> list[str]:
             if f">{proto.upper()}<" not in content:
                 errors.append(f"Missing protocol tag: {proto.upper()}")
 
-    if path.name in ("scope-dark.svg", "scope-light.svg"):
-        live_path = DATA_DIR / "contrib.json"
-        src_path = live_path if live_path.exists() else (DATA_DIR / "sample-contrib.json")
-        contrib = json.loads(src_path.read_text(encoding="utf-8"))
-        is_sample = bool(contrib.get("is_sample", not live_path.exists()))
-        weeks = contrib.get("weeks", [])[-52:]
-        weekly_totals = [sum(int(d.get("count", 0)) for d in w.get("days", [])) for w in weeks]
-        calc_total = sum(weekly_totals)
-        expected_total = int(contrib.get("total", calc_total))
-        expected_peak = max(weekly_totals) if weekly_totals else 0
-        longest = cur = 0
-        for w in weeks:
-            for d in w.get("days", []):
-                if int(d.get("count", 0)) > 0:
-                    cur += 1
-                    longest = max(longest, cur)
-                else:
-                    cur = 0
-        if f">{expected_total}<" not in content or f">{expected_peak}<" not in content or f">{longest}d<" not in content:
-            errors.append(f"Scope readout mismatch (expected total={expected_total}, peak={expected_peak}, streak={longest}d)")
-        if is_sample and "SAMPLE DATA" not in content:
-            errors.append("Missing SAMPLE DATA stamp for sample data")
-        if not is_sample and "SAMPLE DATA" in content:
-            errors.append("SAMPLE DATA stamp must be removed for real contrib.json")
+    if path.name in ("serial-dark.svg", "serial-light.svg"):
+        stats = json.loads((DATA_DIR / "stats.json").read_text(encoding="utf-8"))
+        for expected in (
+            f">{stats['total_contributions']}<",
+            f">{stats['current_streak']}d<",
+            f">{stats['longest_streak']}d<",
+            f">{stats['stars']}<",
+            f">{stats['commits']}<",
+        ):
+            if expected not in content:
+                errors.append(f"Serial monitor readout mismatch: missing {expected}")
 
     try:
         root = ET.fromstring(content)
