@@ -47,14 +47,7 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], profile: dict) -> str:
 
     parts: list[str] = ['<g id="visual-map">']
     parts.append(
-        f'<rect x="{px0}" y="{py0}" width="{pw}" height="{ph}" rx="16" '
-        f'fill="{t["panel"]}" fill-opacity="{t["panel_opacity"]}" '
-        f'stroke="{hairline}" stroke-width="1.2"'
-        + (' filter="url(#soft-shadow)"' if theme == "light" else "")
-        + "/>"
-    )
-    parts.append(
-        f'<text x="{px0 + 24}" y="{py0 + 28}" font-family="{FONT_STACK}" font-size="13" '
+        f'<text x="{px0 + 24}" y="{py0 + 20}" font-family="{FONT_STACK}" font-size="13" '
         f'font-weight="600" letter-spacing="1.5" fill="{t["text_muted"]}">VISUAL.MAP</text>'
     )
 
@@ -378,21 +371,14 @@ def _build_system_info(theme: str, t: dict[str, str], profile: dict) -> str:
 
     parts: list[str] = ['<g id="system-info">']
     parts.append(
-        f'<rect x="24" y="76" width="684" height="424" rx="16" '
-        f'fill="{t["panel"]}" fill-opacity="{t["panel_opacity"]}" '
-        f'stroke="{t["panel_border"]}" stroke-width="1.2"'
-        + (' filter="url(#soft-shadow)"' if theme == "light" else "")
-        + "/>"
-    )
-    parts.append(
-        f'<text x="{vx}" y="104" font-family="{FONT_STACK}" font-size="13" '
+        f'<text x="{vx}" y="96" font-family="{FONT_STACK}" font-size="13" '
         f'font-weight="600" letter-spacing="1.5" fill="{t["text_muted"]}">SYSTEM.INFO</text>'
     )
     parts.append(
-        f'<text x="{vx}" y="136" font-family="{MONO_STACK}" font-size="15.5" fill="{t["accent_green"]}">'
+        f'<text x="{vx}" y="130" font-family="{MONO_STACK}" font-size="15.5" fill="{t["accent_green"]}">'
         f'{esc(profile["host"])}:~$ <tspan fill="{t["text_primary"]}">./profile.sh</tspan></text>'
     )
-    parts.append(f'<line x1="{vx}" y1="152" x2="684" y2="152" stroke="{t["panel_border"]}" stroke-width="1" opacity="0.6"/>')
+    parts.append(f'<line x1="{vx}" y1="146" x2="684" y2="146" stroke="{t["panel_border"]}" stroke-width="1" opacity="0.6"/>')
 
     # Large stacked Name (editorial ratio)
     parts.append(
@@ -412,14 +398,14 @@ def _build_system_info(theme: str, t: dict[str, str], profile: dict) -> str:
     # Typed rotating role directly under Name
     parts.append(_build_role_typing(profile["roles_rotating"], vx, role_y, t, theme))
 
-    # Short 2-line description filling the blank space cleanly
+    # Short 2-line description (merged with interrupt-driven data paths)
     parts.append(
         f'<text x="{vx}" y="{role_y + 40}" font-family="{FONT_STACK}" font-size="16" '
-        f'fill="{t["text_secondary"]}">Deterministic firmware, bare-metal drivers, and RTOS-based</text>'
+        f'fill="{t["text_secondary"]}">Deterministic bare-metal drivers, interrupt-driven data paths,</text>'
     )
     parts.append(
         f'<text x="{vx}" y="{role_y + 64}" font-family="{FONT_STACK}" font-size="16" '
-        f'fill="{t["text_muted"]}">control architectures where software meets hardware.</text>'
+        f'fill="{t["text_muted"]}">and RTOS control architectures where software meets hardware.</text>'
     )
 
     div_y = 446
@@ -462,16 +448,15 @@ def render_hero(theme: str, profile: dict) -> str:
 
     header = [
         '<g id="header-bar">',
-        f'<rect x="24" y="20" width="1132" height="40" rx="12" fill="{t["panel"]}" '
-        f'fill-opacity="{t["panel_opacity"]}" stroke="{t["panel_border"]}" stroke-width="1"/>',
-        f'<circle cx="46" cy="40" r="4" fill="{t["text_muted"]}" opacity="0.45"/>',
-        f'<circle cx="60" cy="40" r="4" fill="{t["text_muted"]}" opacity="0.45"/>',
-        f'<circle cx="74" cy="40" r="4" fill="{t["text_muted"]}" opacity="0.45"/>',
-        f'<text x="96" y="45" font-family="{FONT_STACK}" font-size="14" font-weight="500" '
+        f'<circle cx="46" cy="36" r="4" fill="{t["text_muted"]}" opacity="0.45"/>',
+        f'<circle cx="60" cy="36" r="4" fill="{t["text_muted"]}" opacity="0.45"/>',
+        f'<circle cx="74" cy="36" r="4" fill="{t["text_muted"]}" opacity="0.45"/>',
+        f'<text x="96" y="41" font-family="{FONT_STACK}" font-size="14" font-weight="500" '
         f'fill="{t["text_secondary"]}">{esc(profile["host"])}:~</text>',
-        f'<circle cx="1064" cy="40" r="3.5" fill="{t["accent_green"]}"/>',
-        f'<text x="1136" y="45" text-anchor="end" font-family="{FONT_STACK}" font-size="13" '
+        f'<circle cx="1064" cy="36" r="3.5" fill="{t["accent_green"]}"/>',
+        f'<text x="1136" y="41" text-anchor="end" font-family="{FONT_STACK}" font-size="13" '
         f'font-weight="500" letter-spacing="1.2" fill="{t["text_muted"]}">ONLINE</text>',
+        f'<line x1="24" y1="58" x2="1156" y2="58" stroke="{t["panel_border"]}" stroke-width="1" opacity="0.7"/>',
         "</g>",
     ]
 
@@ -481,9 +466,10 @@ def render_hero(theme: str, profile: dict) -> str:
         f'role="img" aria-label="{esc(aria)}">',
         f"<title>{esc(profile['name'])} — {esc(profile['headline'])}</title>",
         "\n".join(defs),
-        '<rect width="1180" height="520" rx="24" fill="url(#bg-grad)"/>',
-        '<rect width="1180" height="520" rx="24" fill="url(#bg-grid)"/>',
-        f'<rect x="1" y="1" width="1178" height="518" rx="23" fill="none" stroke="{t["panel_border"]}" stroke-width="1.4"/>',
+        '<rect width="1180" height="520" rx="20" fill="url(#bg-grad)"/>',
+        '<rect width="1180" height="520" rx="20" fill="url(#bg-grid)"/>',
+        f'<rect x="1" y="1" width="1178" height="518" rx="19" fill="none" stroke="{t["panel_border"]}" stroke-width="1.4"/>',
+        f'<line x1="716" y1="74" x2="716" y2="496" stroke="{t["panel_border"]}" stroke-width="1.1" opacity="0.75"/>',
         "\n".join(header),
         _build_system_info(theme, t, profile),
         _build_pcb_and_mcu(theme, t, profile),

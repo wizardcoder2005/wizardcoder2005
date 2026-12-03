@@ -14,16 +14,10 @@ FONT_SIZE_RE = re.compile(r'font-size\s*=\s*["\']([0-9]+(?:\.[0-9]+)?)["\']')
 SVG_TARGETS: list[tuple[Path, int]] = [
     (ROOT_DIR / "dark.svg", 200 * 1024),
     (ROOT_DIR / "light.svg", 200 * 1024),
-    (ASSETS_DIR / "about-focus-dark.svg", 150 * 1024),
-    (ASSETS_DIR / "about-focus-light.svg", 150 * 1024),
+    (ASSETS_DIR / "projects-dark.svg", 150 * 1024),
+    (ASSETS_DIR / "projects-light.svg", 150 * 1024),
     (ASSETS_DIR / "stack-dark.svg", 150 * 1024),
     (ASSETS_DIR / "stack-light.svg", 150 * 1024),
-    (ASSETS_DIR / "pinned-dark.svg", 150 * 1024),
-    (ASSETS_DIR / "pinned-light.svg", 150 * 1024),
-    (ASSETS_DIR / "architecture-dark.svg", 150 * 1024),
-    (ASSETS_DIR / "architecture-light.svg", 150 * 1024),
-    (ASSETS_DIR / "bench-dark.svg", 150 * 1024),
-    (ASSETS_DIR / "bench-light.svg", 150 * 1024),
     (ASSETS_DIR / "scope-dark.svg", 150 * 1024),
     (ASSETS_DIR / "scope-light.svg", 150 * 1024),
 ]

@@ -84,7 +84,7 @@ def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     profile = load_profile()
     for theme in ("dark", "light"):
-        out = ASSETS_DIR / f"pinned-{theme}.svg"
+        out = ASSETS_DIR / f"projects-{theme}.svg"
         out.write_text(render_pinned(theme, profile), encoding="utf-8")
         print(f"Wrote {out} ({out.stat().st_size} bytes)")
 
