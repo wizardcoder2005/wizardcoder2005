@@ -7,7 +7,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/wizardcoder2005">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/souvick-maity-2b0036312">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/souv-tech">LinkedIn</a> ·
   <a href="mailto:msouv.2005@gmail.com">Email</a>
 </p>
 <p align="center">
