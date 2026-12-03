@@ -49,7 +49,7 @@ def render_architecture(theme: str, profile: dict) -> str:
         f'letter-spacing="1.6" fill="{t["text_primary"]}">SYSTEM.ARCH</text>',
         f'<text x="156" y="38" font-family="{FONT_STACK}" font-size="11" '
         f'fill="{t["text_muted"]}">· reference architecture</text>',
-        f'<text x="1148" y="38" text-anchor="end" font-family="{FONT_STACK}" font-size="10" '
+        f'<text x="1148" y="38" text-anchor="end" font-family="{FONT_STACK}" font-size="11" '
         f'fill="{t["accent_green"]}">[ CLOSED-LOOP PIPELINE ]</text>',
     ]
 
@@ -63,7 +63,7 @@ def render_architecture(theme: str, profile: dict) -> str:
         f'<rect x="528" y="52" width="124" height="18" rx="4" fill="{t["bg1"]}" stroke="{t["accent_amber"]}" stroke-width="0.8"/>'
     )
     parts.append(
-        f'<text x="590" y="64" text-anchor="middle" font-family="{FONT_STACK}" font-size="10" '
+        f'<text x="590" y="64" text-anchor="middle" font-family="{FONT_STACK}" font-size="11" '
         f'font-weight="600" fill="{t["accent_amber"]}">CONTROL LOOP</text>'
     )
     parts.append(
@@ -103,7 +103,7 @@ def render_architecture(theme: str, profile: dict) -> str:
         )
         parts.append(
             f'<text x="{bx + bw / 2:.1f}" y="{block_y + 50}" text-anchor="middle" '
-            f'font-family="{FONT_STACK}" font-size="10" fill="{t["text_muted"]}">{esc(sub)}</text>'
+            f'font-family="{FONT_STACK}" font-size="11" fill="{t["text_muted"]}">{esc(sub)}</text>'
         )
         parts.append("</g>")
 
@@ -136,10 +136,10 @@ def render_architecture(theme: str, profile: dict) -> str:
     )
     parts.append(
         f'<text x="480" y="{rail_y + 4}" text-anchor="middle" font-family="{FONT_STACK}" '
-        f'font-size="10" font-weight="700" fill="{t["accent_amber"]}">REGULATOR</text>'
+        f'font-size="11" font-weight="700" fill="{t["accent_amber"]}">REGULATOR</text>'
     )
     parts.append(
-        f'<text x="40" y="{rail_y + 22}" font-family="{FONT_STACK}" font-size="10" '
+        f'<text x="40" y="{rail_y + 22}" font-family="{FONT_STACK}" font-size="11" '
         f'font-weight="600" fill="{t["text_muted"]}">POWER RAIL  ·  DECOUPLING  ·  BROWN-OUT</text>'
     )
     # Taps from power rail up to blocks

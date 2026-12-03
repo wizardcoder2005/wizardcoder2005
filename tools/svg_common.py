@@ -65,6 +65,8 @@ def load_profile() -> dict[str, Any]:
     gh_user = raw.get("github_username", "")
     github_username = gh_user.strip() if is_valid_value(gh_user) else ""
 
+    protocols = [p.strip() for p in raw.get("protocols", []) if is_valid_value(p)]
+
     return {
         "name": raw.get("name", "").strip() if is_valid_value(raw.get("name")) else "",
         "host": raw.get("host", "bench").strip() if is_valid_value(raw.get("host")) else "bench",
@@ -80,6 +82,7 @@ def load_profile() -> dict[str, Any]:
         "links": links,
         "github_username": github_username,
         "show_fpga_board": bool(raw.get("show_fpga_board", True)),
+        "protocols": protocols,
     }
 
 

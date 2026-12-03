@@ -7,7 +7,9 @@ import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from svg_common import ASSETS_DIR, ROOT_DIR
+from svg_common import ASSETS_DIR, ROOT_DIR, load_profile
+
+FONT_SIZE_RE = re.compile(r'font-size\s*=\s*["\']([0-9]+(?:\.[0-9]+)?)["\']')
 
 SVG_TARGETS: list[tuple[Path, int]] = [
     (ROOT_DIR / "dark.svg", 200 * 1024),
@@ -53,6 +55,17 @@ def validate_svg(path: Path, max_bytes: int) -> list[str]:
     for label, pat in FORBIDDEN_PATTERNS:
         if pat.search(content):
             errors.append(f"Forbidden pattern found: {label}")
+
+    for fs in FONT_SIZE_RE.findall(content):
+        if float(fs) < 11.0:
+            errors.append(f"Font size {fs}px is below 11px minimum")
+            break
+
+    if path.name in ("dark.svg", "light.svg"):
+        profile = load_profile()
+        for proto in profile.get("protocols", []):
+            if f">{proto.upper()}<" not in content:
+                errors.append(f"Missing protocol tag: {proto.upper()}")
 
     try:
         root = ET.fromstring(content)

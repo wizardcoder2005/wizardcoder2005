@@ -58,5 +58,7 @@
   },
   "github_username": "wizardcoder2005",
   "show_fpga_board": true,
-  "accent_preference": "cyan + phosphor green + amber LEDs"
+  "accent_preference": "cyan + phosphor green + amber LEDs",
+  "protocols": ["SWD", "USB", "UART", "I2C", "SPI", "I2S", "CAN", "PWR"],
+  "protocols_confirm_note": "Decorative bus labels. Remove any I do not use."
 }

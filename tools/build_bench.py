@@ -55,7 +55,7 @@ def render_bench(theme: str, profile: dict) -> str:
         f'<rect x="1" y="1" width="1178" height="238" rx="19" fill="none" stroke="{t["panel_border"]}" stroke-width="1.4"/>',
         f'<text x="32" y="34" font-family="{FONT_STACK}" font-size="12" font-weight="700" '
         f'letter-spacing="1.6" fill="{t["text_primary"]}">WORKBENCH.BOARDS</text>',
-        f'<text x="1148" y="34" text-anchor="end" font-family="{FONT_STACK}" font-size="10" '
+        f'<text x="1148" y="34" text-anchor="end" font-family="{FONT_STACK}" font-size="11" '
         f'fill="{t["text_muted"]}">GENERIC TOP-DOWN SILHOUETTES</text>',
     ]
 
