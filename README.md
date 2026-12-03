@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="./dark.svg?v=11">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg?v=11">
-  <img src="./dark.svg?v=11" alt="Souvick Maity — Firmware Developer and System Architecture profile banner">
+  <source media="(prefers-color-scheme: dark)"  srcset="./dark.svg?v=12">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg?v=12">
+  <img src="./dark.svg?v=12" alt="Souvick Maity — Firmware Developer and System Architecture profile banner">
 </picture>
 
 <picture>

@@ -276,7 +276,7 @@ def _build_pcb_and_mcu(theme: str, t: dict[str, str], profile: dict) -> str:
 def _build_role_typing(roles: list[str], vx: int, vy: int, t: dict[str, str], theme: str) -> str:
     if not roles:
         return ""
-    char_w = 8.4
+    char_w = 10.8
     slot_sec = 5.0
     total_dur = slot_sec * len(roles)
     accent = t["accent_cyan"] if theme == "dark" else t["accent_blue"]
@@ -323,13 +323,13 @@ def _build_role_typing(roles: list[str], vx: int, vy: int, t: dict[str, str], th
         clip_id = f"role-clip-{idx}"
         parts.append(
             f'<clipPath id="{clip_id}">'
-            f'<rect x="{vx}" y="{vy - 16}" width="{full_w:.1f}" height="22">'
+            f'<rect x="{vx}" y="{vy - 20}" width="{full_w:.1f}" height="28">'
             f'<animate attributeName="width" dur="{total_dur:.1f}s" repeatCount="indefinite" '
             f'calcMode="discrete" keyTimes="{";".join(key_times)}" values="{";".join(clip_widths)}"/>'
             f"</rect></clipPath>"
         )
         parts.append(
-            f'<text x="{vx}" y="{vy}" font-family="{FONT_STACK}" font-size="15" font-weight="500" '
+            f'<text x="{vx}" y="{vy}" font-family="{MONO_STACK}" font-size="18" font-weight="500" '
             f'fill="{accent}" textLength="{full_w:.1f}" lengthAdjust="spacing" '
             f'clip-path="url(#{clip_id})" opacity="{"1" if idx == 0 else "0"}">'
             f"{esc(role)}"
@@ -350,16 +350,16 @@ def _build_role_typing(roles: list[str], vx: int, vy: int, t: dict[str, str], th
         for c in range(1, n_chars + 1):
             kt = t_start + (type_end - t_start) * (c / n_chars)
             cursor_kt.append(f"{kt:.4f}")
-            cursor_x.append(f"{vx + c * char_w + 2:.1f}")
+            cursor_x.append(f"{vx + c * char_w + 3:.1f}")
         hold_end = t_start + span * 0.96
         cursor_kt.append(f"{hold_end:.4f}")
-        cursor_x.append(f"{vx + n_chars * char_w + 2:.1f}")
+        cursor_x.append(f"{vx + n_chars * char_w + 3:.1f}")
     if cursor_kt[-1] != "1.0000":
         cursor_kt.append("1")
         cursor_x.append(f"{vx:.1f}")
 
     parts.append(
-        f'<rect x="{vx + len(roles[0]) * char_w + 2:.1f}" y="{vy - 13}" width="8" height="16" rx="1" fill="{t["accent_green"]}">'
+        f'<rect x="{vx + len(roles[0]) * char_w + 3:.1f}" y="{vy - 16}" width="9" height="19" rx="1" fill="{t["accent_green"]}">'
         f'<animate attributeName="x" dur="{total_dur:.1f}s" repeatCount="indefinite" '
         f'calcMode="discrete" keyTimes="{";".join(cursor_kt)}" values="{";".join(cursor_x)}"/>'
         f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="0.9s" repeatCount="indefinite"/>'
@@ -369,10 +369,12 @@ def _build_role_typing(roles: list[str], vx: int, vy: int, t: dict[str, str], th
 
 
 def _build_system_info(theme: str, t: dict[str, str], profile: dict) -> str:
-    """Render the left SYSTEM.INFO panel (x: 24..708, y: 76..500) with zero left gutter and 40px row pitch."""
-    # Left padding = 24 -> key column right edge = 24+24 + ~88 (len("> BUILDING")+16) = 136; value starts 24px later at 160
-    lx = 136
-    vx = 160
+    """Render the left SYSTEM.INFO panel (x: 24..708, y: 76..500) with editorial name-to-role ratio."""
+    vx = 48
+    accent = t["accent_cyan"] if theme == "dark" else t["accent_blue"]
+    name_parts = profile["name"].split(" ", 1)
+    first_name = name_parts[0]
+    last_name = name_parts[1] if len(name_parts) > 1 else ""
 
     parts: list[str] = ['<g id="system-info">']
     parts.append(
@@ -383,75 +385,37 @@ def _build_system_info(theme: str, t: dict[str, str], profile: dict) -> str:
         + "/>"
     )
     parts.append(
-        f'<text x="48" y="102" font-family="{FONT_STACK}" font-size="11" '
+        f'<text x="{vx}" y="102" font-family="{FONT_STACK}" font-size="11" '
         f'font-weight="600" letter-spacing="1.4" fill="{t["text_muted"]}">SYSTEM.INFO</text>'
     )
     parts.append(
-        f'<text x="48" y="134" font-family="{MONO_STACK}" font-size="14" fill="{t["accent_green"]}">'
+        f'<text x="{vx}" y="134" font-family="{MONO_STACK}" font-size="14" fill="{t["accent_green"]}">'
         f'{esc(profile["host"])}:~$ <tspan fill="{t["text_primary"]}">./profile.sh</tspan></text>'
     )
-    parts.append(f'<line x1="48" y1="150" x2="684" y2="150" stroke="{t["panel_border"]}" stroke-width="1" opacity="0.6"/>')
+    parts.append(f'<line x1="{vx}" y1="150" x2="684" y2="150" stroke="{t["panel_border"]}" stroke-width="1" opacity="0.6"/>')
 
-    y = 190
+    # Large stacked Name (editorial ratio)
     parts.append(
-        f'<text x="{lx}" y="{y}" text-anchor="end" font-family="{MONO_STACK}" font-size="12" '
-        f'font-weight="600" fill="{t["text_muted"]}">&gt; NAME</text>'
+        f'<text x="{vx}" y="226" font-family="{FONT_STACK}" font-size="58" font-weight="800" '
+        f'letter-spacing="-0.03em" fill="{t["text_primary"]}">{esc(first_name)}</text>'
     )
-    parts.append(
-        f'<text x="{vx}" y="{y}" font-family="{FONT_STACK}" font-size="24" font-weight="600" '
-        f'fill="{t["text_primary"]}">{esc(profile["name"])}</text>'
-    )
-
-    y += 40
-    parts.append(
-        f'<text x="{lx}" y="{y}" text-anchor="end" font-family="{MONO_STACK}" font-size="12" '
-        f'font-weight="600" fill="{t["text_muted"]}">&gt; ROLE</text>'
-    )
-    parts.append(_build_role_typing(profile["roles_rotating"], vx, y, t, theme))
-
-    if profile["focus"]:
-        y += 40
+    if last_name:
         parts.append(
-            f'<text x="{lx}" y="{y}" text-anchor="end" font-family="{MONO_STACK}" font-size="12" '
-            f'font-weight="600" fill="{t["text_muted"]}">&gt; FOCUS</text>'
+            f'<text x="{vx}" y="286" font-family="{FONT_STACK}" font-size="58" font-weight="800" '
+            f'letter-spacing="-0.03em" fill="{t["text_primary"]}">{esc(last_name)}'
+            f'<tspan fill="{accent}">.</tspan></text>'
         )
-        parts.append(
-            f'<text x="{vx}" y="{y}" font-family="{FONT_STACK}" font-size="14.5" '
-            f'fill="{t["text_secondary"]}">{esc(profile["focus"])}</text>'
-        )
-
-    if profile["projects"]:
-        proj_names = " · ".join(p["name"] for p in profile["projects"][:3])
-        y += 40
-        parts.append(
-            f'<text x="{lx}" y="{y}" text-anchor="end" font-family="{MONO_STACK}" font-size="12" '
-            f'font-weight="600" fill="{t["text_muted"]}">&gt; BUILDING</text>'
-        )
-        parts.append(
-            f'<text x="{vx}" y="{y}" font-family="{FONT_STACK}" font-size="13" '
-            f'fill="{t["text_secondary"]}">{esc(proj_names)}</text>'
-        )
-
-    # 32px after BUILDING to buttons
-    if profile["links"]:
-        btn_y = y + 32
-        link_x = vx
-        for label_key, disp in (("github", "GitHub"), ("linkedin", "LinkedIn"), ("email", "Email")):
-            if label_key in profile["links"]:
-                parts.append(
-                    f'<rect x="{link_x}" y="{btn_y}" width="96" height="28" rx="6" '
-                    f'fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1"/>'
-                    f'<text x="{link_x + 48}" y="{btn_y + 18}" text-anchor="middle" font-family="{FONT_STACK}" '
-                    f'font-size="12" fill="{t["text_secondary"]}">[ {disp} ]</text>'
-                )
-                link_x += 108
-        div_y = btn_y + 28 + 24
+        role_y = 338
     else:
-        div_y = y + 32
+        role_y = 278
 
-    parts.append(f'<line x1="48" y1="{div_y}" x2="684" y2="{div_y}" stroke="{t["panel_border"]}" stroke-width="0.8" opacity="0.6"/>')
+    # Typed rotating role directly under Name
+    parts.append(_build_role_typing(profile["roles_rotating"], vx, role_y, t, theme))
+
+    div_y = 446
+    parts.append(f'<line x1="{vx}" y1="{div_y}" x2="684" y2="{div_y}" stroke="{t["panel_border"]}" stroke-width="0.8" opacity="0.6"/>')
     parts.append(
-        f'<text x="48" y="{div_y + 26}" font-family="{MONO_STACK}" font-size="11.5" fill="{t["text_muted"]}">'
+        f'<text x="{vx}" y="{div_y + 26}" font-family="{MONO_STACK}" font-size="11.5" fill="{t["text_muted"]}">'
         f'CORE: {esc(profile["core_platform"])}  ·  ARCH: EMBEDDED / RTOS  ·  STATUS: BUILDING</text>'
     )
     parts.append("</g>")
