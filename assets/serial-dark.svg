@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="240" viewBox="0 0 1180 240" role="img" aria-label="Souvick Maity — Serial Monitor GitHub stats: 575 contributions, 1d current streak, 13d longest streak, 0 stars, 4 repos.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="240" viewBox="0 0 1180 240" role="img" aria-label="Souvick Maity — Serial Monitor GitHub stats: 581 contributions, 1d current streak, 13d longest streak, 1 stars, 4 repos.">
 <title>Souvick Maity — Serial Monitor GitHub Stats</title>
 <defs>
 <linearGradient id="ser-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#000000"/><stop offset="100%" stop-color="#0B0F17"/></linearGradient>
@@ -13,9 +13,9 @@
 <line x1="560" y1="62" x2="560" y2="218" stroke="#334155" stroke-width="1" opacity="0.75"/>
 <text x="32" y="76" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#22D3EE">STATS.RX</text>
 <text x="32" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#94A3B8">&gt; STARS_EARNED</text>
-<text x="524" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#F8FAFC">0</text>
+<text x="524" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#F8FAFC">1</text>
 <text x="32" y="131" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#94A3B8">&gt; COMMITS_52W</text>
-<text x="524" y="131" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#F8FAFC">575</text>
+<text x="524" y="131" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#F8FAFC">581</text>
 <text x="32" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#94A3B8">&gt; PULL_REQUESTS</text>
 <text x="524" y="158" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#F8FAFC">0</text>
 <text x="32" y="185" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#94A3B8">&gt; ISSUES_OPENED</text>
@@ -24,7 +24,7 @@
 <text x="524" y="212" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#F8FAFC">4</text>
 <text x="592" y="76" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#22D3EE">STREAK.TELEMETRY</text>
 <text x="682" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1" fill="#94A3B8">TOTAL CONTRIB</text>
-<text x="682" y="164" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#F8FAFC">575</text>
+<text x="682" y="164" text-anchor="middle" font-family="'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#F8FAFC">581</text>
 <text x="682" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#94A3B8">52W WINDOW</text>
 <line x1="776" y1="98" x2="776" y2="206" stroke="#334155" stroke-width="1" opacity="0.6"/>
 <text x="870" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1" fill="#94A3B8">CURRENT STREAK</text>
