@@ -3,8 +3,11 @@
 from __future__ import annotations
 
 import json
+import re
+import sys
+import time
 
-from svg_common import ASSETS_DIR, DATA_DIR, FONT_STACK, THEMES, esc, load_profile
+from svg_common import ASSETS_DIR, DATA_DIR, FONT_STACK, ROOT_DIR, THEMES, esc, load_profile
 
 MONO_STACK = "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
 
@@ -115,7 +118,25 @@ def render_serial(theme: str, profile: dict, stats: dict) -> str:
     return "\n".join(parts)
 
 
+def bump_readme_cache() -> None:
+    """Update the serial SVG cache-busting query string in README.md."""
+    readme = ROOT_DIR / "README.md"
+    text = readme.read_text(encoding="utf-8")
+    ts = int(time.time())
+    updated = re.sub(
+        r"(assets/serial-(?:dark|light)\.svg)(?:\?v=\d+)?",
+        rf"\1?v={ts}",
+        text,
+    )
+    if updated != text:
+        readme.write_text(updated, encoding="utf-8")
+        print(f"Updated {readme} serial SVG cache buster to v={ts}")
+
+
 def main() -> None:
+    if "--bump-readme" in sys.argv[1:]:
+        bump_readme_cache()
+        return
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     profile = load_profile()
     stats = _load_stats()

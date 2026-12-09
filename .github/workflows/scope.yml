@@ -2,11 +2,17 @@ name: Refresh Serial Monitor GitHub Stats
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
+  repository_dispatch:
+    types: [refresh-stats]
 
 permissions:
   contents: write
+
+concurrency:
+  group: refresh-serial-monitor
+  cancel-in-progress: true
 
 jobs:
   update-serial:
@@ -22,23 +28,27 @@ jobs:
 
       - name: Fetch real-time GitHub stats
         env:
-          # Note: A personal access token (PROFILE_TOKEN) with `read:user` scope
-          # is required to include private contribution activity; otherwise the
-          # default github.token only sees public activity.
-          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+          # PROFILE_TOKEN (PAT with read:user) enables private-repo metadata via GraphQL.
+          # Without it, GITHUB_REST_TOKEN avoids REST rate limits while the public
+          # contributions calendar still includes anonymized private contributions.
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_REST_TOKEN: ${{ github.token }}
         run: python tools/fetch_stats.py
 
-      - name: Build serial monitor SVGs
-        run: python tools/build_serial.py
+      - name: Build and validate serial monitor SVGs
+        run: |
+          python tools/build_serial.py
+          python tools/validate_svg.py
 
       - name: Commit updated serial monitor assets if changed
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/stats.json assets/serial-dark.svg assets/serial-light.svg
-          if git diff --cached --quiet; then
+          if git diff --quiet -- assets/serial-dark.svg assets/serial-light.svg; then
             echo "No serial monitor changes to commit."
           else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            python tools/build_serial.py --bump-readme
+            git add data/stats.json assets/serial-dark.svg assets/serial-light.svg README.md
             git commit -m "chore: refresh serial monitor GitHub stats"
             git push
           fi

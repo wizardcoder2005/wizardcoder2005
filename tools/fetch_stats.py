@@ -119,22 +119,25 @@ def _fetch_graphql(username: str, token: str) -> dict:
     }
 
 
-def _get_json(url: str) -> dict | list:
-    req = urllib.request.Request(url, headers={"User-Agent": "wizardcoder2005-serial-monitor"})
+def _get_json(url: str, token: str = "") -> dict | list:
+    headers = {"User-Agent": "wizardcoder2005-serial-monitor"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=20) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
-def _fetch_public(username: str) -> dict:
-    repos_list = _get_json(f"https://api.github.com/users/{username}/repos?per_page=100&type=owner")
+def _fetch_public(username: str, token: str = "") -> dict:
+    repos_list = _get_json(f"https://api.github.com/users/{username}/repos?per_page=100&type=owner", token=token)
     own_repos = [r for r in repos_list if not r.get("fork")]
     stars = sum(int(r.get("stargazers_count", 0)) for r in own_repos)
     repos = len(own_repos)
 
-    prs_data = _get_json(f"https://api.github.com/search/issues?q=author:{username}+type:pr&per_page=1")
+    prs_data = _get_json(f"https://api.github.com/search/issues?q=author:{username}+type:pr&per_page=1", token=token)
     prs = int(prs_data.get("total_count", 0))
 
-    issues_data = _get_json(f"https://api.github.com/search/issues?q=author:{username}+type:issue&per_page=1")
+    issues_data = _get_json(f"https://api.github.com/search/issues?q=author:{username}+type:issue&per_page=1", token=token)
     issues = int(issues_data.get("total_count", 0))
 
     # Parse public GitHub contributions calendar HTML
@@ -187,12 +190,15 @@ def main() -> int:
         print("Error: github_username not set in data/profile.json", file=sys.stderr)
         return 1
 
-    token = os.environ.get("GH_TOKEN", "").strip()
+    profile_token = os.environ.get("PROFILE_TOKEN", "").strip()
+    gh_token = os.environ.get("GH_TOKEN", "").strip()
+    rest_token = os.environ.get("GITHUB_REST_TOKEN", "").strip()
+    api_token = profile_token or gh_token
     try:
-        if token:
-            stats = _fetch_graphql(username, token)
+        if api_token:
+            stats = _fetch_graphql(username, api_token)
         else:
-            stats = _fetch_public(username)
+            stats = _fetch_public(username, token=rest_token)
     except (urllib.error.URLError, RuntimeError, KeyError) as exc:
         print(f"Failed to fetch stats: {exc}", file=sys.stderr)
         return 1
