@@ -26,8 +26,8 @@
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/main/assets/serial-dark.svg?v=1796959403">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/main/assets/serial-light.svg?v=1796959403">
-    <img src="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/main/assets/serial-dark.svg?v=1796959403" alt="Serial Monitor view of Souvick Maity's real-time GitHub stats and contribution streaks">
+    <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/main/assets/serial-dark.svg?v=1797071083">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/main/assets/serial-light.svg?v=1797071083">
+    <img src="https://raw.githubusercontent.com/wizardcoder2005/wizardcoder2005/main/assets/serial-dark.svg?v=1797071083" alt="Serial Monitor view of Souvick Maity's real-time GitHub stats and contribution streaks">
   </picture>
 </p>
